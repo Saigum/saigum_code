@@ -1,0 +1,52 @@
+Original shape: (162751, 5000)
+Shape after filtering: (162751, 5000)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10653, Perturbed: 41373
+replogle_k562_essential 0 train 291 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10637, Perturbed: 5570
+replogle_k562_essential 0 val 33 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10647, Perturbed: 10319
+replogle_k562_essential 0 test 75 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_k562_essential_fold0.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10656, Perturbed: 40143
+replogle_k562_essential 1 train 275 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10634, Perturbed: 4709
+replogle_k562_essential 1 val 37 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10650, Perturbed: 12417
+replogle_k562_essential 1 test 87 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_k562_essential_fold1.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10653, Perturbed: 41255
+replogle_k562_essential 2 train 286 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10645, Perturbed: 5207
+replogle_k562_essential 2 val 33 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10649, Perturbed: 10809
+replogle_k562_essential 2 test 80 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_k562_essential_fold2.npz

@@ -1,0 +1,13 @@
+=== 2026-10-04T11:53:42+05:30 [qA] START norman fold0 gpu=0
+=== 2026-10-04T11:55:57+05:30 [qB] START norman fold1 gpu=1
+=== 2026-10-04T12:06:01+05:30 [qA] DONE norman fold0 rc=0
+=== 2026-10-04T12:06:01+05:30 [qA] START norman fold2 gpu=0
+=== 2026-10-04T12:13:00+05:30 [qB] DONE norman fold1 rc=0
+=== 2026-10-04T12:13:00+05:30 [qB] START norman fold3 gpu=1
+=== 2026-10-04T12:24:34+05:30 [qA] DONE norman fold2 rc=0
+=== 2026-10-04T12:24:34+05:30 [qA] START norman fold4 gpu=0
+=== 2026-10-05T13:15:09+05:30 [qC] START norman fold3 gpu=0
+=== 2026-10-05T13:28:04+05:30 [qC] DONE norman fold3 rc=0
+=== 2026-10-05T13:28:04+05:30 [qC] START norman fold4 gpu=0
+=== 2026-10-05T13:41:11+05:30 [qC] DONE norman fold4 rc=0
+=== 2026-10-05T13:41:11+05:30 [qC] QUEUE_DONE

@@ -1,0 +1,14 @@
++ export CUDA_VISIBLE_DEVICES=0 PYTHONDONTWRITEBYTECODE=1 WANDB_MODE=disabled WANDB_DISABLED=true OMP_NUM_THREADS=8 MKL_NUM_THREADS=8
++ CUDA_VISIBLE_DEVICES=0
++ PYTHONDONTWRITEBYTECODE=1
++ WANDB_MODE=disabled
++ WANDB_DISABLED=true
++ OMP_NUM_THREADS=8
++ MKL_NUM_THREADS=8
++ PY=/home2/saigum/envs/gts/bin/python
++ SC=/scratch/saigum_code
++ T=/scratch/saigum_code/smoke_tests/_common/trace_run.py
++ ME=/scratch/saigum_code/smoke_tests/otgenepert
++ OUT=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert
++ cd /scratch/saigum_code/src/DistributedscNOT
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py main.py --config_path /scratch/saigum_code/smoke_tests/otgenepert/fold_0_smoke_main.yaml

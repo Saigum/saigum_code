@@ -1,0 +1,84 @@
+Original shape: (162733, 5000)
+Shape after filtering: (162733, 5000)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11396, Perturbed: 43927
+replogle_rpe1_essential 0 train 452 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11378, Perturbed: 4526
+replogle_rpe1_essential 0 val 54 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11385, Perturbed: 15575
+replogle_rpe1_essential 0 test 125 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_rpe1_essential_fold0.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11396, Perturbed: 43275
+replogle_rpe1_essential 1 train 431 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11379, Perturbed: 4125
+replogle_rpe1_essential 1 val 52 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11389, Perturbed: 16623
+replogle_rpe1_essential 1 test 148 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_rpe1_essential_fold1.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11394, Perturbed: 46658
+replogle_rpe1_essential 2 train 462 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11375, Perturbed: 6802
+replogle_rpe1_essential 2 val 55 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11394, Perturbed: 10560
+replogle_rpe1_essential 2 test 114 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_rpe1_essential_fold2.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11396, Perturbed: 47190
+replogle_rpe1_essential 3 train 459 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11379, Perturbed: 5689
+replogle_rpe1_essential 3 val 51 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11388, Perturbed: 11146
+replogle_rpe1_essential 3 test 121 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_rpe1_essential_fold3.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11395, Perturbed: 49168
+replogle_rpe1_essential 4 train 454 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11384, Perturbed: 4778
+replogle_rpe1_essential 4 val 54 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11388, Perturbed: 10081
+replogle_rpe1_essential 4 test 123 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/replogle_rpe1_essential_fold4.npz

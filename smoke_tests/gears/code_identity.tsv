@@ -1,0 +1,15 @@
+file	in_provenance	sha_matches_recorded	original_src	original_exists	sha_matches_original_now
+experiments/gears_replogle_20261016/scripts/score_gears_fold.py	yes	yes	/scratch/saigum_2/runs/gears_replogle_20261016/scripts/score_gears_fold.py	yes	yes
+experiments/gears_replogle_20261016/scripts/train_gears_fold.py	yes	yes	/scratch/saigum_2/runs/gears_replogle_20261016/scripts/train_gears_fold.py	yes	yes
+src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py	yes	yes	/scratch/finish/4_otgenepert_deg_replogle/code/DistributedscNOT_original/benchmark_runs/evaluate_saved_txpert_checkpoints.py	yes	yes
+src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py	yes	yes	/scratch/finish/4_otgenepert_deg_replogle/code/DistributedscNOT_original/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/__init__.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/__init__.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/data_utils.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/data_utils.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/gears.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/gears.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/inference.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/inference.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/model.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/model.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/pertdata.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/pertdata.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/utils.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/utils.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/gears/version.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/version.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/otgenepert_benchmark_common.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/otgenepert_benchmark_common.py	yes	yes
+src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py	yes	yes	/scratch/saigum/source/DistributedscNOT/benchmark_runs/run_gears_fixed_split_benchmark.py	yes	yes

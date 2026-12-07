@@ -1,0 +1,31 @@
+{
+  "dataset": "adamson",
+  "fold": 0,
+  "output_dir": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0",
+  "training": {
+    "status": "completed",
+    "command": [
+      "/scratch/saigum_code/smoke_tests/sclambda/python_epochs1.sh",
+      "/scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py",
+      "--dataset",
+      "adamson",
+      "--fold",
+      "0",
+      "--data-path",
+      "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "--split-path",
+      "/scratch/saigum_code/data/splits/adamson/fold_0.json",
+      "--gene-embeddings",
+      "/scratch/saigum_code/data/gembeddings/hig2vec_human_1000dim.pth",
+      "--output-dir",
+      "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0"
+    ],
+    "started_at": "2026-10-19T15:20:48+0530",
+    "returncode": 0,
+    "finished_at": "2026-10-19T15:22:25+0530"
+  },
+  "inference": {
+    "status": "skipped",
+    "reason": "--skip-inference"
+  }
+}

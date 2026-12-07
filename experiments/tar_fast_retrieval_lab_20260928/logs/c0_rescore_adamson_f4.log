@@ -1,0 +1,34 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24204, Perturbed: 31822
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24085, Perturbed: 9006
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23998, Perturbed: 3353
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+Avg Wasserstein-2 Distance: 21.8445
+Avg Exact EMD (euclidean): 21.5838
+Avg Sinkhorn OT: 9637.8448
+Avg Sliced Wasserstein: 0.2501
+Avg MMD: 0.0419
+Average PseudoBulked MSE: 0.0033
+Average PseudoBulked MSE on DE genes: 0.0789
+Average Sign Flip % (All Genes): 29.00%
+Average Sign Flip % (DE Genes):  3.53%
+Avg PCC (Mean-based / GEARS): 0.9943
+Avg PCC (Sum-based / Trad):   0.9937
+Avg PCC (Mean-based / DE):    0.9730
+Avg PCC (Sum-based / DE):     0.9191
+Avg Delta PCC (Mean-based / GEARS): 0.8095
+Avg Delta PCC (Sum-based / Trad):   0.7384
+Avg Delta PCC (Mean-based / DE):    0.8454
+Avg Delta PCC (Sum-based / DE):     0.5857
+Done.
+NATIVE_REPRO (rerun, recorded) adamson 4 {'test/mse': (0.0033, 0.0033), 'test/de_mse': (0.0789, 0.0795), 'test/pseudo_bulked_delta_pcc': (0.8095, 0.8076), 'test/pseudo_bulked_delta_pcc_de': (0.8454, 0.8434)}
+TXPERT_CONV adamson 4 {"test/mse": 0.00328, "test/de_mse": 0.07863, "test/pseudo_bulked_pcc": 0.99431, "test/pseudo_bulked_pcc_de": 0.97309, "test/pseudo_bulked_delta_pcc": 0.81195, "test/pseudo_bulked_delta_pcc_de": 0.84685, "test/signflip_percentage": 0.28785, "test/singflip_percentage_de": 0.03529, "test/wass2_dist": 21.89762, "test/emd_dist": 21.63029, "test/sinkhorn_dist": 9615.58242, "test/sliced_wasserstein_dist": 0.25083, "test/mmd": 0.04194, "test/n_heldout_conditions": 17, "test/n_scored_conditions": 17}

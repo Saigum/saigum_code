@@ -1,0 +1,25 @@
+{
+  "started_at": 1792156742.1941338,
+  "tasks": {
+    "adamson/fold_4/ptrag": {
+      "dataset": "adamson",
+      "fold": 4,
+      "model": "ptrag",
+      "run_dir": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_4/ptrag",
+      "toml_config": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/setup/configs/adamson/fold_4.toml",
+      "gpu_id": "0",
+      "train_started_at": 1792156742.1954994,
+      "train_returncode": 0,
+      "train_finished_at": 1792160026.3700154,
+      "predict_started_at": 1792160026.3701448,
+      "predict_returncode": 0,
+      "predict_finished_at": 1792160053.7559638,
+      "metrics_started_at": 1792160053.7560973,
+      "metrics_returncode": 0,
+      "metrics_finished_at": 1792160399.8465407,
+      "status": "complete"
+    }
+  },
+  "finished_at": 1792160399.8692358,
+  "failures": 0
+}

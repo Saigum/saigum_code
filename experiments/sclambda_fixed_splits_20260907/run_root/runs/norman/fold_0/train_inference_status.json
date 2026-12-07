@@ -1,0 +1,31 @@
+{
+  "dataset": "norman",
+  "fold": 0,
+  "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_0",
+  "training": {
+    "status": "failed",
+    "command": [
+      "/home2/saigum/envs/gts/bin/python",
+      "/scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py",
+      "--dataset",
+      "norman",
+      "--fold",
+      "0",
+      "--data-path",
+      "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+      "--split-path",
+      "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_0.json",
+      "--gene-embeddings",
+      "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+      "--output-dir",
+      "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_0"
+    ],
+    "started_at": "2026-09-07T20:39:38+0530",
+    "returncode": 1,
+    "finished_at": "2026-09-07T20:40:25+0530"
+  },
+  "inference": {
+    "status": "not_started",
+    "reason": "training_failed"
+  }
+}

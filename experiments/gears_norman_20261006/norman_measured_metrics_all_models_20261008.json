@@ -1,0 +1,1541 @@
+{
+  "title": "Measured perturbation metrics: completed Norman folds",
+  "created_at": "2026-10-08",
+  "status": "partial",
+  "metric_record_count": 28,
+  "coverage": {
+    "norman": {
+      "gears": {
+        "completed_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "source_job_id": "10080"
+      },
+      "state": {
+        "completed_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "source_job_id": "10447"
+      },
+      "ptrag": {
+        "completed_folds": [
+          0,
+          1,
+          3
+        ],
+        "failed_folds": [
+          2,
+          4
+        ],
+        "source_job_id": "10447"
+      },
+      "otgenepert": {
+        "artifact_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "test_metrics_are_placeholders": true
+      },
+      "txpert": {
+        "recomputed_test_metric_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      "sclambda": {
+        "training_validation_log_folds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "heldout_test_metric_folds": []
+      }
+    },
+    "replogle_k562_essential": {
+      "gears": {
+        "completed_folds": [],
+        "source_job_id": "10447"
+      }
+    },
+    "replogle_rpe1_essential": {
+      "gears": {
+        "completed_folds": [],
+        "source_job_id": "10447"
+      }
+    }
+  },
+  "metric_records": [
+    {
+      "dataset": "norman",
+      "model": "gears",
+      "fold": 0,
+      "status": "complete",
+      "slurm_job_id": "10080",
+      "metrics": {
+        "overall_metrics": {
+          "mse": 0.0022942139476072043,
+          "mse_de": 0.20181388975156866,
+          "pearson": 0.9930979609489441,
+          "pearson_de": 0.9551226068061183
+        },
+        "deeper_metrics_mean": {
+          "fold_change_gap_all": 0.4992577135562897,
+          "fold_change_gap_upreg_10": 108.29493713378906,
+          "fold_change_gap_upreg_3": 20.817218780517578,
+          "frac_correct_direction_100": 0.6514285714285715,
+          "frac_correct_direction_20": 0.7119047619047618,
+          "frac_correct_direction_200": 0.5914285714285714,
+          "frac_correct_direction_20_nonzero": 0.7899755223726918,
+          "frac_correct_direction_50": 0.6895238095238095,
+          "frac_correct_direction_all": 0.36398131105762427,
+          "frac_in_range": 1.0,
+          "frac_in_range_25_75": 0.6212690924322946,
+          "frac_in_range_40_60": 0.22891542581945057,
+          "frac_in_range_45_55": 0.12832325912821269,
+          "frac_sigma_below_1": 0.8660864345738295,
+          "frac_sigma_below_2": 1.0,
+          "mean_sigma": 0.5818696618080139,
+          "mse_top100_de": 0.06589936564809509,
+          "mse_top200_de": 0.038406430571783515,
+          "mse_top200_hvg": 0.037171457206741684,
+          "mse_top20_de": 0.2018138845894663,
+          "mse_top50_de": 0.10941205212535958,
+          "pearson_delta": 0.4486335515975952,
+          "pearson_delta_de": 0.6244874000549316,
+          "pearson_delta_top100_de": 0.6227127909660339,
+          "pearson_delta_top200_de": 0.5926264524459839,
+          "pearson_delta_top200_hvg": 0.5141715407371521,
+          "pearson_delta_top20_de": 0.6244874000549316,
+          "pearson_delta_top50_de": 0.6406512260437012,
+          "pearson_top100_de": 0.9728582501411438,
+          "pearson_top200_de": 0.9815899729728699,
+          "pearson_top200_hvg": 0.9788811206817627,
+          "pearson_top20_de": 0.9551224708557129,
+          "pearson_top50_de": 0.9639918208122253,
+          "std_sigma": 0.2414454221725464
+        },
+        "distribution_metrics_mean": {
+          "cell_ot_w1": 17.233090032559033,
+          "cell_ot_w1_de": 2.792884674651715,
+          "cell_ot_w2": 17.476089685778557,
+          "cell_ot_w2_de": 2.9063178187038217,
+          "emd": 17.233090032559033,
+          "emd_de": 2.792884674651715,
+          "n_pred_cells": 458.9047619047619,
+          "n_truth_cells": 458.9047619047619,
+          "w2": 17.476089685778557,
+          "w2_de": 2.9063178187038217
+        },
+        "non_dropout_metrics_mean": {
+          "frac_0/1_direction_non_dropout": 0.3605207116503906,
+          "frac_0/1_direction_non_zero": 0.0,
+          "frac_0/1_direction_top20_non_dropout": 0.0,
+          "frac_correct_direction_non_dropout": 0.4362876670174159,
+          "frac_correct_direction_non_zero": 0.6825268160518994,
+          "frac_correct_direction_top20_non_dropout": 0.8023809523809523,
+          "frac_in_range_25_75_non_dropout": 0.6452380952380953,
+          "frac_in_range_40_60_non_dropout": 0.22619047619047622,
+          "frac_in_range_45_55_non_dropout": 0.1261904761904762,
+          "frac_in_range_non_dropout": 1.0,
+          "frac_opposite_direction_non_dropout": 0.20319162133219357,
+          "frac_opposite_direction_non_zero": 0.31747318394810065,
+          "frac_opposite_direction_top20_non_dropout": 0.19761904761904758,
+          "frac_sigma_below_1_non_dropout": 0.8928571428571429,
+          "frac_sigma_below_2_non_dropout": 1.0,
+          "mean_sigma_non_dropout": 0.5481817126274109,
+          "mse_top20_de_non_dropout": 0.2050953289671313,
+          "pearson_delta_top20_de_non_dropout": 0.6541863083839417,
+          "pearson_top20_de_non_dropout": 0.9553531408309937,
+          "std_sigma_non_dropout": 0.23081302642822266
+        }
+      },
+      "evaluation_metadata": {
+        "device": "cuda",
+        "cuda_visible_devices": "0",
+        "dropped_conditions": {
+          "test": [],
+          "train": [
+            "ctrl+IER5L",
+            "ctrl+KIAA1804",
+            "ctrl+RHOXF2BB"
+          ],
+          "val": []
+        },
+        "elapsed_seconds": 2972.055,
+        "started_at": "2026-10-06T16:23:21+00:00",
+        "finished_at": "2026-10-06T16:23:21+00:00"
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_0/summary.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "gears",
+      "fold": 1,
+      "status": "complete",
+      "slurm_job_id": "10080",
+      "metrics": {
+        "overall_metrics": {
+          "mse": 0.003920542495325208,
+          "mse_de": 0.1372810928830896,
+          "pearson": 0.98792564868927,
+          "pearson_de": 0.8247600143888075
+        },
+        "deeper_metrics_mean": {
+          "fold_change_gap_all": 0.2651046812534332,
+          "fold_change_gap_upreg_10": 146.23910522460938,
+          "fold_change_gap_upreg_3": 30.389081954956055,
+          "frac_correct_direction_100": 0.626,
+          "frac_correct_direction_20": 0.5874999999999998,
+          "frac_correct_direction_200": 0.59575,
+          "frac_correct_direction_20_nonzero": 0.5810086558990069,
+          "frac_correct_direction_50": 0.6309999999999999,
+          "frac_correct_direction_all": 0.4359464816650148,
+          "frac_in_range": 0.926810080757449,
+          "frac_in_range_25_75": 0.5419167130789938,
+          "frac_in_range_40_60": 0.1940534205885083,
+          "frac_in_range_45_55": 0.0986691265200037,
+          "frac_sigma_below_1": 0.7725552306692658,
+          "frac_sigma_below_2": 0.985656270305393,
+          "mean_sigma": 0.7043337821960449,
+          "mse_top100_de": 0.05525408460525796,
+          "mse_top200_de": 0.035894635342992844,
+          "mse_top200_hvg": 0.057347325049340724,
+          "mse_top20_de": 0.13728108985815196,
+          "mse_top50_de": 0.08517853225930594,
+          "pearson_delta": 0.2503436207771301,
+          "pearson_delta_de": 0.1618468463420868,
+          "pearson_delta_top100_de": 0.3555504381656647,
+          "pearson_delta_top200_de": 0.3446632921695709,
+          "pearson_delta_top200_hvg": 0.31813204288482666,
+          "pearson_delta_top20_de": 0.1618468463420868,
+          "pearson_delta_top50_de": 0.3310805857181549,
+          "pearson_top100_de": 0.9267700999975205,
+          "pearson_top200_de": 0.9639895558357239,
+          "pearson_top200_hvg": 0.9674833416938782,
+          "pearson_top20_de": 0.8247600197792053,
+          "pearson_top50_de": 0.9167426347732544,
+          "std_sigma": 0.3090605139732361
+        },
+        "distribution_metrics_mean": {
+          "cell_ot_w1": 17.19681744606037,
+          "cell_ot_w1_de": 2.51494036029483,
+          "cell_ot_w2": 17.436927436096298,
+          "cell_ot_w2_de": 2.622143014324585,
+          "emd": 17.19681744606037,
+          "emd_de": 2.51494036029483,
+          "n_pred_cells": 425.2,
+          "n_truth_cells": 425.2,
+          "w2": 17.436927436096298,
+          "w2_de": 2.622143014324585
+        },
+        "non_dropout_metrics_mean": {
+          "frac_0/1_direction_non_dropout": 0.3663828459970252,
+          "frac_0/1_direction_non_zero": 0.0,
+          "frac_0/1_direction_top20_non_dropout": 0.0,
+          "frac_correct_direction_non_dropout": 0.3410431903950003,
+          "frac_correct_direction_non_zero": 0.5386458822800005,
+          "frac_correct_direction_top20_non_dropout": 0.6599999999999999,
+          "frac_in_range_25_75_non_dropout": 0.6,
+          "frac_in_range_40_60_non_dropout": 0.25749999999999995,
+          "frac_in_range_45_55_non_dropout": 0.1275,
+          "frac_in_range_non_dropout": 0.9549999999999998,
+          "frac_opposite_direction_non_dropout": 0.29257396360797444,
+          "frac_opposite_direction_non_zero": 0.46135411771999957,
+          "frac_opposite_direction_top20_non_dropout": 0.34,
+          "frac_sigma_below_1_non_dropout": 0.8625,
+          "frac_sigma_below_2_non_dropout": 0.985,
+          "mean_sigma_non_dropout": 0.5583716630935669,
+          "mse_top20_de_non_dropout": 0.14925398011691868,
+          "pearson_delta_top20_de_non_dropout": 0.36287882924079895,
+          "pearson_top20_de_non_dropout": 0.951860785484314,
+          "std_sigma_non_dropout": 0.35928720235824585
+        }
+      },
+      "evaluation_metadata": {
+        "device": "cuda",
+        "cuda_visible_devices": "1",
+        "dropped_conditions": {
+          "test": [
+            "ctrl+RHOXF2BB"
+          ],
+          "train": [
+            "ctrl+IER5L",
+            "ctrl+KIAA1804"
+          ],
+          "val": []
+        },
+        "elapsed_seconds": 3206.365,
+        "started_at": "2026-10-06T16:27:15+00:00",
+        "finished_at": "2026-10-06T16:27:15+00:00"
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_1/summary.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "gears",
+      "fold": 2,
+      "status": "complete",
+      "slurm_job_id": "10080",
+      "metrics": {
+        "overall_metrics": {
+          "mse": 0.004892563493922353,
+          "mse_de": 0.3278303671758537,
+          "pearson": 0.9852286577224731,
+          "pearson_de": 0.8630370211821969
+        },
+        "deeper_metrics_mean": {
+          "fold_change_gap_all": 1.1559903621673584,
+          "fold_change_gap_downreg_0.33": 0.4634667932987213,
+          "fold_change_gap_upreg_10": 137.18157958984375,
+          "fold_change_gap_upreg_3": 17.849040985107422,
+          "frac_correct_direction_100": 0.5805,
+          "frac_correct_direction_20": 0.615,
+          "frac_correct_direction_200": 0.562,
+          "frac_correct_direction_20_nonzero": 0.7435968597965502,
+          "frac_correct_direction_50": 0.597,
+          "frac_correct_direction_all": 0.42688800792864223,
+          "frac_in_range": 0.9974999999999999,
+          "frac_in_range_25_75": 0.5991986399823087,
+          "frac_in_range_40_60": 0.20880390314020345,
+          "frac_in_range_45_55": 0.11603991596638656,
+          "frac_sigma_below_1": 0.7351763600176914,
+          "frac_sigma_below_2": 0.9924999999999999,
+          "mean_sigma": 0.6978117227554321,
+          "mse_top100_de": 0.1259436824824661,
+          "mse_top200_de": 0.07763715597102419,
+          "mse_top200_hvg": 0.08005356248468161,
+          "mse_top20_de": 0.3278303626459092,
+          "mse_top50_de": 0.18924490809440614,
+          "pearson_delta": 0.41166967153549194,
+          "pearson_delta_de": 0.4691866338253021,
+          "pearson_delta_top100_de": 0.5352547764778137,
+          "pearson_delta_top200_de": 0.5382534265518188,
+          "pearson_delta_top200_hvg": 0.4829595983028412,
+          "pearson_delta_top20_de": 0.4691866338253021,
+          "pearson_delta_top50_de": 0.5139333009719849,
+          "pearson_top100_de": 0.9444504976272583,
+          "pearson_top200_de": 0.9613587260246277,
+          "pearson_top200_hvg": 0.953599750995636,
+          "pearson_top20_de": 0.8630369901657104,
+          "pearson_top50_de": 0.9296265840530396,
+          "std_sigma": 0.37746551632881165
+        },
+        "distribution_metrics_mean": {
+          "cell_ot_w1": 18.104693238029313,
+          "cell_ot_w1_de": 3.129440274764281,
+          "cell_ot_w2": 18.388955638212025,
+          "cell_ot_w2_de": 3.266399598015046,
+          "emd": 18.104693238029313,
+          "emd_de": 3.129440274764281,
+          "n_pred_cells": 532.1,
+          "n_truth_cells": 532.1,
+          "w2": 18.388955638212025,
+          "w2_de": 3.266399598015046
+        },
+        "non_dropout_metrics_mean": {
+          "frac_0/1_direction_non_dropout": 0.35630630597398405,
+          "frac_0/1_direction_non_zero": 0.0,
+          "frac_0/1_direction_top20_non_dropout": 0.0,
+          "frac_correct_direction_non_dropout": 0.41574812490011287,
+          "frac_correct_direction_non_zero": 0.6470936349285397,
+          "frac_correct_direction_top20_non_dropout": 0.7449999999999999,
+          "frac_in_range_25_75_non_dropout": 0.5900000000000001,
+          "frac_in_range_40_60_non_dropout": 0.21749999999999997,
+          "frac_in_range_45_55_non_dropout": 0.0975,
+          "frac_in_range_non_dropout": 0.9974999999999999,
+          "frac_opposite_direction_non_dropout": 0.22794556912590308,
+          "frac_opposite_direction_non_zero": 0.35290636507146045,
+          "frac_opposite_direction_top20_non_dropout": 0.255,
+          "frac_sigma_below_1_non_dropout": 0.77,
+          "frac_sigma_below_2_non_dropout": 0.9824999999999999,
+          "mean_sigma_non_dropout": 0.6780493259429932,
+          "mse_top20_de_non_dropout": 0.35308256922289727,
+          "pearson_delta_top20_de_non_dropout": 0.5294368267059326,
+          "pearson_top20_de_non_dropout": 0.8720499277114868,
+          "std_sigma_non_dropout": 0.4198707044124603
+        }
+      },
+      "evaluation_metadata": {
+        "device": "cuda",
+        "cuda_visible_devices": "0",
+        "dropped_conditions": {
+          "test": [
+            "ctrl+KIAA1804"
+          ],
+          "train": [
+            "ctrl+IER5L"
+          ],
+          "val": [
+            "ctrl+RHOXF2BB"
+          ]
+        },
+        "elapsed_seconds": 2840.539,
+        "started_at": "2026-10-06T17:11:05+00:00",
+        "finished_at": "2026-10-06T17:11:05+00:00"
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_2/summary.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "gears",
+      "fold": 3,
+      "status": "complete",
+      "slurm_job_id": "10080",
+      "metrics": {
+        "overall_metrics": {
+          "mse": 0.003015197181542005,
+          "mse_de": 0.22919638480486584,
+          "pearson": 0.9911224842071533,
+          "pearson_de": 0.8947101634795871
+        },
+        "deeper_metrics_mean": {
+          "fold_change_gap_all": 0.16286376118659973,
+          "fold_change_gap_upreg_10": 16.650720596313477,
+          "fold_change_gap_upreg_3": 5.8612446784973145,
+          "frac_correct_direction_100": 0.6152380952380953,
+          "frac_correct_direction_20": 0.6714285714285714,
+          "frac_correct_direction_200": 0.5711904761904762,
+          "frac_correct_direction_20_nonzero": 0.7538402833018047,
+          "frac_correct_direction_50": 0.6495238095238095,
+          "frac_correct_direction_all": 0.41587616215961115,
+          "frac_in_range": 0.9947089947089948,
+          "frac_in_range_25_75": 0.5712042936832853,
+          "frac_in_range_40_60": 0.24096463371673457,
+          "frac_in_range_45_55": 0.11566823310520788,
+          "frac_sigma_below_1": 0.8151042873289667,
+          "frac_sigma_below_2": 0.9748513440463905,
+          "mean_sigma": 0.692968487739563,
+          "mse_top100_de": 0.07077523081430367,
+          "mse_top200_de": 0.04174955646019606,
+          "mse_top200_hvg": 0.04314459895803815,
+          "mse_top20_de": 0.2291963838395618,
+          "mse_top50_de": 0.11964788784583409,
+          "pearson_delta": 0.41591140627861023,
+          "pearson_delta_de": 0.5790684819221497,
+          "pearson_delta_top100_de": 0.5636014342308044,
+          "pearson_delta_top200_de": 0.5406960844993591,
+          "pearson_delta_top200_hvg": 0.46784424781799316,
+          "pearson_delta_top20_de": 0.5790684819221497,
+          "pearson_delta_top50_de": 0.5601593255996704,
+          "pearson_top100_de": 0.9720552563667297,
+          "pearson_top200_de": 0.9794216156005859,
+          "pearson_top200_hvg": 0.9761014580726624,
+          "pearson_top20_de": 0.8947101831436157,
+          "pearson_top50_de": 0.9601230621337891,
+          "std_sigma": 0.350789874792099
+        },
+        "distribution_metrics_mean": {
+          "cell_ot_w1": 17.37632768462416,
+          "cell_ot_w1_de": 2.994765071155734,
+          "cell_ot_w2": 17.607569343280424,
+          "cell_ot_w2_de": 3.086083515889084,
+          "emd": 17.37632768462416,
+          "emd_de": 2.994765071155734,
+          "n_pred_cells": 414.9047619047619,
+          "n_truth_cells": 414.9047619047619,
+          "w2": 17.607569343280424,
+          "w2_de": 3.086083515889084
+        },
+        "non_dropout_metrics_mean": {
+          "frac_0/1_direction_non_dropout": 0.36571373964912285,
+          "frac_0/1_direction_non_zero": 0.0,
+          "frac_0/1_direction_top20_non_dropout": 0.0,
+          "frac_correct_direction_non_dropout": 0.4214892406363241,
+          "frac_correct_direction_non_zero": 0.665380555189375,
+          "frac_correct_direction_top20_non_dropout": 0.7547619047619047,
+          "frac_in_range_25_75_non_dropout": 0.580952380952381,
+          "frac_in_range_40_60_non_dropout": 0.2595238095238096,
+          "frac_in_range_45_55_non_dropout": 0.1214285714285714,
+          "frac_in_range_non_dropout": 0.9976190476190476,
+          "frac_opposite_direction_non_dropout": 0.21279701971455317,
+          "frac_opposite_direction_non_zero": 0.33461944481062506,
+          "frac_opposite_direction_top20_non_dropout": 0.24523809523809526,
+          "frac_sigma_below_1_non_dropout": 0.8238095238095239,
+          "frac_sigma_below_2_non_dropout": 0.976190476190476,
+          "mean_sigma_non_dropout": 0.6665875315666199,
+          "mse_top20_de_non_dropout": 0.23820605483793078,
+          "pearson_delta_top20_de_non_dropout": 0.5752480030059814,
+          "pearson_top20_de_non_dropout": 0.8984600901603699,
+          "std_sigma_non_dropout": 0.34923797845840454
+        }
+      },
+      "evaluation_metadata": {
+        "device": "cuda",
+        "cuda_visible_devices": "1",
+        "dropped_conditions": {
+          "test": [],
+          "train": [
+            "ctrl+IER5L",
+            "ctrl+KIAA1804"
+          ],
+          "val": [
+            "ctrl+RHOXF2BB"
+          ]
+        },
+        "elapsed_seconds": 3144.003,
+        "started_at": "2026-10-06T17:20:08+00:00",
+        "finished_at": "2026-10-06T17:20:08+00:00"
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_3/summary.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "gears",
+      "fold": 4,
+      "status": "complete",
+      "slurm_job_id": "10080",
+      "metrics": {
+        "overall_metrics": {
+          "mse": 0.005727990693412721,
+          "mse_de": 0.22770309491955562,
+          "pearson": 0.983557403087616,
+          "pearson_de": 0.9164832516379233
+        },
+        "deeper_metrics_mean": {
+          "fold_change_gap_all": 0.19581535458564758,
+          "fold_change_gap_upreg_10": 33.83674621582031,
+          "fold_change_gap_upreg_3": 12.836441993713379,
+          "frac_correct_direction_100": 0.6305,
+          "frac_correct_direction_20": 0.66,
+          "frac_correct_direction_200": 0.5992500000000001,
+          "frac_correct_direction_20_nonzero": 0.7391836444429324,
+          "frac_correct_direction_50": 0.652,
+          "frac_correct_direction_all": 0.44398414271556,
+          "frac_in_range": 0.9889285714285713,
+          "frac_in_range_25_75": 0.6506657929703595,
+          "frac_in_range_40_60": 0.2691933713431392,
+          "frac_in_range_45_55": 0.17969310058706348,
+          "frac_sigma_below_1": 0.8166844737220122,
+          "frac_sigma_below_2": 0.9675396825396824,
+          "mean_sigma": 0.5924234390258789,
+          "mse_top100_de": 0.0791854471899569,
+          "mse_top200_de": 0.05015564318746328,
+          "mse_top200_hvg": 0.06975880982354284,
+          "mse_top20_de": 0.2277030911296606,
+          "mse_top50_de": 0.12648106925189495,
+          "pearson_delta": 0.3846096396446228,
+          "pearson_delta_de": 0.42235058546066284,
+          "pearson_delta_top100_de": 0.44754332304000854,
+          "pearson_delta_top200_de": 0.4656860828399658,
+          "pearson_delta_top200_hvg": 0.43309998512268066,
+          "pearson_delta_top20_de": 0.42235058546066284,
+          "pearson_delta_top50_de": 0.43173569440841675,
+          "pearson_top100_de": 0.9679661989212036,
+          "pearson_top200_de": 0.9773562550544739,
+          "pearson_top200_hvg": 0.9595869779586792,
+          "pearson_top20_de": 0.9164832830429077,
+          "pearson_top50_de": 0.9446504712104797,
+          "std_sigma": 0.4619004726409912
+        },
+        "distribution_metrics_mean": {
+          "cell_ot_w1": 17.80083120862763,
+          "cell_ot_w1_de": 3.0214859406802335,
+          "cell_ot_w2": 18.02723009007011,
+          "cell_ot_w2_de": 3.1066026470391153,
+          "emd": 17.80083120862763,
+          "emd_de": 3.0214859406802335,
+          "n_pred_cells": 504.1,
+          "n_truth_cells": 504.1,
+          "w2": 18.02723009007011,
+          "w2_de": 3.1066026470391153
+        },
+        "non_dropout_metrics_mean": {
+          "frac_0/1_direction_non_dropout": 0.35163154542115466,
+          "frac_0/1_direction_non_zero": 0.0,
+          "frac_0/1_direction_top20_non_dropout": 0.0,
+          "frac_correct_direction_non_dropout": 0.42939733680290926,
+          "frac_correct_direction_non_zero": 0.6631036923029627,
+          "frac_correct_direction_top20_non_dropout": 0.74,
+          "frac_in_range_25_75_non_dropout": 0.6599999999999999,
+          "frac_in_range_40_60_non_dropout": 0.27,
+          "frac_in_range_45_55_non_dropout": 0.18,
+          "frac_in_range_non_dropout": 0.9899999999999999,
+          "frac_opposite_direction_non_dropout": 0.21897111777593609,
+          "frac_opposite_direction_non_zero": 0.3368963076970373,
+          "frac_opposite_direction_top20_non_dropout": 0.26,
+          "frac_sigma_below_1_non_dropout": 0.8200000000000001,
+          "frac_sigma_below_2_non_dropout": 0.9674999999999999,
+          "mean_sigma_non_dropout": 0.5853935480117798,
+          "mse_top20_de_non_dropout": 0.24419913738965987,
+          "pearson_delta_top20_de_non_dropout": 0.4368976056575775,
+          "pearson_top20_de_non_dropout": 0.9114824533462524,
+          "std_sigma_non_dropout": 0.4609132707118988
+        }
+      },
+      "evaluation_metadata": {
+        "device": "cuda",
+        "cuda_visible_devices": "0",
+        "dropped_conditions": {
+          "test": [
+            "ctrl+IER5L"
+          ],
+          "train": [
+            "ctrl+KIAA1804",
+            "ctrl+RHOXF2BB"
+          ],
+          "val": []
+        },
+        "elapsed_seconds": 2929.04,
+        "started_at": "2026-10-06T18:00:15+00:00",
+        "finished_at": "2026-10-06T18:00:16+00:00"
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_4/summary.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "otgenepert",
+      "fold": 0,
+      "status": "completed_artifact_test_metrics_placeholder",
+      "metrics": {
+        "test/mse": 0.0,
+        "test/de_mse": 0.0,
+        "test/avg_pvalue": 0.9971994991197285,
+        "test/pseudo_bulked_pcc": 0.0,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.0,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/signflip_percentage": 0.0,
+        "test/singflip_percentage_de": 0.0,
+        "test/wass2_dist": 0.0,
+        "test/emd_dist": 0.0,
+        "test/sinkhorn_dist": 0.0,
+        "test/sliced_wasserstein_dist": 0.0,
+        "test/mmd": 0.0,
+        "ot_gene_pert/train_loss_final": 99.19583310021295,
+        "ot_gene_pert/val_loss_final": 105.24059634738498,
+        "ot_gene_pert/train_all_reconstruction_final": 0.0011896711859865012,
+        "ot_gene_pert/train_de_reconstruction_final": 0.0,
+        "ot_gene_pert/train_de_delta_pearson_final": 0.0,
+        "ot_gene_pert/val_all_reconstruction_final": 0.0015836167666647169,
+        "ot_gene_pert/val_de_reconstruction_final": 0.0,
+        "ot_gene_pert/val_de_delta_pearson_final": 0.0
+      },
+      "quality_note": "Included verbatim. The test metric fields are zero placeholders in the source artifact and are not valid performance measurements; train/validation fields are preserved.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/otgenepert/runs/norman/otgenepert/fold_0/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "otgenepert",
+      "fold": 1,
+      "status": "completed_artifact_test_metrics_placeholder",
+      "metrics": {
+        "test/mse": 0.0,
+        "test/de_mse": 0.0,
+        "test/avg_pvalue": 0.999346555488897,
+        "test/pseudo_bulked_pcc": 0.0,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.0,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/signflip_percentage": 0.0,
+        "test/singflip_percentage_de": 0.0,
+        "test/wass2_dist": 0.0,
+        "test/emd_dist": 0.0,
+        "test/sinkhorn_dist": 0.0,
+        "test/sliced_wasserstein_dist": 0.0,
+        "test/mmd": 0.0,
+        "ot_gene_pert/train_loss_final": 99.48864692365619,
+        "ot_gene_pert/val_loss_final": 116.12160068088107,
+        "ot_gene_pert/train_all_reconstruction_final": 0.0011185969740093332,
+        "ot_gene_pert/train_de_reconstruction_final": 0.0,
+        "ot_gene_pert/train_de_delta_pearson_final": 0.0,
+        "ot_gene_pert/val_all_reconstruction_final": 0.0023503960627648565,
+        "ot_gene_pert/val_de_reconstruction_final": 0.0,
+        "ot_gene_pert/val_de_delta_pearson_final": 0.0
+      },
+      "quality_note": "Included verbatim. The test metric fields are zero placeholders in the source artifact and are not valid performance measurements; train/validation fields are preserved.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/otgenepert/runs/norman/otgenepert/fold_1/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "otgenepert",
+      "fold": 2,
+      "status": "completed_artifact_test_metrics_placeholder",
+      "metrics": {
+        "test/mse": 0.0,
+        "test/de_mse": 0.0,
+        "test/avg_pvalue": 0.9989082617213368,
+        "test/pseudo_bulked_pcc": 0.0,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.0,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/signflip_percentage": 0.0,
+        "test/singflip_percentage_de": 0.0,
+        "test/wass2_dist": 0.0,
+        "test/emd_dist": 0.0,
+        "test/sinkhorn_dist": 0.0,
+        "test/sliced_wasserstein_dist": 0.0,
+        "test/mmd": 0.0,
+        "ot_gene_pert/train_loss_final": 95.22836663987901,
+        "ot_gene_pert/val_loss_final": 101.92533779144287,
+        "ot_gene_pert/train_all_reconstruction_final": 0.001116064287796487,
+        "ot_gene_pert/train_de_reconstruction_final": 0.0,
+        "ot_gene_pert/train_de_delta_pearson_final": 0.0,
+        "ot_gene_pert/val_all_reconstruction_final": 0.0013112679953337647,
+        "ot_gene_pert/val_de_reconstruction_final": 0.0,
+        "ot_gene_pert/val_de_delta_pearson_final": 0.0
+      },
+      "quality_note": "Included verbatim. The test metric fields are zero placeholders in the source artifact and are not valid performance measurements; train/validation fields are preserved.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/otgenepert/runs/norman/otgenepert/fold_2/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "otgenepert",
+      "fold": 3,
+      "status": "completed_artifact_test_metrics_placeholder",
+      "metrics": {
+        "test/mse": 0.0,
+        "test/de_mse": 0.0,
+        "test/avg_pvalue": 0.9999806958205142,
+        "test/pseudo_bulked_pcc": 0.0,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.0,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/signflip_percentage": 0.0,
+        "test/singflip_percentage_de": 0.0,
+        "test/wass2_dist": 0.0,
+        "test/emd_dist": 0.0,
+        "test/sinkhorn_dist": 0.0,
+        "test/sliced_wasserstein_dist": 0.0,
+        "test/mmd": 0.0,
+        "ot_gene_pert/train_loss_final": 105.48621728685167,
+        "ot_gene_pert/val_loss_final": 116.55729130336216,
+        "ot_gene_pert/train_all_reconstruction_final": 0.0017779834484422787,
+        "ot_gene_pert/train_de_reconstruction_final": 0.0,
+        "ot_gene_pert/train_de_delta_pearson_final": 0.0,
+        "ot_gene_pert/val_all_reconstruction_final": 0.0023829969660645084,
+        "ot_gene_pert/val_de_reconstruction_final": 0.0,
+        "ot_gene_pert/val_de_delta_pearson_final": 0.0
+      },
+      "quality_note": "Included verbatim. The test metric fields are zero placeholders in the source artifact and are not valid performance measurements; train/validation fields are preserved.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/otgenepert/runs/norman/otgenepert/fold_3/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "otgenepert",
+      "fold": 4,
+      "status": "completed_artifact_test_metrics_placeholder",
+      "metrics": {
+        "test/mse": 0.0,
+        "test/de_mse": 0.0,
+        "test/avg_pvalue": 0.9999356162481913,
+        "test/pseudo_bulked_pcc": 0.0,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.0,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/signflip_percentage": 0.0,
+        "test/singflip_percentage_de": 0.0,
+        "test/wass2_dist": 0.0,
+        "test/emd_dist": 0.0,
+        "test/sinkhorn_dist": 0.0,
+        "test/sliced_wasserstein_dist": 0.0,
+        "test/mmd": 0.0,
+        "ot_gene_pert/train_loss_final": 105.27748741902096,
+        "ot_gene_pert/val_loss_final": 103.77888827853732,
+        "ot_gene_pert/train_all_reconstruction_final": 0.0018828882102880785,
+        "ot_gene_pert/train_de_reconstruction_final": 0.0,
+        "ot_gene_pert/train_de_delta_pearson_final": 0.0,
+        "ot_gene_pert/val_all_reconstruction_final": 0.0018527570646256208,
+        "ot_gene_pert/val_de_reconstruction_final": 0.0,
+        "ot_gene_pert/val_de_delta_pearson_final": 0.0
+      },
+      "quality_note": "Included verbatim. The test metric fields are zero placeholders in the source artifact and are not valid performance measurements; train/validation fields are preserved.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/otgenepert/runs/norman/otgenepert/fold_4/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "ptrag",
+      "fold": 0,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.002390748929298882,
+        "test/de_mse": 0.18720503292830212,
+        "test/pseudo_bulked_pcc": 0.9927899564505035,
+        "test/pseudo_bulked_pcc_de": 0.9444634090367572,
+        "test/pseudo_bulked_delta_pcc": 0.3303690357661557,
+        "test/pseudo_bulked_delta_pcc_de": 0.4638143890724062,
+        "test/signflip_percentage": 0.489376563311152,
+        "test/singflip_percentage_de": 0.3261904761904762,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16990,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 4.714285714285714,
+        "test/deg_accuracy": 0.9939402520175564,
+        "test/deg_precision": 0.2357142857142857,
+        "test/deg_recall": 0.2357142857142857,
+        "test/deg_f1": 0.2357142857142857,
+        "test/deg_jaccard": 0.13838309387654352,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_0/ptrag/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "ptrag",
+      "fold": 1,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.002218821939701835,
+        "test/de_mse": 0.17575288259935665,
+        "test/pseudo_bulked_pcc": 0.99327634441723,
+        "test/pseudo_bulked_pcc_de": 0.8208110044388631,
+        "test/pseudo_bulked_delta_pcc": 0.17328169836299087,
+        "test/pseudo_bulked_delta_pcc_de": 0.18772758562795863,
+        "test/signflip_percentage": 0.48679975458964553,
+        "test/singflip_percentage_de": 0.42857142857142855,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16147,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 3.4761904761904763,
+        "test/deg_accuracy": 0.9934494313086978,
+        "test/deg_precision": 0.1738095238095238,
+        "test/deg_recall": 0.1738095238095238,
+        "test/deg_f1": 0.17380952380952383,
+        "test/deg_jaccard": 0.09884079532465202,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_1/ptrag/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "ptrag",
+      "fold": 3,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.003091227989422069,
+        "test/de_mse": 0.21419035368377254,
+        "test/pseudo_bulked_pcc": 0.9907376855466491,
+        "test/pseudo_bulked_pcc_de": 0.9066503810606631,
+        "test/pseudo_bulked_delta_pcc": 0.31093512468994455,
+        "test/pseudo_bulked_delta_pcc_de": 0.3977912671873495,
+        "test/signflip_percentage": 0.4879418566237198,
+        "test/singflip_percentage_de": 0.35714285714285715,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16066,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 4.333333333333333,
+        "test/deg_accuracy": 0.9937892302609845,
+        "test/deg_precision": 0.21666666666666665,
+        "test/deg_recall": 0.21666666666666665,
+        "test/deg_f1": 0.21666666666666665,
+        "test/deg_jaccard": 0.12870146787827202,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_3/ptrag/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "sclambda",
+      "fold": 0,
+      "status": "training_completed_test_metrics_unavailable",
+      "metrics": {
+        "training_loss_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 102.34431457519531
+          },
+          {
+            "epoch": 20,
+            "value": 88.66636657714844
+          },
+          {
+            "epoch": 30,
+            "value": 82.30763244628906
+          },
+          {
+            "epoch": 40,
+            "value": 86.67375183105469
+          },
+          {
+            "epoch": 50,
+            "value": 88.72692108154297
+          }
+        ],
+        "validation_delta_pearson_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 0.33629
+          },
+          {
+            "epoch": 20,
+            "value": 0.31706
+          },
+          {
+            "epoch": 30,
+            "value": 0.33263
+          },
+          {
+            "epoch": 40,
+            "value": 0.31948
+          },
+          {
+            "epoch": 50,
+            "value": 0.30094
+          }
+        ]
+      },
+      "measurement_scope": "Training and validation log metrics only; no held-out test inference/metrics artifact was produced.",
+      "source_artifact": "/scratch/saigum/prior_run_artifacts/sclambda/node_local_orchestrator/task_logs/norman_fold_0.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "sclambda",
+      "fold": 1,
+      "status": "training_completed_test_metrics_unavailable",
+      "metrics": {
+        "training_loss_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 91.94115447998047
+          },
+          {
+            "epoch": 20,
+            "value": 79.54942321777344
+          },
+          {
+            "epoch": 30,
+            "value": 88.61334228515625
+          },
+          {
+            "epoch": 40,
+            "value": 86.68704223632812
+          },
+          {
+            "epoch": 50,
+            "value": 92.87041473388672
+          }
+        ],
+        "validation_delta_pearson_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 0.35828
+          },
+          {
+            "epoch": 20,
+            "value": 0.33268
+          },
+          {
+            "epoch": 30,
+            "value": 0.35152
+          },
+          {
+            "epoch": 40,
+            "value": 0.37749
+          },
+          {
+            "epoch": 50,
+            "value": 0.3202
+          }
+        ]
+      },
+      "measurement_scope": "Training and validation log metrics only; no held-out test inference/metrics artifact was produced.",
+      "source_artifact": "/scratch/saigum/prior_run_artifacts/sclambda/node_local_orchestrator/task_logs/norman_fold_1.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "sclambda",
+      "fold": 2,
+      "status": "training_completed_test_metrics_unavailable",
+      "metrics": {
+        "training_loss_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 93.37059020996094
+          },
+          {
+            "epoch": 20,
+            "value": 84.23861694335938
+          },
+          {
+            "epoch": 30,
+            "value": 88.62943267822266
+          },
+          {
+            "epoch": 40,
+            "value": 82.25666046142578
+          },
+          {
+            "epoch": 50,
+            "value": 79.34430694580078
+          }
+        ],
+        "validation_delta_pearson_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 0.41848
+          },
+          {
+            "epoch": 20,
+            "value": 0.39593
+          },
+          {
+            "epoch": 30,
+            "value": 0.40794
+          },
+          {
+            "epoch": 40,
+            "value": 0.42388
+          },
+          {
+            "epoch": 50,
+            "value": 0.4255
+          }
+        ]
+      },
+      "measurement_scope": "Training and validation log metrics only; no held-out test inference/metrics artifact was produced.",
+      "source_artifact": "/scratch/saigum/prior_run_artifacts/sclambda/node_local_orchestrator/task_logs/norman_fold_2.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "sclambda",
+      "fold": 3,
+      "status": "training_completed_test_metrics_unavailable",
+      "metrics": {
+        "training_loss_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 91.83305358886719
+          },
+          {
+            "epoch": 20,
+            "value": 101.94615936279297
+          },
+          {
+            "epoch": 30,
+            "value": 78.9997787475586
+          },
+          {
+            "epoch": 40,
+            "value": 92.69641876220703
+          },
+          {
+            "epoch": 50,
+            "value": 85.11638641357422
+          }
+        ],
+        "validation_delta_pearson_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 0.46602
+          },
+          {
+            "epoch": 20,
+            "value": 0.50371
+          },
+          {
+            "epoch": 30,
+            "value": 0.44977
+          },
+          {
+            "epoch": 40,
+            "value": 0.43636
+          },
+          {
+            "epoch": 50,
+            "value": 0.42254
+          }
+        ]
+      },
+      "measurement_scope": "Training and validation log metrics only; no held-out test inference/metrics artifact was produced.",
+      "source_artifact": "/scratch/saigum/prior_run_artifacts/sclambda/node_local_orchestrator/task_logs/norman_fold_3.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "sclambda",
+      "fold": 4,
+      "status": "training_completed_test_metrics_unavailable",
+      "metrics": {
+        "training_loss_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 88.84577178955078
+          },
+          {
+            "epoch": 20,
+            "value": 72.57200622558594
+          },
+          {
+            "epoch": 30,
+            "value": 86.37909698486328
+          },
+          {
+            "epoch": 40,
+            "value": 94.2313232421875
+          },
+          {
+            "epoch": 50,
+            "value": 75.9201431274414
+          }
+        ],
+        "validation_delta_pearson_at_epoch": [
+          {
+            "epoch": 10,
+            "value": 0.25122
+          },
+          {
+            "epoch": 20,
+            "value": 0.29945
+          },
+          {
+            "epoch": 30,
+            "value": 0.29486
+          },
+          {
+            "epoch": 40,
+            "value": 0.28997
+          },
+          {
+            "epoch": 50,
+            "value": 0.30306
+          }
+        ]
+      },
+      "measurement_scope": "Training and validation log metrics only; no held-out test inference/metrics artifact was produced.",
+      "source_artifact": "/scratch/saigum/prior_run_artifacts/sclambda/node_local_orchestrator/task_logs/norman_fold_4.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "state",
+      "fold": 0,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.0026760876672120675,
+        "test/de_mse": 0.23324731621237116,
+        "test/pseudo_bulked_pcc": 0.9918298199028702,
+        "test/pseudo_bulked_pcc_de": 0.9212237661743815,
+        "test/pseudo_bulked_delta_pcc": 0.22391229084131797,
+        "test/pseudo_bulked_delta_pcc_de": 0.4196309910337057,
+        "test/signflip_percentage": 0.5518806928123082,
+        "test/singflip_percentage_de": 0.35952380952380947,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16990,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 3.9523809523809526,
+        "test/deg_accuracy": 0.9936382085044128,
+        "test/deg_precision": 0.19761904761904764,
+        "test/deg_recall": 0.19761904761904764,
+        "test/deg_f1": 0.19761904761904764,
+        "test/deg_jaccard": 0.1145910208307663,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_0/state/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "state",
+      "fold": 1,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.002190016491416221,
+        "test/de_mse": 0.15596069720257738,
+        "test/pseudo_bulked_pcc": 0.9932600497801513,
+        "test/pseudo_bulked_pcc_de": 0.7941592127072884,
+        "test/pseudo_bulked_delta_pcc": 0.17767308241350127,
+        "test/pseudo_bulked_delta_pcc_de": 0.27930895783997417,
+        "test/signflip_percentage": 0.5148992401717871,
+        "test/singflip_percentage_de": 0.4142857142857143,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16147,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 3.142857142857143,
+        "test/deg_accuracy": 0.9933172872716977,
+        "test/deg_precision": 0.15714285714285714,
+        "test/deg_recall": 0.15714285714285714,
+        "test/deg_f1": 0.15714285714285714,
+        "test/deg_jaccard": 0.08910659806281213,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_1/state/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "state",
+      "fold": 2,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.005004253219037007,
+        "test/de_mse": 0.397231422187317,
+        "test/pseudo_bulked_pcc": 0.984971640661637,
+        "test/pseudo_bulked_pcc_de": 0.827997128944566,
+        "test/pseudo_bulked_delta_pcc": 0.12664887422390397,
+        "test/pseudo_bulked_delta_pcc_de": 0.1948499461242931,
+        "test/signflip_percentage": 0.48107036669970266,
+        "test/singflip_percentage_de": 0.4238095238095238,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 18207,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 2.0952380952380953,
+        "test/deg_accuracy": 0.9929019774411252,
+        "test/deg_precision": 0.10476190476190475,
+        "test/deg_recall": 0.10476190476190475,
+        "test/deg_f1": 0.10476190476190475,
+        "test/deg_jaccard": 0.05714813985490674,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_2/state/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "state",
+      "fold": 3,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.003031162827807878,
+        "test/de_mse": 0.2606447092479184,
+        "test/pseudo_bulked_pcc": 0.9917826496824412,
+        "test/pseudo_bulked_pcc_de": 0.8898285851836851,
+        "test/pseudo_bulked_delta_pcc": 0.18447987998340698,
+        "test/pseudo_bulked_delta_pcc_de": 0.30509970522321,
+        "test/signflip_percentage": 0.5455094624569352,
+        "test/singflip_percentage_de": 0.44999999999999996,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 16066,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 2.1904761904761907,
+        "test/deg_accuracy": 0.9929397328802682,
+        "test/deg_precision": 0.10952380952380951,
+        "test/deg_recall": 0.10952380952380951,
+        "test/deg_f1": 0.10952380952380951,
+        "test/deg_jaccard": 0.059659442675807105,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_3/state/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "state",
+      "fold": 4,
+      "status": "complete",
+      "slurm_job_id": "10447",
+      "metrics": {
+        "test/mse": 0.0025588570556248583,
+        "test/de_mse": 0.21683891694105806,
+        "test/pseudo_bulked_pcc": 0.9924036993931467,
+        "test/pseudo_bulked_pcc_de": 0.9287150344126227,
+        "test/pseudo_bulked_delta_pcc": 0.30369343418723393,
+        "test/pseudo_bulked_delta_pcc_de": 0.3960046056989724,
+        "test/signflip_percentage": 0.5042616451932608,
+        "test/singflip_percentage_de": 0.3119047619047619,
+        "test/n_test_conditions": 21,
+        "test/n_de_missing_conditions": 0,
+        "test/n_test_cells": 17762,
+        "test/n_control_cells": 7353,
+        "test/pvalue_skipped": true,
+        "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+        "test/distribution_metrics_approximate": false,
+        "test/distribution_sample_size": 0,
+        "test/deg_scored_conditions": 21,
+        "test/deg_overlap": 4.285714285714286,
+        "test/deg_accuracy": 0.993770352541413,
+        "test/deg_precision": 0.21428571428571427,
+        "test/deg_recall": 0.21428571428571427,
+        "test/deg_f1": 0.21428571428571427,
+        "test/deg_jaccard": 0.12866551173525506,
+        "test/deg_true_count": 20.0,
+        "test/deg_predicted_count": 20.0
+      },
+      "source_artifact": "/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007/runs/norman/fold_4/state/metrics/metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "txpert",
+      "fold": 0,
+      "status": "completed_recomputed_test_metrics",
+      "metrics": {
+        "test/mse": 0.0018324220126810214,
+        "test/de_mse": 0.126700099381959,
+        "test/avg_pvalue": 0.9745587706565857,
+        "test/pseudo_bulked_pcc": 0.9949194923523934,
+        "test/pseudo_bulked_pcc_de": 0.8964741287692901,
+        "test/pseudo_bulked_delta_pcc": 0.6547994707380572,
+        "test/pseudo_bulked_delta_pcc_de": 0.5256434086590044,
+        "test/signflip_percentage": 0.4970532165419671,
+        "test/singflip_percentage_de": 0.29354839459542303,
+        "test/wass2_dist": 14.258935973466867,
+        "test/emd_dist": 14.00799271323175,
+        "test/sinkhorn_dist": 10015.164661447572,
+        "test/sliced_wasserstein_dist": 0.2124570286081683,
+        "test/mmd": 0.9999996558312447,
+        "test/n_test_conditions": 31,
+        "test/n_predicted_conditions": 31,
+        "test/n_de_conditions": 31,
+        "test/pvalue_reference_size": 2048,
+        "test/pvalue_approximate": true
+      },
+      "additional_training_logger_values": {
+        "kl_div_intrinsic": 0.0,
+        "recon_loss": 0.03722686693072319,
+        "test_fast_retrieval": 0.6252381205558777,
+        "test_pearson_delta": 0.5289581418037415,
+        "val_pearson_delta": 0.5055445432662964
+      },
+      "logger_values_note": "Legacy TxPert logger extract; these are preserved separately and are not substituted for the recomputed test metrics.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918/runs/norman/txpert/fold_0/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "txpert",
+      "fold": 1,
+      "status": "completed_recomputed_test_metrics",
+      "metrics": {
+        "test/mse": 0.0017959240532945842,
+        "test/de_mse": 0.12385941602115054,
+        "test/avg_pvalue": 1.0,
+        "test/pseudo_bulked_pcc": 0.9950207054615021,
+        "test/pseudo_bulked_pcc_de": 0.9362340788046519,
+        "test/pseudo_bulked_delta_pcc": 0.6117919847369194,
+        "test/pseudo_bulked_delta_pcc_de": 0.629820066690445,
+        "test/signflip_percentage": 0.528398060798645,
+        "test/singflip_percentage_de": 0.32333333839972817,
+        "test/wass2_dist": 13.923296231778886,
+        "test/emd_dist": 13.666515571853976,
+        "test/sinkhorn_dist": 9750.850382578235,
+        "test/sliced_wasserstein_dist": 0.20554156253735226,
+        "test/mmd": 1.0000005265076954,
+        "test/n_test_conditions": 31,
+        "test/n_predicted_conditions": 30,
+        "test/n_de_conditions": 30,
+        "test/pvalue_reference_size": 2048,
+        "test/pvalue_approximate": true
+      },
+      "additional_training_logger_values": {
+        "kl_div_intrinsic": 0.0,
+        "recon_loss": 0.034387022256851196,
+        "test_fast_retrieval": 0.5184999704360962,
+        "test_pearson_delta": 0.42333394289016724,
+        "val_pearson_delta": 0.5917806625366211
+      },
+      "logger_values_note": "Legacy TxPert logger extract; these are preserved separately and are not substituted for the recomputed test metrics.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918/runs/norman/txpert/fold_1/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "txpert",
+      "fold": 2,
+      "status": "completed_recomputed_test_metrics",
+      "metrics": {
+        "test/mse": 0.0017728206096632806,
+        "test/de_mse": 0.1779532744933801,
+        "test/avg_pvalue": 0.9771491289138794,
+        "test/pseudo_bulked_pcc": 0.9951313755341938,
+        "test/pseudo_bulked_pcc_de": 0.9254233155931745,
+        "test/pseudo_bulked_delta_pcc": 0.7547962665557861,
+        "test/pseudo_bulked_delta_pcc_de": 0.6936156217541013,
+        "test/signflip_percentage": 0.4954844979303224,
+        "test/singflip_percentage_de": 0.2642857203526156,
+        "test/wass2_dist": 14.24748330842282,
+        "test/emd_dist": 13.989949788455776,
+        "test/sinkhorn_dist": 9761.089241656678,
+        "test/sliced_wasserstein_dist": 0.21272135845252446,
+        "test/mmd": 0.9999991868223462,
+        "test/n_test_conditions": 30,
+        "test/n_predicted_conditions": 28,
+        "test/n_de_conditions": 28,
+        "test/pvalue_reference_size": 2048,
+        "test/pvalue_approximate": true
+      },
+      "additional_training_logger_values": {
+        "kl_div_intrinsic": 0.0,
+        "recon_loss": 0.03525019437074661,
+        "test_fast_retrieval": 0.5149999856948853,
+        "test_pearson_delta": 0.4760625958442688,
+        "val_pearson_delta": 0.5589115619659424
+      },
+      "logger_values_note": "Legacy TxPert logger extract; these are preserved separately and are not substituted for the recomputed test metrics.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918/runs/norman/txpert/fold_2/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "txpert",
+      "fold": 3,
+      "status": "completed_recomputed_test_metrics",
+      "metrics": {
+        "test/mse": 0.002013011165642335,
+        "test/de_mse": 0.18489278140477836,
+        "test/avg_pvalue": 1.0,
+        "test/pseudo_bulked_pcc": 0.9944899876912435,
+        "test/pseudo_bulked_pcc_de": 0.9215211033821106,
+        "test/pseudo_bulked_delta_pcc": 0.564964274254938,
+        "test/pseudo_bulked_delta_pcc_de": 0.6068425444265206,
+        "test/signflip_percentage": 0.5071418126424153,
+        "test/singflip_percentage_de": 0.29500000464419524,
+        "test/wass2_dist": 14.03645111045619,
+        "test/emd_dist": 13.803780686085767,
+        "test/sinkhorn_dist": 10550.78082415947,
+        "test/sliced_wasserstein_dist": 0.20735061864058177,
+        "test/mmd": 0.9999996682008108,
+        "test/n_test_conditions": 30,
+        "test/n_predicted_conditions": 30,
+        "test/n_de_conditions": 30,
+        "test/pvalue_reference_size": 2048,
+        "test/pvalue_approximate": true
+      },
+      "additional_training_logger_values": {
+        "kl_div_intrinsic": 0.0,
+        "recon_loss": 0.03736497834324837,
+        "test_fast_retrieval": 0.5561904907226562,
+        "test_pearson_delta": 0.49749183654785156,
+        "val_pearson_delta": 0.5895651578903198
+      },
+      "logger_values_note": "Legacy TxPert logger extract; these are preserved separately and are not substituted for the recomputed test metrics.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918/runs/norman/txpert/fold_3/ot_gene_pert_metrics.json"
+    },
+    {
+      "dataset": "norman",
+      "model": "txpert",
+      "fold": 4,
+      "status": "completed_recomputed_test_metrics",
+      "metrics": {
+        "test/mse": 0.001307646326463798,
+        "test/de_mse": 0.10336313129489005,
+        "test/avg_pvalue": 1.0,
+        "test/pseudo_bulked_pcc": 0.9964122237830326,
+        "test/pseudo_bulked_pcc_de": 0.919192086006033,
+        "test/pseudo_bulked_delta_pcc": 0.6487253236359564,
+        "test/pseudo_bulked_delta_pcc_de": 0.6304479590135401,
+        "test/signflip_percentage": 0.5096326511481712,
+        "test/singflip_percentage_de": 0.2965517322821864,
+        "test/wass2_dist": 13.911735419714198,
+        "test/emd_dist": 13.663156656839051,
+        "test/sinkhorn_dist": 9828.011527638033,
+        "test/sliced_wasserstein_dist": 0.2069077388993625,
+        "test/mmd": 1.0000001192092896,
+        "test/n_test_conditions": 30,
+        "test/n_predicted_conditions": 29,
+        "test/n_de_conditions": 29,
+        "test/pvalue_reference_size": 2048,
+        "test/pvalue_approximate": true
+      },
+      "additional_training_logger_values": {
+        "kl_div_intrinsic": 0.0,
+        "recon_loss": 0.036092452704906464,
+        "test_fast_retrieval": 0.4653613865375519,
+        "test_pearson_delta": 0.4112836420536041,
+        "val_pearson_delta": 0.40607979893684387
+      },
+      "logger_values_note": "Legacy TxPert logger extract; these are preserved separately and are not substituted for the recomputed test metrics.",
+      "source_artifact": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918/runs/norman/txpert/fold_4/ot_gene_pert_metrics.json"
+    }
+  ],
+  "runs_without_metrics": [
+    {
+      "dataset": "norman",
+      "model": "ptrag",
+      "fold": 2,
+      "status": "train_failed",
+      "reason": "CUDA out of memory during first training batch; no metrics artifact"
+    },
+    {
+      "dataset": "norman",
+      "model": "ptrag",
+      "fold": 4,
+      "status": "train_failed",
+      "reason": "CUDA out of memory during first training batch; no metrics artifact"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gears",
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "dataset_setup_failed",
+      "reason": "GEARS attempted to load gene2go_all.pkl before staging the validated resource; a 199-byte HTML response was saved instead. No folds produced metrics."
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gears",
+      "folds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "status": "dataset_setup_failed",
+      "reason": "GEARS attempted to load gene2go_all.pkl before staging the validated resource; a 199-byte HTML response was saved instead. No folds produced metrics."
+    }
+  ],
+  "notes": [
+    "Fold-level values only; no cross-fold means were synthesized.",
+    "GEARS Norman metrics came from completed job 10080; STATE/PT-RAG metrics came from job 10447.",
+    "OT-GenePert source test values are preserved verbatim, but the source artifact has zero placeholders for test metrics; do not interpret them as measured performance.",
+    "TxPert rows contain recomputed held-out test metrics; earlier logger values are included separately for completeness.",
+    "scLAMBDA completed training and has logged train/validation values, but no held-out test metric artifact was found.",
+    "Replogle GEARS produced no metrics; its dataset setup failed before any fold ran. PT-RAG Norman folds 2 and 4 failed from CUDA OOM."
+  ]
+}

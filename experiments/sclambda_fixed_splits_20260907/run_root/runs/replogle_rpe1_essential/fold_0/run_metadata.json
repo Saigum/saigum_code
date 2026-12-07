@@ -1,0 +1,24 @@
+{
+  "dataset": "replogle_rpe1_essential",
+  "fold": 0,
+  "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+  "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_0.json",
+  "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+  "seed": 1,
+  "epochs": 50,
+  "batch_size": 64,
+  "latent_dim": 30,
+  "hidden_dim": 512,
+  "lambda_mi": 200.0,
+  "retrieval": false,
+  "retrieval_top_k": 5,
+  "retrieval_temperature": 0.1,
+  "multi_gene": false,
+  "n_cells": 162733,
+  "n_genes": 5000,
+  "split_cell_counts": {
+    "train": 121254,
+    "val": 11973,
+    "test": 29506
+  }
+}

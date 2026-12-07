@@ -1,0 +1,12 @@
+{
+  "task": {
+    "dataset": "norman",
+    "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+    "fold": 2,
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+    "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+  },
+  "error": "AcceleratorError('CUDA error: device-side assert triggered\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+  "rank": 1
+}

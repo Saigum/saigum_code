@@ -1,0 +1,10 @@
+==========================================
+SLURM_JOB_ID = 2722486
+SLURM_NODELIST = gnode071
+SLURM_JOB_GPUS = 0
+==========================================
+=== 2026-09-29T10:53:53+05:30 [slurm 2722486] start on gnode071 gpu=0
+index, name, compute_cap
+0, NVIDIA GeForce RTX 2080 Ti, 7.5
+=== 2026-09-29T10:53:54+05:30 [slurm 2722486] TRAIN START replogle_rpe1_essential fold0
+slurmstepd: error: *** JOB 2722486 ON gnode071 CANCELLED AT 2026-09-29T11:02:57 ***

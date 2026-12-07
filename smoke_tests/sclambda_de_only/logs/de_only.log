@@ -1,0 +1,67 @@
+[path_rewrite] /scratch/saigum/scLAMBDA -> /scratch/saigum_code/src/scLAMBDA (2 literal(s))
+[path_rewrite] /scratch/saigum/DistributedscNOT -> /scratch/saigum_code/smoke_tests/sclambda_de_only/shim_dscnot_20260913 (1 literal(s))
+[de-only] adamson fold 0: ARHGAP22+ctrl (1/18)
+[de-only] adamson fold 0: CARS+ctrl (2/18)
+[de-only] adamson fold 0: CCND3+ctrl (3/18)
+[de-only] adamson fold 0: DAD1+ctrl (4/18)
+[de-only] adamson fold 0: DDOST+ctrl (5/18)
+[de-only] adamson fold 0: EIF2S1+ctrl (6/18)
+[de-only] adamson fold 0: FECH+ctrl (7/18)
+[de-only] adamson fold 0: HARS+ctrl (8/18)
+[de-only] adamson fold 0: HSPA9+ctrl (9/18)
+[de-only] adamson fold 0: MRGBP+ctrl (10/18)
+[de-only] adamson fold 0: MTHFD1+ctrl (11/18)
+[de-only] adamson fold 0: OST4+ctrl (12/18)
+[de-only] adamson fold 0: SARS+ctrl (13/18)
+[de-only] adamson fold 0: SEC61B+ctrl (14/18)
+[de-only] adamson fold 0: SEC61G+ctrl (15/18)
+[de-only] adamson fold 0: SLMO2+ctrl (16/18)
+[de-only] adamson fold 0: TIMM23+ctrl (17/18)
+[de-only] adamson fold 0: ZNF326+ctrl (18/18)
+{
+  "dataset": "adamson",
+  "fold": 0,
+  "metrics_path": "/tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/sclambda_de_only/run_root/evaluation/runs/adamson/fold_0/sclambda_test_metrics.json",
+  "test/de_mse": 0.46185627828041714,
+  "test/pseudo_bulked_pcc_de": 0.8647345675622186,
+  "test/pseudo_bulked_delta_pcc_de": -0.01869747142560641,
+  "test/n_de_scored_conditions": 18,
+  "test/de_gene_count": 20
+}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/sclambda_de_only/path_rewrite_wrapper.py
+TRACE benchmark_runs.evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/smoke_tests/sclambda_de_only/shim_dscnot_20260913/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE evaluate_sclambda_fixed_split_test_lowmem -> /scratch/saigum_code/src/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py
+TRACE run_sclambda_fixed_split -> /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py
+TRACE sclambda -> /scratch/saigum_code/src/scLAMBDA/sclambda/__init__.py
+TRACE sclambda.model -> /scratch/saigum_code/src/scLAMBDA/sclambda/model.py
+TRACE sclambda.networks -> /scratch/saigum_code/src/scLAMBDA/sclambda/networks.py
+TRACE sclambda.retrieval -> /scratch/saigum_code/src/scLAMBDA/sclambda/retrieval.py
+TRACE sclambda.utils -> /scratch/saigum_code/src/scLAMBDA/sclambda/utils.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/sclambda_de_only/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/sclambda_de_only/_ops.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/sclambda_de_only/path_rewrite_wrapper.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -B /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/sclambda_de_only/path_rewrite_wrapper.py --sclambda-root /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/sclambda_de_only/run_root --dataset adamson --fold 0 --output-root /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/sclambda_de_only/run_root/evaluation --gpu-id 0 --prediction-batch-size 16 --prediction-control-cells 0"
+	User time (seconds): 44.66
+	System time (seconds): 5.86
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2730232
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 233
+	Minor (reclaiming a frame) page faults: 1254910
+	Voluntary context switches: 10423
+	Involuntary context switches: 361
+	Swaps: 0
+	File system inputs: 43424
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

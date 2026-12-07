@@ -1,0 +1,16 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (162733, 5000)
+Shape after filtering: (162733, 5000)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11396, Perturbed: 43927
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11385, Perturbed: 15575
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11378, Perturbed: 4526
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5000 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+Avg Wasserstein-2 Distance: 28.1058
+Avg Exact EMD (euclidean): 27.8199

@@ -1,0 +1,60 @@
+
+#### adamson: folds [0, 1, 2, 3, 4]; paired n per fold/subset [(0, 'all', 13), (0, 'measured', 13), (1, 'all', 15), (1, 'measured', 15), (2, 'all', 12), (2, 'measured', 12), (3, 'all', 15), (3, 'measured', 15), (4, 'all', 17), (4, 'measured', 17)]
+-- all
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.8171    0.1310    0.9635    0.0833    0.0045    0.7574   per-fold dpcc_de 0.591 0.899 0.927 0.823 0.847
+C0-TA       0.8114    0.1391    0.9691    0.1037    0.0055    0.6940   per-fold dpcc_de 0.661 0.943 0.617 0.914 0.922
+TAR         0.9167    0.0761    0.9810    0.0546    0.0030    0.8327   per-fold dpcc_de 0.827 0.967 0.974 0.842 0.974
+TxPert      0.7366    0.2963    0.9660    0.1410    0.0097    0.6651   per-fold dpcc_de 0.703 0.684 0.634 0.899 0.763
+-- measured
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.8171    0.1310    0.9635    0.0833    0.0045    0.7574   per-fold dpcc_de 0.591 0.899 0.927 0.823 0.847
+C0-TA       0.8114    0.1391    0.9691    0.1037    0.0055    0.6940   per-fold dpcc_de 0.661 0.943 0.617 0.914 0.922
+TAR         0.9167    0.0761    0.9810    0.0546    0.0030    0.8327   per-fold dpcc_de 0.827 0.967 0.974 0.842 0.974
+TxPert      0.7366    0.2963    0.9660    0.1410    0.0097    0.6651   per-fold dpcc_de 0.703 0.684 0.634 0.899 0.763
+C0 W2/Sinkhorn (all scored, folds [0, 1, 2, 3, 4]): W2 22.271  Sinkhorn 9682.9  n_scored [14, 15, 13, 16, 17]
+C0-TA W2/Sinkhorn (all scored, folds [0, 1, 2, 3, 4]): W2 22.356  Sinkhorn 9722.5  n_scored [14, 15, 13, 16, 17]
+
+#### replogle_k562_essential: folds [0, 1, 2]; paired n per fold/subset [(0, 'all', 212), (0, 'measured', 75), (0, 'unmeasured', 137), (1, 'all', 214), (1, 'measured', 87), (1, 'unmeasured', 127), (2, 'all', 211), (2, 'measured', 80), (2, 'unmeasured', 131)]
+-- all
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.6880    0.0941    0.9340    0.1790    0.0052    0.5698   per-fold dpcc_de 0.677 0.662 0.726
+C0-TA       0.7482    0.0778    0.9418    0.1805    0.0052    0.5687   per-fold dpcc_de 0.718 0.728 0.798
+TAR         0.7668    0.0798       nan       nan       nan    0.5825   per-fold dpcc_de 0.765 0.740 0.795
+TxPert      0.6551    0.1124    0.9298    0.1943    0.0054    0.5527   per-fold dpcc_de 0.671 0.641 0.653
+-- measured
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.6179    0.1271    0.9258    0.1956    0.0055    0.5722   per-fold dpcc_de 0.616 0.595 0.642
+C0-TA       0.8040    0.0825    0.9476    0.1803    0.0054    0.5827   per-fold dpcc_de 0.778 0.789 0.845
+TAR         0.8182    0.0869       nan       nan       nan    0.5958   per-fold dpcc_de 0.818 0.796 0.841
+TxPert      0.5822    0.1491    0.9217    0.2084    0.0058    0.5443   per-fold dpcc_de 0.590 0.583 0.574
+-- unmeasured
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.7312    0.0739    0.9391    0.1692    0.0051    0.5681   per-fold dpcc_de 0.710 0.707 0.777
+C0-TA       0.7138    0.0750    0.9381    0.1804    0.0051    0.5597   per-fold dpcc_de 0.686 0.686 0.770
+TAR         0.7351    0.0755       nan       nan       nan    0.5742   per-fold dpcc_de 0.736 0.701 0.768
+TxPert      0.6994    0.0900    0.9348    0.1865    0.0052    0.5575   per-fold dpcc_de 0.716 0.681 0.702
+C0 W2/Sinkhorn (all scored, folds [0, 1, 2]): W2 29.064  Sinkhorn 9666.0  n_scored [213, 215, 212]
+C0-TA W2/Sinkhorn (all scored, folds [0, 1, 2]): W2 29.058  Sinkhorn 9672.6  n_scored [213, 215, 212]
+
+#### replogle_rpe1_essential: folds [0, 1, 2, 3, 4]; paired n per fold/subset [(0, 'all', 299), (0, 'measured', 125), (0, 'unmeasured', 174), (1, 'all', 303), (1, 'measured', 148), (1, 'unmeasured', 155), (2, 'all', 303), (2, 'measured', 114), (2, 'unmeasured', 189), (3, 'all', 300), (3, 'measured', 121), (3, 'unmeasured', 179), (4, 'all', 297), (4, 'measured', 123), (4, 'unmeasured', 174)]
+-- all
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.6788    0.0937    0.7281    0.1774    0.0099    0.6459   per-fold dpcc_de 0.683 0.657 0.692 0.646 0.716
+C0-TA       0.7434    0.0821    0.7401    0.1656    0.0097    0.6554   per-fold dpcc_de 0.745 0.723 0.727 0.735 0.787
+TAR         0.7547    0.0833    0.7473    0.1668    0.0091    0.6671   per-fold dpcc_de 0.762 0.739 0.734 0.749 0.789
+TxPert      0.6811    0.1050    0.7316    0.1843    0.0102    0.6501   per-fold dpcc_de 0.675 0.641 0.695 0.673 0.722
+-- measured
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.6460    0.0967    0.7095    0.1792    0.0096    0.6582   per-fold dpcc_de 0.624 0.645 0.678 0.591 0.692
+C0-TA       0.7742    0.0781    0.7356    0.1582    0.0096    0.6686   per-fold dpcc_de 0.723 0.789 0.776 0.756 0.826
+TAR         0.7911    0.0795    0.7427    0.1560    0.0088    0.6825   per-fold dpcc_de 0.763 0.795 0.786 0.772 0.840
+TxPert      0.6488    0.1138    0.7129    0.1818    0.0098    0.6618   per-fold dpcc_de 0.619 0.632 0.685 0.603 0.706
+-- unmeasured
+model      dpcc_de    de_mse    pcc_de   flip_de       mse      dpcc
+C0          0.7020    0.0909    0.7412    0.1762    0.0101    0.6373   per-fold dpcc_de 0.726 0.667 0.701 0.682 0.733
+C0-TA       0.7195    0.0847    0.7428    0.1717    0.0099    0.6458   per-fold dpcc_de 0.760 0.660 0.697 0.722 0.759
+TAR         0.7275    0.0855    0.7502    0.1752    0.0093    0.6560   per-fold dpcc_de 0.762 0.686 0.702 0.734 0.754
+TxPert      0.7039    0.0979    0.7449    0.1866    0.0104    0.6419   per-fold dpcc_de 0.716 0.649 0.700 0.721 0.733
+C0 W2/Sinkhorn (all scored, folds [0, 1, 2, 3, 4]): W2 28.112  Sinkhorn 9462.5  n_scored [300, 304, 304, 302, 297]
+C0-TA W2/Sinkhorn (all scored, folds [0, 1, 2, 3, 4]): W2 28.095  Sinkhorn 9456.8  n_scored [300, 304, 304, 302, 297]

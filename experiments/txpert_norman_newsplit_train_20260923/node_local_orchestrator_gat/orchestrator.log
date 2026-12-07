@@ -1,0 +1,24 @@
+[2026-09-23 16:47:31] Starting node-local orchestrator with 5 pending tasks; gpu_ids=[0], max_parallel=1
+[2026-09-23 16:47:31] Started norman:gat:fold0 on GPU 0
+[2026-09-23 16:48:32] Failed norman:gat:fold0 on GPU 0 with returncode=1
+[2026-09-23 16:48:47] Started norman:gat:fold1 on GPU 0
+[2026-09-23 16:49:17] Failed norman:gat:fold1 on GPU 0 with returncode=1
+[2026-09-23 16:49:32] Started norman:gat:fold2 on GPU 0
+[2026-09-23 16:50:02] Failed norman:gat:fold2 on GPU 0 with returncode=1
+[2026-09-23 16:50:17] Started norman:gat:fold3 on GPU 0
+[2026-09-23 16:50:47] Failed norman:gat:fold3 on GPU 0 with returncode=1
+[2026-09-23 16:51:02] Started norman:gat:fold4 on GPU 0
+[2026-09-23 16:51:32] Failed norman:gat:fold4 on GPU 0 with returncode=1
+[2026-09-23 16:51:32] All tasks have either completed, already existed, or failed.
+[2026-09-24 22:38:58] Starting node-local orchestrator with 5 pending tasks; gpu_ids=[0], max_parallel=1
+[2026-09-24 22:38:58] Started norman:gat:fold0 on GPU 0
+[2026-09-25 00:19:04] Completed norman:gat:fold0 on GPU 0
+[2026-09-25 00:19:19] Started norman:gat:fold1 on GPU 0
+[2026-09-25 01:59:55] Completed norman:gat:fold1 on GPU 0
+[2026-09-25 02:00:10] Started norman:gat:fold2 on GPU 0
+[2026-09-25 03:40:31] Completed norman:gat:fold2 on GPU 0
+[2026-09-25 03:40:46] Started norman:gat:fold3 on GPU 0
+[2026-09-25 05:20:07] Completed norman:gat:fold3 on GPU 0
+[2026-09-25 05:20:22] Started norman:gat:fold4 on GPU 0
+[2026-09-25 06:59:43] Completed norman:gat:fold4 on GPU 0
+[2026-09-25 06:59:43] All tasks have either completed, already existed, or failed.

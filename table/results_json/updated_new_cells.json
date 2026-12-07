@@ -1,0 +1,1766 @@
+{
+ "filled": [
+  "adamson|TAR|pcc",
+  "adamson|scLAMBDA|flip_de",
+  "adamson|TAR|w2",
+  "adamson|TAR|emd",
+  "adamson|TAR|deg_overlap",
+  "adamson|C0-TA|deg_overlap",
+  "adamson|scLAMBDA|deg_overlap",
+  "adamson|OTGenePert|deg_overlap",
+  "adamson|TxPert|deg_overlap",
+  "adamson|TAR|deg_accuracy",
+  "adamson|C0-TA|deg_accuracy",
+  "adamson|scLAMBDA|deg_accuracy",
+  "adamson|OTGenePert|deg_accuracy",
+  "adamson|TxPert|deg_accuracy",
+  "adamson|TAR|deg_precision",
+  "adamson|C0-TA|deg_precision",
+  "adamson|scLAMBDA|deg_precision",
+  "adamson|OTGenePert|deg_precision",
+  "adamson|TxPert|deg_precision",
+  "adamson|TAR|deg_recall",
+  "adamson|C0-TA|deg_recall",
+  "adamson|scLAMBDA|deg_recall",
+  "adamson|OTGenePert|deg_recall",
+  "adamson|TxPert|deg_recall",
+  "adamson|TAR|deg_f1",
+  "adamson|C0-TA|deg_f1",
+  "adamson|scLAMBDA|deg_f1",
+  "adamson|OTGenePert|deg_f1",
+  "adamson|TxPert|deg_f1",
+  "adamson|TAR|deg_jaccard",
+  "adamson|C0-TA|deg_jaccard",
+  "adamson|scLAMBDA|deg_jaccard",
+  "adamson|OTGenePert|deg_jaccard",
+  "adamson|TxPert|deg_jaccard",
+  "replogle_k562_essential|TAR|pcc",
+  "replogle_k562_essential|scLAMBDA|flip_de",
+  "replogle_k562_essential|TAR|w2",
+  "replogle_k562_essential|TAR|emd",
+  "replogle_k562_essential|TAR|deg_overlap",
+  "replogle_k562_essential|C0-TA|deg_overlap",
+  "replogle_k562_essential|scLAMBDA|deg_overlap",
+  "replogle_k562_essential|TAR|deg_accuracy",
+  "replogle_k562_essential|C0-TA|deg_accuracy",
+  "replogle_k562_essential|scLAMBDA|deg_accuracy",
+  "replogle_k562_essential|TAR|deg_precision",
+  "replogle_k562_essential|C0-TA|deg_precision",
+  "replogle_k562_essential|scLAMBDA|deg_precision",
+  "replogle_k562_essential|TAR|deg_recall",
+  "replogle_k562_essential|C0-TA|deg_recall",
+  "replogle_k562_essential|scLAMBDA|deg_recall",
+  "replogle_k562_essential|TAR|deg_f1",
+  "replogle_k562_essential|C0-TA|deg_f1",
+  "replogle_k562_essential|scLAMBDA|deg_f1",
+  "replogle_k562_essential|TAR|deg_jaccard",
+  "replogle_k562_essential|C0-TA|deg_jaccard",
+  "replogle_k562_essential|scLAMBDA|deg_jaccard",
+  "replogle_rpe1_essential|TAR|pcc",
+  "replogle_rpe1_essential|scLAMBDA|flip_de",
+  "replogle_rpe1_essential|TAR|w2",
+  "replogle_rpe1_essential|TAR|emd",
+  "replogle_rpe1_essential|TAR|deg_overlap",
+  "replogle_rpe1_essential|C0-TA|deg_overlap",
+  "replogle_rpe1_essential|scLAMBDA|deg_overlap",
+  "replogle_rpe1_essential|TAR|deg_accuracy",
+  "replogle_rpe1_essential|C0-TA|deg_accuracy",
+  "replogle_rpe1_essential|scLAMBDA|deg_accuracy",
+  "replogle_rpe1_essential|TAR|deg_precision",
+  "replogle_rpe1_essential|C0-TA|deg_precision",
+  "replogle_rpe1_essential|scLAMBDA|deg_precision",
+  "replogle_rpe1_essential|TAR|deg_recall",
+  "replogle_rpe1_essential|C0-TA|deg_recall",
+  "replogle_rpe1_essential|scLAMBDA|deg_recall",
+  "replogle_rpe1_essential|TAR|deg_f1",
+  "replogle_rpe1_essential|C0-TA|deg_f1",
+  "replogle_rpe1_essential|scLAMBDA|deg_f1",
+  "replogle_rpe1_essential|TAR|deg_jaccard",
+  "replogle_rpe1_essential|C0-TA|deg_jaccard",
+  "replogle_rpe1_essential|scLAMBDA|deg_jaccard",
+  "norman|OTGenePert|mse",
+  "norman|OTGenePert|de_mse",
+  "norman|OTGenePert|pcc",
+  "norman|OTGenePert|pcc_de",
+  "norman|OTGenePert|dpcc",
+  "norman|OTGenePert|dpcc_de",
+  "norman|GEARS|flip",
+  "norman|OTGenePert|flip",
+  "norman|GEARS|flip_de",
+  "norman|OTGenePert|flip_de",
+  "norman|OTGenePert|w2",
+  "norman|OTGenePert|emd",
+  "norman|OTGenePert|sinkhorn",
+  "norman|OTGenePert|sw",
+  "norman|OTGenePert|mmd",
+  "norman|TAR|deg_overlap",
+  "norman|C0-TA|deg_overlap",
+  "norman|GEARS|deg_overlap",
+  "norman|TxPert|deg_overlap",
+  "norman|OTGenePert|deg_overlap",
+  "norman|TAR|deg_accuracy",
+  "norman|C0-TA|deg_accuracy",
+  "norman|GEARS|deg_accuracy",
+  "norman|TxPert|deg_accuracy",
+  "norman|OTGenePert|deg_accuracy",
+  "norman|TAR|deg_precision",
+  "norman|C0-TA|deg_precision",
+  "norman|GEARS|deg_precision",
+  "norman|TxPert|deg_precision",
+  "norman|OTGenePert|deg_precision",
+  "norman|TAR|deg_recall",
+  "norman|C0-TA|deg_recall",
+  "norman|GEARS|deg_recall",
+  "norman|TxPert|deg_recall",
+  "norman|OTGenePert|deg_recall",
+  "norman|TAR|deg_f1",
+  "norman|C0-TA|deg_f1",
+  "norman|GEARS|deg_f1",
+  "norman|TxPert|deg_f1",
+  "norman|OTGenePert|deg_f1",
+  "norman|TAR|deg_jaccard",
+  "norman|C0-TA|deg_jaccard",
+  "norman|GEARS|deg_jaccard",
+  "norman|TxPert|deg_jaccard",
+  "norman|OTGenePert|deg_jaccard"
+ ],
+ "replaced_norman_txpert_otgenepert": [
+  "norman|TxPert|mse: $0.0017\\pm0.0002$ -> $0.0025\\pm0.0009$",
+  "norman|TxPert|de_mse: $0.143\\pm0.032$ -> $0.231\\pm0.070$",
+  "norman|TxPert|pval: $0.990\\pm0.012$ -> $1.000\\pm3.72\\times10^{-5}$",
+  "norman|TxPert|pcc: $0.995\\pm0.0006$ -> $0.992\\pm0.0028$",
+  "norman|TxPert|pcc_de: $0.920\\pm0.013$ -> $0.891\\pm0.042$",
+  "norman|TxPert|dpcc: $0.647\\pm0.063$ -> $0.467\\pm0.044$",
+  "norman|TxPert|dpcc_de: $0.617\\pm0.054$ -> $0.449\\pm0.101$",
+  "norman|TxPert|flip: $0.508\\pm0.012$ -> $0.562\\pm0.0060$",
+  "norman|TxPert|flip_de: $0.295\\pm0.019$ -> $0.354\\pm0.043$",
+  "norman|TxPert|w2: $14.08\\pm0.151$ -> $14.32\\pm0.473$",
+  "norman|TxPert|emd: $13.83\\pm0.150$ -> $14.05\\pm0.449$",
+  "norman|TxPert|sinkhorn: $9981.2\\pm300.2$ -> $1.04\\times10^{4}\\pm473.2$",
+  "norman|TxPert|sw: $0.209\\pm0.0030$ -> $0.200\\pm0.0070$",
+  "norman|TxPert|mmd: $1.000\\pm4.56\\times10^{-7}$ -> $1.00\\pm4.58\\times10^{-7}$"
+ ],
+ "sources": {
+  "adamson|TAR|pcc": "out/tar/tar_mean_metrics_*.json (ctrl mean + delta, TxPert convention)",
+  "adamson|TAR|w2": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "adamson|TAR|emd": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "adamson|TAR|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|TAR|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|TAR|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|TAR|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|TAR|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|TAR|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/adamson_foldk_mean.json",
+  "adamson|C0-TA|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|C0-TA|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|C0-TA|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|C0-TA|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|C0-TA|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|C0-TA|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/adamson/fold_k/deg_mean_based.json",
+  "adamson|scLAMBDA|flip_de": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_overlap": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_accuracy": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_precision": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_recall": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_f1": "sclambda_inference_20261010/out/summary.json",
+  "adamson|scLAMBDA|deg_jaccard": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|TAR|pcc": "out/tar/tar_mean_metrics_*.json (ctrl mean + delta, TxPert convention)",
+  "replogle_k562_essential|TAR|w2": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "replogle_k562_essential|TAR|emd": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "replogle_k562_essential|TAR|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|TAR|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|TAR|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|TAR|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|TAR|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|TAR|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_k562_essential_foldk_mean.json",
+  "replogle_k562_essential|C0-TA|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|C0-TA|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|C0-TA|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|C0-TA|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|C0-TA|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|C0-TA|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_k562_essential/fold_k/deg_mean_based.json",
+  "replogle_k562_essential|scLAMBDA|flip_de": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_overlap": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_accuracy": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_precision": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_recall": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_f1": "sclambda_inference_20261010/out/summary.json",
+  "replogle_k562_essential|scLAMBDA|deg_jaccard": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|TAR|pcc": "out/tar/tar_mean_metrics_*.json (ctrl mean + delta, TxPert convention)",
+  "replogle_rpe1_essential|TAR|w2": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "replogle_rpe1_essential|TAR|emd": "tar_missing_metrics_20261010/out (shrink0.3 cells, TxPert convention)",
+  "replogle_rpe1_essential|TAR|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|TAR|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|TAR|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|TAR|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|TAR|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|TAR|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/replogle_rpe1_essential_foldk_mean.json",
+  "replogle_rpe1_essential|C0-TA|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|C0-TA|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|C0-TA|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|C0-TA|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|C0-TA|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|C0-TA|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/replogle_rpe1_essential/fold_k/deg_mean_based.json",
+  "replogle_rpe1_essential|scLAMBDA|flip_de": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_overlap": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_accuracy": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_precision": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_recall": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_f1": "sclambda_inference_20261010/out/summary.json",
+  "replogle_rpe1_essential|scLAMBDA|deg_jaccard": "sclambda_inference_20261010/out/summary.json",
+  "adamson|OTGenePert|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|OTGenePert|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|OTGenePert|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|OTGenePert|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|OTGenePert|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|OTGenePert|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/adamson/fold_k/deg_mean_based_v2.json",
+  "adamson|TxPert|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "adamson|TxPert|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "adamson|TxPert|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "adamson|TxPert|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "adamson|TxPert|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "adamson|TxPert|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/txpert/adamson/fold_k/metrics.json",
+  "norman|TAR|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|TAR|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|TAR|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|TAR|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|TAR|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|TAR|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/tar/norman_foldk_shrink0.3.json",
+  "norman|C0-TA|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|C0-TA|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|C0-TA|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|C0-TA|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|C0-TA|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|C0-TA|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/c0ta/norman/fold_k/deg_mean_based_v2.json",
+  "norman|GEARS|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/gears/norman/fold_k.json",
+  "norman|GEARS|flip": "gears .../fold_k/per_pert_deeper_metrics.csv: 1 - frac_correct_direction_all",
+  "norman|GEARS|flip_de": "gears .../fold_k/per_pert_deeper_metrics.csv: 1 - frac_correct_direction_20",
+  "norman|TxPert|mse": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|de_mse": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|pval": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|pcc": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|pcc_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|dpcc": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|dpcc_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|flip": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|flip_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|w2": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|emd": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|sinkhorn": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|sw": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|mmd": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/sensitivity_de_xctrl_pref/runs/norman/txpert/fold_k/ot_gene_pert_metrics.json",
+  "norman|TxPert|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|TxPert|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|TxPert|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|TxPert|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|TxPert|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|TxPert|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_norman_newsplit_eval_20261010/deg_mean/fold_k/metrics.json",
+  "norman|OTGenePert|mse": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|de_mse": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|pcc": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|pcc_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|dpcc": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|dpcc_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|flip": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|flip_de": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|w2": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|emd": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|sinkhorn": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|sw": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|mmd": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/ot_gene_pert_metrics.json",
+  "norman|OTGenePert|deg_overlap": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json",
+  "norman|OTGenePert|deg_accuracy": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json",
+  "norman|OTGenePert|deg_precision": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json",
+  "norman|OTGenePert|deg_recall": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json",
+  "norman|OTGenePert|deg_f1": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json",
+  "norman|OTGenePert|deg_jaccard": "/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/out/otgenepert/norman/fold_k/deg_mean_based_v2.json"
+ },
+ "per_fold": {
+  "adamson|TAR": {
+   "pcc": [
+    0.9917080061776298,
+    0.996200704574585,
+    0.9963477162214426,
+    0.9941508732736111,
+    0.996780118521522
+   ],
+   "w2": [
+    23.28859505301868,
+    23.133391454941368,
+    22.919743862029996,
+    23.20883224069518,
+    22.672008958986616
+   ],
+   "emd": [
+    23.026919071315525,
+    22.8480573242361,
+    22.66465678560873,
+    22.93551379897923,
+    22.401499352816465
+   ],
+   "deg_overlap": [
+    8.0,
+    7.933333333333334,
+    9.923076923076923,
+    7.6875,
+    9.352941176470589
+   ],
+   "deg_accuracy": [
+    0.9952569169960475,
+    0.9952305665349144,
+    0.9960170264518092,
+    0.9951333992094862,
+    0.9957916763543362
+   ],
+   "deg_precision": [
+    0.39999999999999997,
+    0.39666666666666667,
+    0.49615384615384617,
+    0.384375,
+    0.4676470588235294
+   ],
+   "deg_recall": [
+    0.39999999999999997,
+    0.39666666666666667,
+    0.49615384615384617,
+    0.384375,
+    0.4676470588235294
+   ],
+   "deg_f1": [
+    0.39999999999999997,
+    0.39666666666666667,
+    0.49615384615384617,
+    0.384375,
+    0.4676470588235294
+   ],
+   "deg_jaccard": [
+    0.26309483247747983,
+    0.25329427342775507,
+    0.3353731990037287,
+    0.25122026497533595,
+    0.31058210046493834
+   ]
+  },
+  "adamson|C0-TA": {
+   "deg_overlap": [
+    5.5,
+    6.133333333333334,
+    9.076923076923077,
+    6.625,
+    7.117647058823529
+   ],
+   "deg_accuracy": [
+    0.9942687747035573,
+    0.9945191040843215,
+    0.9956825782912742,
+    0.9947134387351779,
+    0.9949081608928156
+   ],
+   "deg_precision": [
+    0.27499999999999997,
+    0.30666666666666664,
+    0.4538461538461538,
+    0.33125,
+    0.35588235294117654
+   ],
+   "deg_recall": [
+    0.27499999999999997,
+    0.30666666666666664,
+    0.4538461538461538,
+    0.33125,
+    0.35588235294117654
+   ],
+   "deg_f1": [
+    0.27499999999999997,
+    0.30666666666666664,
+    0.4538461538461538,
+    0.33125000000000004,
+    0.35588235294117654
+   ],
+   "deg_jaccard": [
+    0.17106199282762607,
+    0.19513851647727035,
+    0.3096284736166153,
+    0.20597103778655262,
+    0.22971255777385702
+   ]
+  },
+  "adamson|scLAMBDA": {
+   "flip_de": [
+    0.10000000000000002,
+    0.1,
+    0.05,
+    0.07352941176470588,
+    0.04411764705882353
+   ],
+   "deg_overlap": [
+    6.777777777777778,
+    7.529411764705882,
+    7.176470588235294,
+    8.0,
+    7.647058823529412
+   ],
+   "deg_accuracy": [
+    0.994773825208608,
+    0.9950709137409904,
+    0.9949314112996978,
+    0.9952569169960475,
+    0.9951174145547548
+   ],
+   "deg_precision": [
+    0.33888888888888885,
+    0.3764705882352941,
+    0.35882352941176476,
+    0.4,
+    0.38235294117647056
+   ],
+   "deg_recall": [
+    0.33888888888888885,
+    0.3764705882352941,
+    0.35882352941176476,
+    0.4,
+    0.38235294117647056
+   ],
+   "deg_f1": [
+    0.3388888888888889,
+    0.3764705882352941,
+    0.35882352941176476,
+    0.4,
+    0.38235294117647056
+   ],
+   "deg_jaccard": [
+    0.21208956252135752,
+    0.24069679106513575,
+    0.22733209999145623,
+    0.2614812270857789,
+    0.24530644025680798
+   ]
+  },
+  "replogle_k562_essential|TAR": {
+   "pcc": [
+    0.9913438429854845,
+    0.9910702716472537,
+    0.9903149776301294,
+    0.9915412819048144,
+    0.9917989170828531
+   ],
+   "w2": [
+    30.04642676152572,
+    30.264827861780585,
+    30.239283286962856,
+    29.936350480996946,
+    30.00859083643735
+   ],
+   "emd": [
+    29.75828992285818,
+    29.967740152684076,
+    29.955220310235916,
+    29.66045060052822,
+    29.72855237919205
+   ],
+   "deg_overlap": [
+    5.211267605633803,
+    4.674418604651163,
+    4.943396226415095,
+    4.7075471698113205,
+    4.809302325581395
+   ],
+   "deg_accuracy": [
+    0.9940845070422536,
+    0.9938697674418604,
+    0.9939773584905661,
+    0.9938830188679247,
+    0.9939237209302327
+   ],
+   "deg_precision": [
+    0.2605633802816901,
+    0.23372093023255816,
+    0.24716981132075475,
+    0.23537735849056604,
+    0.24046511627906977
+   ],
+   "deg_recall": [
+    0.2605633802816901,
+    0.23372093023255816,
+    0.24716981132075475,
+    0.23537735849056604,
+    0.24046511627906977
+   ],
+   "deg_f1": [
+    0.2605633802816902,
+    0.23372093023255822,
+    0.24716981132075475,
+    0.23537735849056604,
+    0.24046511627906977
+   ],
+   "deg_jaccard": [
+    0.16293390750104952,
+    0.14712236779904464,
+    0.15282990230820737,
+    0.14640204313815752,
+    0.15073661021422916
+   ]
+  },
+  "replogle_k562_essential|C0-TA": {
+   "deg_overlap": [
+    5.136150234741784,
+    4.758139534883721,
+    5.018867924528302,
+    4.863207547169812,
+    5.2046511627906975
+   ],
+   "deg_accuracy": [
+    0.9940544600938969,
+    0.9939032558139534,
+    0.9940075471698113,
+    0.993945283018868,
+    0.9940818604651164
+   ],
+   "deg_precision": [
+    0.2568075117370892,
+    0.23790697674418604,
+    0.2509433962264151,
+    0.24316037735849058,
+    0.2602325581395349
+   ],
+   "deg_recall": [
+    0.2568075117370892,
+    0.23790697674418604,
+    0.2509433962264151,
+    0.24316037735849058,
+    0.2602325581395349
+   ],
+   "deg_f1": [
+    0.2568075117370892,
+    0.23790697674418607,
+    0.2509433962264151,
+    0.24316037735849058,
+    0.2602325581395349
+   ],
+   "deg_jaccard": [
+    0.16197480156906316,
+    0.14996834425626712,
+    0.15690003357155935,
+    0.15225995853017582,
+    0.1652737579873538
+   ]
+  },
+  "replogle_k562_essential|scLAMBDA": {
+   "flip_de": [
+    0.2242009132420091,
+    0.2561643835616438,
+    0.2325688073394495,
+    0.2444954128440367,
+    0.24977064220183484
+   ],
+   "deg_overlap": [
+    3.589041095890411,
+    3.5662100456621006,
+    3.8807339449541285,
+    3.614678899082569,
+    3.8256880733944953
+   ],
+   "deg_accuracy": [
+    0.9934356164383563,
+    0.9934264840182649,
+    0.9935522935779818,
+    0.9934458715596332,
+    0.9935302752293579
+   ],
+   "deg_precision": [
+    0.17945205479452053,
+    0.17831050228310502,
+    0.19403669724770642,
+    0.18073394495412848,
+    0.19128440366972474
+   ],
+   "deg_recall": [
+    0.17945205479452053,
+    0.17831050228310502,
+    0.19403669724770642,
+    0.18073394495412848,
+    0.19128440366972474
+   ],
+   "deg_f1": [
+    0.17945205479452053,
+    0.17831050228310502,
+    0.19403669724770642,
+    0.18073394495412848,
+    0.19128440366972474
+   ],
+   "deg_jaccard": [
+    0.10860398640369073,
+    0.10818084511877132,
+    0.1183054204735162,
+    0.11045082948723843,
+    0.11805178749449124
+   ]
+  },
+  "replogle_rpe1_essential|TAR": {
+   "pcc": [
+    0.9808977790673574,
+    0.9821214887656664,
+    0.9811214487019339,
+    0.9813395835311207,
+    0.9823812772127916
+   ],
+   "w2": [
+    29.473609822389335,
+    29.34102248428483,
+    29.42250330263729,
+    29.537783511439425,
+    29.34153821540321
+   ],
+   "emd": [
+    29.21452853051731,
+    29.09773942238742,
+    29.166791731086303,
+    29.274466266624316,
+    29.089306358125423
+   ],
+   "deg_overlap": [
+    1.67,
+    2.049342105263158,
+    1.644736842105263,
+    1.6059602649006623,
+    1.7912457912457913
+   ],
+   "deg_accuracy": [
+    0.9926679999999999,
+    0.9928197368421053,
+    0.9926578947368422,
+    0.9926423841059603,
+    0.9927164983164982
+   ],
+   "deg_precision": [
+    0.0835,
+    0.10246710526315789,
+    0.08223684210526316,
+    0.0802980132450331,
+    0.08956228956228957
+   ],
+   "deg_recall": [
+    0.0835,
+    0.10246710526315789,
+    0.08223684210526316,
+    0.0802980132450331,
+    0.08956228956228957
+   ],
+   "deg_f1": [
+    0.08350000000000002,
+    0.1024671052631579,
+    0.08223684210526316,
+    0.0802980132450331,
+    0.08956228956228957
+   ],
+   "deg_jaccard": [
+    0.04715006211960172,
+    0.05969168231771256,
+    0.04745207844090075,
+    0.045954152831420986,
+    0.051135611882903026
+   ]
+  },
+  "replogle_rpe1_essential|C0-TA": {
+   "deg_overlap": [
+    1.67,
+    1.9605263157894737,
+    1.519736842105263,
+    1.5927152317880795,
+    1.760942760942761
+   ],
+   "deg_accuracy": [
+    0.9926679999999999,
+    0.9927842105263158,
+    0.9926078947368421,
+    0.9926370860927152,
+    0.9927043771043772
+   ],
+   "deg_precision": [
+    0.08350000000000002,
+    0.09802631578947368,
+    0.07598684210526316,
+    0.07963576158940398,
+    0.08804713804713805
+   ],
+   "deg_recall": [
+    0.08350000000000002,
+    0.09802631578947368,
+    0.07598684210526316,
+    0.07963576158940398,
+    0.08804713804713805
+   ],
+   "deg_f1": [
+    0.08350000000000002,
+    0.09802631578947368,
+    0.07598684210526316,
+    0.07963576158940398,
+    0.08804713804713805
+   ],
+   "deg_jaccard": [
+    0.047148770848693705,
+    0.05788446621455814,
+    0.043444840422806615,
+    0.044935670894441046,
+    0.05038614470952571
+   ]
+  },
+  "replogle_rpe1_essential|scLAMBDA": {
+   "flip_de": [
+    0.19045307443365694,
+    0.18932038834951456,
+    0.17750809061488673,
+    0.2022727272727273,
+    0.17694805194805194
+   ],
+   "deg_overlap": [
+    1.372168284789644,
+    1.4045307443365695,
+    1.3106796116504855,
+    1.2727272727272727,
+    1.3636363636363635
+   ],
+   "deg_accuracy": [
+    0.9925488673139158,
+    0.9925618122977345,
+    0.9925242718446602,
+    0.9925090909090908,
+    0.9925454545454547
+   ],
+   "deg_precision": [
+    0.0686084142394822,
+    0.07022653721682848,
+    0.06553398058252427,
+    0.06363636363636364,
+    0.06818181818181818
+   ],
+   "deg_recall": [
+    0.0686084142394822,
+    0.07022653721682848,
+    0.06553398058252427,
+    0.06363636363636364,
+    0.06818181818181818
+   ],
+   "deg_f1": [
+    0.0686084142394822,
+    0.07022653721682849,
+    0.06553398058252427,
+    0.06363636363636364,
+    0.06818181818181818
+   ],
+   "deg_jaccard": [
+    0.038074207421289225,
+    0.03902165167908052,
+    0.037400716813345815,
+    0.035536469936595275,
+    0.038718344948735696
+   ]
+  },
+  "adamson|OTGenePert": {
+   "deg_overlap": [
+    7.857142857142857,
+    9.0,
+    4.384615384615385,
+    9.0,
+    9.882352941176471
+   ],
+   "deg_accuracy": [
+    0.995200451722191,
+    0.9956521739130435,
+    0.9938279112192157,
+    0.9956521739130435,
+    0.9960009300162751
+   ],
+   "deg_precision": [
+    0.3928571428571428,
+    0.45,
+    0.21923076923076923,
+    0.45,
+    0.49411764705882355
+   ],
+   "deg_recall": [
+    0.3928571428571428,
+    0.45,
+    0.21923076923076923,
+    0.45,
+    0.49411764705882355
+   ],
+   "deg_f1": [
+    0.3928571428571428,
+    0.45,
+    0.21923076923076923,
+    0.45,
+    0.49411764705882355
+   ],
+   "deg_jaccard": [
+    0.25234617691191386,
+    0.29451931325145575,
+    0.126988519284304,
+    0.2969831773087433,
+    0.33345661179548125
+   ]
+  },
+  "adamson|TxPert": {
+   "deg_overlap": [
+    8.375,
+    7.5625,
+    8.375,
+    8.5625,
+    8.588235294117647
+   ],
+   "deg_accuracy": [
+    0.995405138339921,
+    0.9950839920948618,
+    0.995405138339921,
+    0.9954792490118578,
+    0.9954894210648687
+   ],
+   "deg_precision": [
+    0.41875000000000007,
+    0.37812500000000004,
+    0.41875,
+    0.428125,
+    0.4294117647058824
+   ],
+   "deg_recall": [
+    0.41875000000000007,
+    0.37812500000000004,
+    0.41875,
+    0.428125,
+    0.4294117647058824
+   ],
+   "deg_f1": [
+    0.41875000000000007,
+    0.37812500000000004,
+    0.41875,
+    0.428125,
+    0.4294117647058824
+   ],
+   "deg_jaccard": [
+    0.2696061524518797,
+    0.2400868544224315,
+    0.27054688608682426,
+    0.27736461764568976,
+    0.27665092078839
+   ]
+  },
+  "norman|TAR": {
+   "deg_overlap": [
+    5.2105263157894735,
+    4.2,
+    4.65,
+    4.380952380952381,
+    5.65
+   ],
+   "deg_accuracy": [
+    0.9934733125841966,
+    0.9930273609885258,
+    0.9932259488084731,
+    0.993107216408187,
+    0.9936672550750221
+   ],
+   "deg_precision": [
+    0.26052631578947366,
+    0.20999999999999996,
+    0.2325,
+    0.21904761904761907,
+    0.2824999999999999
+   ],
+   "deg_recall": [
+    0.26052631578947366,
+    0.20999999999999996,
+    0.2325,
+    0.21904761904761907,
+    0.2824999999999999
+   ],
+   "deg_f1": [
+    0.2605263157894737,
+    0.20999999999999996,
+    0.2325,
+    0.21904761904761907,
+    0.2824999999999999
+   ],
+   "deg_jaccard": [
+    0.15731787266935857,
+    0.12182811204083548,
+    0.13532770793207224,
+    0.13421055508603597,
+    0.17432523395745342
+   ]
+  },
+  "norman|C0-TA": {
+   "deg_overlap": [
+    5.2631578947368425,
+    4.5,
+    4.65,
+    4.666666666666667,
+    5.0
+   ],
+   "deg_accuracy": [
+    0.9934965392298044,
+    0.9931597528684906,
+    0.9932259488084728,
+    0.9932333039129155,
+    0.9933804060017651
+   ],
+   "deg_precision": [
+    0.2631578947368421,
+    0.225,
+    0.23249999999999998,
+    0.2333333333333333,
+    0.25
+   ],
+   "deg_recall": [
+    0.2631578947368421,
+    0.225,
+    0.23249999999999998,
+    0.2333333333333333,
+    0.25
+   ],
+   "deg_f1": [
+    0.2631578947368421,
+    0.225,
+    0.2325,
+    0.2333333333333333,
+    0.25000000000000006
+   ],
+   "deg_jaccard": [
+    0.15786492978511774,
+    0.1353567737081669,
+    0.13841689896430803,
+    0.13958948778326447,
+    0.14840003815211047
+   ]
+  },
+  "norman|GEARS": {
+   "deg_overlap": [
+    4.0476190476190474,
+    2.9,
+    3.5,
+    3.3333333333333335,
+    4.85
+   ],
+   "deg_accuracy": [
+    0.9936759639435557,
+    0.9932210109018831,
+    0.9934588701684837,
+    0.9933927981499837,
+    0.9939940535183351
+   ],
+   "deg_precision": [
+    0.20238095238095238,
+    0.145,
+    0.175,
+    0.16666666666666666,
+    0.2425
+   ],
+   "deg_recall": [
+    0.20238095238095238,
+    0.145,
+    0.175,
+    0.16666666666666666,
+    0.2425
+   ],
+   "deg_f1": [
+    0.2023809523809524,
+    0.145,
+    0.175,
+    0.16666666666666666,
+    0.2425
+   ],
+   "deg_jaccard": [
+    0.11769103708867731,
+    0.08310268000670476,
+    0.09855474809035181,
+    0.09533150046197371,
+    0.14489901165597757
+   ],
+   "flip": [
+    0.6360186889423758,
+    0.5640535183349852,
+    0.5731119920713578,
+    0.5841238378403889,
+    0.55601585728444
+   ],
+   "flip_de": [
+    0.2880952380952382,
+    0.4125000000000002,
+    0.385,
+    0.3285714285714286,
+    0.33999999999999997
+   ]
+  },
+  "norman|TxPert": {
+   "mse": [
+    0.002082813147266972,
+    0.0016618292895145715,
+    0.0043377794179832565,
+    0.0021890211099248732,
+    0.00231710581574589
+   ],
+   "de_mse": [
+    0.20389522057736204,
+    0.1339846812608812,
+    0.35104469060897825,
+    0.22691772204069866,
+    0.23941455683670937
+   ],
+   "pval": [
+    0.9999070167541504,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "pcc": [
+    0.9936493521644956,
+    0.9948352932929992,
+    0.986865907907486,
+    0.9933965858959016,
+    0.9930706977844238
+   ],
+   "pcc_de": [
+    0.9589304611796424,
+    0.833027771115303,
+    0.8652992725372315,
+    0.8855427304903666,
+    0.9098890334367752
+   ],
+   "dpcc": [
+    0.5289592487471444,
+    0.4233345065265894,
+    0.4760616563260555,
+    0.4974909776023456,
+    0.4112834812840447
+   ],
+   "dpcc_de": [
+    0.5692139049725873,
+    0.31277705044485626,
+    0.41752443220466373,
+    0.5615875880633082,
+    0.3860374323092401
+   ],
+   "flip": [
+    0.5563264148575919,
+    0.5664122998714447,
+    0.554687836766243,
+    0.5705130185399737,
+    0.561942532658577
+   ],
+   "flip_de": [
+    0.2976190534730752,
+    0.40750001072883607,
+    0.3500000048428774,
+    0.3166666738688946,
+    0.3975000087171793
+   ],
+   "w2": [
+    14.136424351956899,
+    13.752498271171664,
+    15.186633750435453,
+    14.205142319138961,
+    14.33836655091128
+   ],
+   "emd": [
+    13.888543956383836,
+    13.489522614096197,
+    14.860665182758137,
+    13.954528713128436,
+    14.054250527122786
+   ],
+   "sinkhorn": [
+    9996.240795739974,
+    10765.670780206845,
+    10657.670971891184,
+    9621.18816628104,
+    10794.345052541474
+   ],
+   "sw": [
+    0.19780340932664417,
+    0.1926032319664955,
+    0.21318697184324265,
+    0.19712799858479274,
+    0.19998399987816812
+   ],
+   "mmd": [
+    1.0000009139378865,
+    1.000000137090683,
+    1.000000062584877,
+    1.0000000113532657,
+    1.0000010788440705
+   ],
+   "deg_overlap": [
+    5.190476190476191,
+    3.0,
+    3.5,
+    4.190476190476191,
+    4.75
+   ],
+   "deg_accuracy": [
+    0.9941290292132711,
+    0.9932606541129834,
+    0.9934588701684838,
+    0.9937325971022701,
+    0.9939544103072349
+   ],
+   "deg_precision": [
+    0.25952380952380955,
+    0.15,
+    0.17500000000000002,
+    0.20952380952380953,
+    0.23749999999999996
+   ],
+   "deg_recall": [
+    0.25952380952380955,
+    0.15,
+    0.17500000000000002,
+    0.20952380952380953,
+    0.23749999999999996
+   ],
+   "deg_f1": [
+    0.25952380952380955,
+    0.15,
+    0.17500000000000002,
+    0.20952380952380953,
+    0.23749999999999996
+   ],
+   "deg_jaccard": [
+    0.15504774499497614,
+    0.08608613120997022,
+    0.10154780000355752,
+    0.12638125983990645,
+    0.14321833938707001
+   ]
+  },
+  "norman|OTGenePert": {
+   "mse": [
+    0.0025873448283068442,
+    0.001989551665610634,
+    0.004283286299323663,
+    0.003185933993552767,
+    0.0027495093265315516
+   ],
+   "de_mse": [
+    0.20494785222935638,
+    0.13791530240414432,
+    0.27420438500121236,
+    0.24690879180672623,
+    0.22445505606010557
+   ],
+   "pcc": [
+    0.9932697164384943,
+    0.994828948378563,
+    0.9891058057546616,
+    0.9918475463276818,
+    0.9928153187036515
+   ],
+   "pcc_de": [
+    0.9593049821100736,
+    0.8326592490077018,
+    0.887008598446846,
+    0.8770218406404767,
+    0.9145177006721497
+   ],
+   "dpcc": [
+    0.4899309559872276,
+    0.39896501945477214,
+    0.4255612831562757,
+    0.33930902112097966,
+    0.38836624901741745
+   ],
+   "dpcc_de": [
+    0.6047957974829172,
+    0.29400459472090007,
+    0.5161524645984172,
+    0.5046191166731573,
+    0.3821603911346756
+   ],
+   "flip": [
+    0.5185557650892358,
+    0.5323543265461922,
+    0.5303255453705787,
+    0.5516350439616612,
+    0.5260202780365943
+   ],
+   "flip_de": [
+    0.25000000607810524,
+    0.3875000050291419,
+    0.32000000812113283,
+    0.35714286210991086,
+    0.35750000923871994
+   ],
+   "w2": [
+    13.647651380519719,
+    13.13528430514254,
+    14.390148120677926,
+    13.801213654078046,
+    13.708738459000301
+   ],
+   "emd": [
+    13.445278253942275,
+    12.924764453701679,
+    14.093145732204928,
+    13.608408328464025,
+    13.486101321516625
+   ],
+   "sinkhorn": [
+    8326.993362233332,
+    8239.170123398919,
+    8366.156596071192,
+    9641.76920304173,
+    8828.776708570438
+   ],
+   "sw": [
+    0.1684951829282861,
+    0.16081416979432106,
+    0.18079336285591124,
+    0.1846821570680255,
+    0.1789807580411434
+   ],
+   "mmd": [
+    0.21596136532331767,
+    0.22390563264489174,
+    0.1897801414132118,
+    0.3918014949276334,
+    0.3358770400285721
+   ],
+   "deg_overlap": [
+    4.7894736842105265,
+    3.5,
+    4.15,
+    3.1904761904761907,
+    4.0
+   ],
+   "deg_accuracy": [
+    0.9928235308724748,
+    0.9922151450813871,
+    0.9925218211842417,
+    0.9920691088419327,
+    0.9924510497758906
+   ],
+   "deg_precision": [
+    0.23947368421052637,
+    0.17500000000000002,
+    0.20750000000000002,
+    0.15952380952380954,
+    0.2
+   ],
+   "deg_recall": [
+    0.23947368421052637,
+    0.17500000000000002,
+    0.20750000000000002,
+    0.15952380952380954,
+    0.2
+   ],
+   "deg_f1": [
+    0.23947368421052637,
+    0.17500000000000002,
+    0.20750000000000002,
+    0.15952380952380954,
+    0.2
+   ],
+   "deg_jaccard": [
+    0.1417093997344934,
+    0.10079329901311325,
+    0.12022887545707876,
+    0.08986824544100085,
+    0.11536900166931126
+   ]
+  }
+ },
+ "state_replogle_retrain_20261012": {
+  "note": "Whole State column of the K562/RPE1 tables replaced with the 2026-10-11 retrain (canonical five-fold splits, 6000 steps, compute_ptrag_metrics.py: top-20 rank_genes_groups_cov_all DE, mean-based DEG, exact all-cell W2/EMD). Average p-value and MMD shown as '--'. std is np.std (population).",
+  "source": "/scratch/saigum_2/runs/state_replogle_20261010/results/runs",
+  "script": "scripts/replace_state_replogle.py",
+  "replaced_cells": [
+   "replogle_k562_essential|MSE: $0.011\\pm0.0016$ -> $0.011\\pm0.0014$",
+   "replogle_k562_essential|DE MSE: -- -> $0.187\\pm0.0093$",
+   "replogle_k562_essential|Average $p$-value: $0.426\\pm0.041$ -> --",
+   "replogle_k562_essential|DE PCC: -- -> $0.911\\pm0.0053$",
+   "replogle_k562_essential|$\\Delta$PCC: $0.134\\pm0.041$ -> $0.131\\pm0.035$",
+   "replogle_k562_essential|DE $\\Delta$PCC: -- -> $0.239\\pm0.022$",
+   "replogle_k562_essential|Sign-flip fraction: $0.457\\pm0.012$ -> $0.457\\pm0.0099$",
+   "replogle_k562_essential|DE sign-flip fraction: -- -> $0.372\\pm0.016$",
+   "replogle_k562_essential|Wasserstein-2: $41.01\\pm0.392$ -> $40.89\\pm0.325$",
+   "replogle_k562_essential|EMD: $40.76\\pm0.387$ -> $40.61\\pm0.348$",
+   "replogle_k562_essential|Sinkhorn: $9757.6\\pm28.02$ -> $9755.9\\pm27.44$",
+   "replogle_k562_essential|Sliced Wasserstein: $0.137\\pm0.0066$ -> $0.136\\pm0.0062$",
+   "replogle_k562_essential|MMD: $0.022\\pm0.0010$ -> --",
+   "replogle_k562_essential|DEG overlap: $0.853\\pm0.353$ -> $1.03\\pm0.373$",
+   "replogle_k562_essential|DEG precision: $0.043\\pm0.018$ -> $0.052\\pm0.019$",
+   "replogle_k562_essential|DEG recall: $0.043\\pm0.018$ -> $0.052\\pm0.019$",
+   "replogle_k562_essential|DEG F1: $0.043\\pm0.018$ -> $0.052\\pm0.019$",
+   "replogle_k562_essential|DEG Jaccard: $0.023\\pm0.0098$ -> $0.028\\pm0.010$",
+   "replogle_rpe1_essential|MSE: $0.022\\pm0.0025$ -> $0.023\\pm0.0055$",
+   "replogle_rpe1_essential|DE MSE: -- -> $0.159\\pm0.047$",
+   "replogle_rpe1_essential|Average $p$-value: $0.440\\pm0.097$ -> --",
+   "replogle_rpe1_essential|PCC: $0.957\\pm0.0054$ -> $0.955\\pm0.010$",
+   "replogle_rpe1_essential|DE PCC: -- -> $0.708\\pm0.018$",
+   "replogle_rpe1_essential|$\\Delta$PCC: $0.252\\pm0.103$ -> $0.216\\pm0.174$",
+   "replogle_rpe1_essential|DE $\\Delta$PCC: -- -> $0.259\\pm0.184$",
+   "replogle_rpe1_essential|Sign-flip fraction: $0.417\\pm0.023$ -> $0.430\\pm0.046$",
+   "replogle_rpe1_essential|DE sign-flip fraction: -- -> $0.316\\pm0.118$",
+   "replogle_rpe1_essential|Wasserstein-2: $39.78\\pm0.861$ -> $39.81\\pm0.349$",
+   "replogle_rpe1_essential|EMD: $39.60\\pm0.857$ -> $39.62\\pm0.343$",
+   "replogle_rpe1_essential|Sinkhorn: $9780.6\\pm71.86$ -> $9772.5\\pm60.66$",
+   "replogle_rpe1_essential|Sliced Wasserstein: $0.178\\pm0.0050$ -> $0.178\\pm0.012$",
+   "replogle_rpe1_essential|MMD: $0.035\\pm0.0017$ -> --",
+   "replogle_rpe1_essential|DEG overlap: $0.808\\pm0.164$ -> $0.911\\pm0.126$",
+   "replogle_rpe1_essential|DEG accuracy: $0.992\\pm6.58\\times10^{-5}$ -> $0.992\\pm5.03\\times10^{-5}$",
+   "replogle_rpe1_essential|DEG precision: $0.040\\pm0.0082$ -> $0.046\\pm0.0063$",
+   "replogle_rpe1_essential|DEG recall: $0.040\\pm0.0082$ -> $0.046\\pm0.0063$",
+   "replogle_rpe1_essential|DEG F1: $0.040\\pm0.0082$ -> $0.046\\pm0.0063$",
+   "replogle_rpe1_essential|DEG Jaccard: $0.022\\pm0.0044$ -> $0.025\\pm0.0036$"
+  ],
+  "summary": {
+   "replogle_k562_essential": {
+    "test/mse": {
+     "per_fold": [
+      0.008924896641715205,
+      0.011453939827167553,
+      0.012564295021723102,
+      0.012354426565494627,
+      0.010214095704530904
+     ],
+     "mean": 0.011102330752126278,
+     "std": 0.0013681296135996852
+    },
+    "test/de_mse": {
+     "per_fold": [
+      0.17640344851935222,
+      0.2034897705344441,
+      0.19062259799262526,
+      0.18157971082597013,
+      0.18465115649437686
+     ],
+     "mean": 0.1873493368733537,
+     "std": 0.009290953353293756
+    },
+    "test/pseudo_bulked_pcc": {
+     "per_fold": [
+      0.9839735829752676,
+      0.9790121953806639,
+      0.9768095019722454,
+      0.9777371891804781,
+      0.9818351044792482
+     ],
+     "mean": 0.9798735147975807,
+     "std": 0.0026590346374190405
+    },
+    "test/pseudo_bulked_pcc_de": {
+     "per_fold": [
+      0.9136703116423348,
+      0.9084407815240056,
+      0.9072383484725869,
+      0.9066823434264012,
+      0.920727025272446
+     ],
+     "mean": 0.9113517620675549,
+     "std": 0.005300352476321561
+    },
+    "test/pseudo_bulked_delta_pcc": {
+     "per_fold": [
+      0.19450419664856938,
+      0.1172252861393974,
+      0.1226497185464977,
+      0.08955296125442926,
+      0.13203704444313594
+     ],
+     "mean": 0.13119384140640594,
+     "std": 0.03467274879144729
+    },
+    "test/pseudo_bulked_delta_pcc_de": {
+     "per_fold": [
+      0.2464922566462528,
+      0.27374312934852696,
+      0.2265013058574157,
+      0.20580053251681343,
+      0.24170926088751551
+     ],
+     "mean": 0.23884929705130484,
+     "std": 0.02248940853238129
+    },
+    "test/signflip_percentage": {
+     "per_fold": [
+      0.4391488584474886,
+      0.46090684931506853,
+      0.4578633027522936,
+      0.46932385321100917,
+      0.45663944954128444
+     ],
+     "mean": 0.4567764626534288,
+     "std": 0.009863361777951671
+    },
+    "test/singflip_percentage_de": {
+     "per_fold": [
+      0.34086757990867583,
+      0.3812785388127854,
+      0.3761467889908257,
+      0.37706422018348623,
+      0.3860091743119266
+     ],
+     "mean": 0.3722732604415399,
+     "std": 0.016087539630420207
+    },
+    "test/wass2_dist": {
+     "per_fold": [
+      41.00066805437719,
+      41.278582773973476,
+      40.75659500262666,
+      40.33041612378035,
+      41.07152263619838
+     ],
+     "mean": 40.887556918191216,
+     "std": 0.3246831139885561
+    },
+    "test/emd_dist": {
+     "per_fold": [
+      40.7187134916538,
+      41.02848176483481,
+      40.481058203213074,
+      40.01121610792691,
+      40.819366685694774
+     ],
+     "mean": 40.61176725066467,
+     "std": 0.3481185258890735
+    },
+    "test/sinkhorn_dist": {
+     "per_fold": [
+      9708.96625727245,
+      9761.983662625813,
+      9772.727492804328,
+      9789.789213533726,
+      9746.260790430295
+     ],
+     "mean": 9755.945483333322,
+     "std": 27.438420081467488
+    },
+    "test/sliced_wasserstein_dist": {
+     "per_fold": [
+      0.12713812084094575,
+      0.138278996257205,
+      0.1419956202900738,
+      0.142279490999399,
+      0.13033541384229966
+     ],
+     "mean": 0.13600552844598462,
+     "std": 0.006183746106750295
+    },
+    "test/mmd": {
+     "per_fold": [
+      2.4781992533254826e-06,
+      8.306552158438996e-07,
+      2.0773123893427553e-05,
+      3.729566048329841e-05,
+      1.9796269235493287e-05
+     ],
+     "mean": 1.6234781616277727e-05,
+     "std": 1.3441518008074393e-05
+    },
+    "test/deg_overlap": {
+     "per_fold": [
+      1.730593607305936,
+      0.6210045662100456,
+      0.9357798165137615,
+      1.0045871559633028,
+      0.8669724770642202
+     ],
+     "mean": 1.0317875246114532,
+     "std": 0.3726107674479052
+    },
+    "test/deg_accuracy": {
+     "per_fold": [
+      0.9926922374429225,
+      0.9922484018264842,
+      0.9923743119266055,
+      0.9924018348623855,
+      0.9923467889908258
+     ],
+     "mean": 0.9924127150098447,
+     "std": 0.00014904430697913014
+    },
+    "test/deg_precision": {
+     "per_fold": [
+      0.08652968036529682,
+      0.031050228310502283,
+      0.04678899082568807,
+      0.05022935779816514,
+      0.043348623853211005
+     ],
+     "mean": 0.05158937623057267,
+     "std": 0.018630538372395266
+    },
+    "test/deg_recall": {
+     "per_fold": [
+      0.08652968036529682,
+      0.031050228310502283,
+      0.04678899082568807,
+      0.05022935779816514,
+      0.043348623853211005
+     ],
+     "mean": 0.05158937623057267,
+     "std": 0.018630538372395266
+    },
+    "test/deg_f1": {
+     "per_fold": [
+      0.08652968036529682,
+      0.031050228310502286,
+      0.046788990825688076,
+      0.05022935779816514,
+      0.04334862385321101
+     ],
+     "mean": 0.05158937623057267,
+     "std": 0.018630538372395263
+    },
+    "test/deg_jaccard": {
+     "per_fold": [
+      0.047050317110540196,
+      0.01651848871832756,
+      0.025209804543459783,
+      0.026749108110769148,
+      0.023091641633408894
+     ],
+     "mean": 0.027723872023301115,
+     "std": 0.010274243067835791
+    },
+    "test/n_test_conditions": {
+     "per_fold": [
+      219,
+      219,
+      218,
+      218,
+      218
+     ],
+     "mean": 218.4,
+     "std": 0.4898979485566356
+    }
+   },
+   "replogle_rpe1_essential": {
+    "test/mse": {
+     "per_fold": [
+      0.023939369040658895,
+      0.032963526877499275,
+      0.018811865684103136,
+      0.01997390003230834,
+      0.018170854037434056
+     ],
+     "mean": 0.02277190313440074,
+     "std": 0.005475628583513333
+    },
+    "test/de_mse": {
+     "per_fold": [
+      0.1664048739977205,
+      0.24561130211230453,
+      0.12952290496014324,
+      0.14082197832584673,
+      0.11340998716549586
+     ],
+     "mean": 0.1591542093123022,
+     "std": 0.04654894152217854
+    },
+    "test/pseudo_bulked_pcc": {
+     "per_fold": [
+      0.9535238213717869,
+      0.9357320377755091,
+      0.9619332886669789,
+      0.9590661910809897,
+      0.9632844374390012
+     ],
+     "mean": 0.9547079552668531,
+     "std": 0.0100622395750003
+    },
+    "test/pseudo_bulked_pcc_de": {
+     "per_fold": [
+      0.7036866276060658,
+      0.7405355170281541,
+      0.7127735435253827,
+      0.6843963245874238,
+      0.7006041667164614
+     ],
+     "mean": 0.7083992358926976,
+     "std": 0.01849857650705504
+    },
+    "test/pseudo_bulked_delta_pcc": {
+     "per_fold": [
+      0.13552065498861987,
+      -0.08614328166167819,
+      0.37231334575039365,
+      0.28774441899489617,
+      0.36934792201248257
+     ],
+     "mean": 0.21575661201694282,
+     "std": 0.17370313776114768
+    },
+    "test/pseudo_bulked_delta_pcc_de": {
+     "per_fold": [
+      0.16078407615930526,
+      -0.0535248801318417,
+      0.4303311593521773,
+      0.33519082743674566,
+      0.42333026698182735
+     ],
+     "mean": 0.25922228995964275,
+     "std": 0.1841096229586863
+    },
+    "test/signflip_percentage": {
+     "per_fold": [
+      0.4387119741100324,
+      0.5161126213592233,
+      0.39064466019417476,
+      0.41270194805194804,
+      0.3938883116883117
+     ],
+     "mean": 0.43041190308073807,
+     "std": 0.04613578466800198
+    },
+    "test/singflip_percentage_de": {
+     "per_fold": [
+      0.3134304207119741,
+      0.5370550161812297,
+      0.215210355987055,
+      0.29805194805194807,
+      0.21428571428571427
+     ],
+     "mean": 0.31560669104358424,
+     "std": 0.11806577004727382
+    },
+    "test/wass2_dist": {
+     "per_fold": [
+      39.715337232184936,
+      40.072849592619,
+      39.663559897919995,
+      40.309783619548355,
+      39.29968088776505
+     ],
+     "mean": 39.81224224600747,
+     "std": 0.34919329197248866
+    },
+    "test/emd_dist": {
+     "per_fold": [
+      39.48650708903984,
+      39.870616566108424,
+      39.491987641441554,
+      40.12390646704564,
+      39.13294877561267
+     ],
+     "mean": 39.62119330784962,
+     "std": 0.3429722108911427
+    },
+    "test/sinkhorn_dist": {
+     "per_fold": [
+      9696.233165393645,
+      9721.724093433648,
+      9843.62658337776,
+      9841.550769285715,
+      9759.29696630704
+     ],
+     "mean": 9772.486315559561,
+     "std": 60.656642691181624
+    },
+    "test/sliced_wasserstein_dist": {
+     "per_fold": [
+      0.1863406752884195,
+      0.1965962500103469,
+      0.16887566784824753,
+      0.17235168144590668,
+      0.1659220296212218
+     ],
+     "mean": 0.17801726084282848,
+     "std": 0.01163116672742133
+    },
+    "test/mmd": {
+     "per_fold": [
+      0.00046288491476258046,
+      0.00015907737986143404,
+      8.257866713840402e-06,
+      0.0008073702960210575,
+      3.738122482050071e-05
+     ],
+     "mean": 0.0002949943364358826,
+     "std": 0.0003025796118977553
+    },
+    "test/deg_overlap": {
+     "per_fold": [
+      0.6925566343042071,
+      1.051779935275081,
+      0.948220064724919,
+      0.8636363636363636,
+      1.0
+     ],
+     "mean": 0.911238599588114,
+     "std": 0.1257663363634789
+    },
+    "test/deg_accuracy": {
+     "per_fold": [
+      0.9922770226537218,
+      0.9924207119741101,
+      0.9923792880258901,
+      0.9923454545454545,
+      0.9924
+     ],
+     "mean": 0.9923644954398352,
+     "std": 5.030653454538307e-05
+    },
+    "test/deg_precision": {
+     "per_fold": [
+      0.034627831715210354,
+      0.052588996763754045,
+      0.047411003236245954,
+      0.04318181818181818,
+      0.05
+     ],
+     "mean": 0.0455619299794057,
+     "std": 0.006288316818173946
+    },
+    "test/deg_recall": {
+     "per_fold": [
+      0.034627831715210354,
+      0.052588996763754045,
+      0.047411003236245954,
+      0.04318181818181818,
+      0.05
+     ],
+     "mean": 0.0455619299794057,
+     "std": 0.006288316818173946
+    },
+    "test/deg_f1": {
+     "per_fold": [
+      0.03462783171521037,
+      0.052588996763754045,
+      0.04741100323624596,
+      0.04318181818181818,
+      0.05
+     ],
+     "mean": 0.04556192997940571,
+     "std": 0.006288316818173941
+    },
+    "test/deg_jaccard": {
+     "per_fold": [
+      0.01865903577707359,
+      0.02890414421443501,
+      0.025765402167341783,
+      0.02316534080435813,
+      0.027404567411000603
+     ],
+     "mean": 0.024779698074841823,
+     "std": 0.0036039218612053175
+    },
+    "test/n_test_conditions": {
+     "per_fold": [
+      309,
+      309,
+      309,
+      308,
+      308
+     ],
+     "mean": 308.6,
+     "std": 0.48989794855663565
+    }
+   }
+  }
+ }
+}

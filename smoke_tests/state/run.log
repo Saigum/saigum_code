@@ -1,0 +1,290 @@
+Wrote 1 canonical TOML configs
+Manifest: /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/setup/manifest.json
+[complete] adamson/fold_0/state (gpu 2)
+Tasks: 1; max_parallel: 1; failures: 0
+
+real	7m17.460s
+user	7m15.017s
+sys	0m24.047s
+
+===== task log (orchestrator child processes): /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/logs/adamson/fold_0_state.log
+
+$ /home2/saigum/envs/gts/bin/python -m state.__main__ tx train model=state data.kwargs.toml_config_path=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/setup/configs/adamson/fold_0.toml data.kwargs.embed_key=null data.kwargs.output_space=all data.kwargs.pert_col=condition data.kwargs.batch_col=cell_type data.kwargs.cell_type_key=cell_type data.kwargs.control_pert=ctrl data.kwargs.num_workers=0 training.batch_size=4 training.max_steps=100 training.val_freq=50 training.ckpt_every_n_steps=50 training.devices=1 training.strategy=auto training.use_mfu=false training.wandb_track=false use_wandb=false overwrite=false output_dir=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0 name=state training.rag=false training.differentiable_rag=false training.retrieve_than_predict=false training.gumbel_sparsity_loss=false training.use_genept=false
+Seed set to 42
+STATE_IN_MEMORY_X=1: serving cell_load expression rows from a dense in-memory X
+is_log1p mode is ENABLED by configuration/default, but no uns/log1p metadata was detected.
+Processing datasets:   0%|          | 0/1 [00:00<?, ?it/s]Processing canonical:   0%|          | 0/1 [00:00<?, ?it/s]No cell barcode information found in /scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad. Generating generic barcodes.
+Processing canonical: 100%|██████████| 1/1 [00:00<00:00, 14.29it/s, 56607 train, 27729 val, 32793 test]                                                                                                       num_workers: 0
+batch size: None
+StateTransitionPerturbationModel(
+  (loss_fn): SamplesLoss()
+  (gene_decoder): LatentToGeneDecoder(
+    (decoder): Sequential(
+      (0): Linear(in_features=5060, out_features=1024, bias=True)
+      (1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      (2): GELU(approximate='none')
+      (3): Dropout(p=0.1, inplace=False)
+      (4): Linear(in_features=1024, out_features=1024, bias=True)
+      (5): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      (6): GELU(approximate='none')
+      (7): Dropout(p=0.1, inplace=False)
+      (8): Linear(in_features=1024, out_features=512, bias=True)
+      (9): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      (10): GELU(approximate='none')
+      (11): Dropout(p=0.1, inplace=False)
+      (12): Linear(in_features=512, out_features=5060, bias=True)
+      (13): ReLU()
+    )
+  )
+  (pert_encoder): Sequential(
+    (0): Linear(in_features=88, out_features=696, bias=True)
+  )
+  (basal_encoder): Sequential(
+    (0): Linear(in_features=5060, out_features=696, bias=True)
+  )
+  (transformer_backbone): LlamaModel(
+    (embed_tokens): Embedding(32000, 696, padding_idx=0)
+    (layers): ModuleList(
+      (0-7): 8 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear(in_features=696, out_features=696, bias=False)
+          (k_proj): Linear(in_features=696, out_features=696, bias=False)
+          (v_proj): Linear(in_features=696, out_features=696, bias=False)
+          (o_proj): Linear(in_features=696, out_features=696, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear(in_features=696, out_features=2784, bias=False)
+          (up_proj): Linear(in_features=696, out_features=2784, bias=False)
+          (down_proj): Linear(in_features=2784, out_features=696, bias=False)
+          (act_fn): SiLUActivation()
+        )
+        (input_layernorm): LlamaRMSNorm((696,), eps=1e-06)
+        (post_attention_layernorm): LlamaRMSNorm((696,), eps=1e-06)
+      )
+    )
+    (norm): LlamaRMSNorm((696,), eps=1e-06)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (project_out): Sequential(
+    (0): Linear(in_features=696, out_features=5060, bias=True)
+  )
+  (final_down_then_up): Sequential(
+    (0): Linear(in_features=5060, out_features=632, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=632, out_features=5060, bias=True)
+  )
+  (relu): ReLU()
+)
+Model created. Estimated params size: 0.40 GB
+Building trainer with kwargs: {'accelerator': 'gpu', 'devices': 1, 'strategy': 'auto', 'max_steps': 100, 'check_val_every_n_epoch': None, 'val_check_interval': 50, 'logger': [<state.tx.utils.RobustCSVLogger object at 0x7f2b5063a3e0>], 'plugins': [], 'callbacks': [<lightning.pytorch.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f2b5063b550>, <lightning.pytorch.callbacks.model_checkpoint.ModelCheckpoint object at 0x7f2b50645540>, <state.tx.callbacks.batch_speed_monitor.BatchSpeedMonitorCallback object at 0x7f2b50646dd0>, <state.tx.callbacks.GradNormCallback object at 0x7f2b50644250>], 'gradient_clip_val': 10, 'use_distributed_sampler': False}
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+💡 Tip: For seamless cloud logging and experiment tracking, try installing [litlogger](https://pypi.org/project/litlogger/) to enable LitLogger, which logs metrics and artifacts automatically to the Lightning Experiments platform.
+Trainer built successfully
+Model device: cpu
+CUDA memory allocated: 0.00 GB
+CUDA memory reserved: 0.00 GB
+About to call trainer.fit() with checkpoint_path=None
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [2]
+
+  | Name                 | Type                | Params | Mode  | FLOPs
+-----------------------------------------------------------------------------
+0 | loss_fn              | SamplesLoss         | 0      | train | 0    
+1 | gene_decoder         | LatentToGeneDecoder | 9.4 M  | train | 0    
+2 | pert_encoder         | Sequential          | 61.9 K | train | 0    
+3 | basal_encoder        | Sequential          | 3.5 M  | train | 0    
+4 | transformer_backbone | LlamaModel          | 84.3 M | train | 0    
+5 | project_out          | Sequential          | 3.5 M  | train | 0    
+6 | final_down_then_up   | Sequential          | 6.4 M  | train | 0    
+7 | relu                 | ReLU                | 0      | train | 0    
+-----------------------------------------------------------------------------
+84.9 M    Trainable params
+22.3 M    Non-trainable params
+107 M     Total params
+428.638   Total estimated model params size (MB)
+137       Modules in train mode
+0         Modules in eval mode
+0         Total Flops
+Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking: |          | 0/? [00:00<?, ?it/s]Sanity Checking DataLoader 0:   0%|          | 0/2 [00:00<?, ?it/s]Sanity Checking DataLoader 0:  50%|█████     | 1/2 [00:00<00:00,  2.65it/s]Sanity Checking DataLoader 0: 100%|██████████| 2/2 [00:00<00:00,  3.01it/s]                                                                           Training: |          | 0/? [00:00<?, ?it/s]Training: |          | 0/? [00:00<?, ?it/s]Epoch 0:   0%|          | 0/35 [00:00<?, ?it/s]Epoch 0:   3%|▎         | 1/35 [00:00<00:17,  1.89it/s]Epoch 0:   3%|▎         | 1/35 [00:00<00:17,  1.89it/s, v_num=0]Epoch 0:   6%|▌         | 2/35 [00:01<00:17,  1.87it/s, v_num=0]Epoch 0:   6%|▌         | 2/35 [00:01<00:17,  1.87it/s, v_num=0]Epoch 0:   9%|▊         | 3/35 [00:01<00:14,  2.22it/s, v_num=0]Epoch 0:   9%|▊         | 3/35 [00:01<00:14,  2.22it/s, v_num=0]Epoch 0:  11%|█▏        | 4/35 [00:01<00:12,  2.46it/s, v_num=0]Epoch 0:  11%|█▏        | 4/35 [00:01<00:12,  2.46it/s, v_num=0]Epoch 0:  14%|█▍        | 5/35 [00:01<00:11,  2.62it/s, v_num=0]Epoch 0:  14%|█▍        | 5/35 [00:01<00:11,  2.62it/s, v_num=0]Epoch 0:  17%|█▋        | 6/35 [00:02<00:10,  2.74it/s, v_num=0]Epoch 0:  17%|█▋        | 6/35 [00:02<00:10,  2.74it/s, v_num=0]Epoch 0:  20%|██        | 7/35 [00:02<00:09,  2.82it/s, v_num=0]Epoch 0:  20%|██        | 7/35 [00:02<00:09,  2.82it/s, v_num=0]Epoch 0:  23%|██▎       | 8/35 [00:02<00:09,  2.90it/s, v_num=0]Epoch 0:  23%|██▎       | 8/35 [00:02<00:09,  2.90it/s, v_num=0]Epoch 0:  26%|██▌       | 9/35 [00:03<00:08,  2.96it/s, v_num=0]Epoch 0:  26%|██▌       | 9/35 [00:03<00:08,  2.96it/s, v_num=0]Epoch 0:  29%|██▊       | 10/35 [00:03<00:08,  3.01it/s, v_num=0]Epoch 0:  29%|██▊       | 10/35 [00:03<00:08,  3.01it/s, v_num=0]Epoch 0:  31%|███▏      | 11/35 [00:03<00:07,  3.05it/s, v_num=0]Epoch 0:  31%|███▏      | 11/35 [00:03<00:07,  3.05it/s, v_num=0]Epoch 0:  34%|███▍      | 12/35 [00:03<00:07,  3.09it/s, v_num=0]Epoch 0:  34%|███▍      | 12/35 [00:03<00:07,  3.09it/s, v_num=0]Epoch 0:  37%|███▋      | 13/35 [00:04<00:07,  3.11it/s, v_num=0]Epoch 0:  37%|███▋      | 13/35 [00:04<00:07,  3.11it/s, v_num=0]Epoch 0:  40%|████      | 14/35 [00:04<00:06,  3.14it/s, v_num=0]Epoch 0:  40%|████      | 14/35 [00:04<00:06,  3.14it/s, v_num=0]Epoch 0:  43%|████▎     | 15/35 [00:04<00:06,  3.16it/s, v_num=0]Epoch 0:  43%|████▎     | 15/35 [00:04<00:06,  3.16it/s, v_num=0]Epoch 0:  46%|████▌     | 16/35 [00:05<00:05,  3.19it/s, v_num=0]Epoch 0:  46%|████▌     | 16/35 [00:05<00:05,  3.19it/s, v_num=0]Epoch 0:  49%|████▊     | 17/35 [00:05<00:05,  3.21it/s, v_num=0]Epoch 0:  49%|████▊     | 17/35 [00:05<00:05,  3.21it/s, v_num=0]Epoch 0:  51%|█████▏    | 18/35 [00:05<00:05,  3.22it/s, v_num=0]Epoch 0:  51%|█████▏    | 18/35 [00:05<00:05,  3.22it/s, v_num=0]Epoch 0:  54%|█████▍    | 19/35 [00:05<00:04,  3.22it/s, v_num=0]Epoch 0:  54%|█████▍    | 19/35 [00:05<00:04,  3.22it/s, v_num=0]Epoch 0:  57%|█████▋    | 20/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  57%|█████▋    | 20/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  60%|██████    | 21/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  60%|██████    | 21/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  63%|██████▎   | 22/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  63%|██████▎   | 22/35 [00:06<00:04,  3.23it/s, v_num=0]Epoch 0:  66%|██████▌   | 23/35 [00:07<00:03,  3.24it/s, v_num=0]Epoch 0:  66%|██████▌   | 23/35 [00:07<00:03,  3.24it/s, v_num=0]Epoch 0:  69%|██████▊   | 24/35 [00:07<00:03,  3.24it/s, v_num=0]Epoch 0:  69%|██████▊   | 24/35 [00:07<00:03,  3.24it/s, v_num=0]Epoch 0:  71%|███████▏  | 25/35 [00:07<00:03,  3.25it/s, v_num=0]Epoch 0:  71%|███████▏  | 25/35 [00:07<00:03,  3.25it/s, v_num=0]Epoch 0:  74%|███████▍  | 26/35 [00:07<00:02,  3.25it/s, v_num=0]Epoch 0:  74%|███████▍  | 26/35 [00:07<00:02,  3.25it/s, v_num=0]Epoch 0:  77%|███████▋  | 27/35 [00:08<00:02,  3.26it/s, v_num=0]Epoch 0:  77%|███████▋  | 27/35 [00:08<00:02,  3.26it/s, v_num=0]Epoch 0:  80%|████████  | 28/35 [00:08<00:02,  3.26it/s, v_num=0]Epoch 0:  80%|████████  | 28/35 [00:08<00:02,  3.26it/s, v_num=0]Epoch 0:  83%|████████▎ | 29/35 [00:08<00:01,  3.26it/s, v_num=0]Epoch 0:  83%|████████▎ | 29/35 [00:08<00:01,  3.26it/s, v_num=0]Epoch 0:  86%|████████▌ | 30/35 [00:09<00:01,  3.26it/s, v_num=0]Epoch 0:  86%|████████▌ | 30/35 [00:09<00:01,  3.26it/s, v_num=0]Epoch 0:  89%|████████▊ | 31/35 [00:09<00:01,  3.26it/s, v_num=0]Epoch 0:  89%|████████▊ | 31/35 [00:09<00:01,  3.26it/s, v_num=0]Epoch 0:  91%|█████████▏| 32/35 [00:09<00:00,  3.26it/s, v_num=0]Epoch 0:  91%|█████████▏| 32/35 [00:09<00:00,  3.26it/s, v_num=0]Epoch 0:  94%|█████████▍| 33/35 [00:10<00:00,  3.27it/s, v_num=0]Epoch 0:  94%|█████████▍| 33/35 [00:10<00:00,  3.27it/s, v_num=0]Epoch 0:  97%|█████████▋| 34/35 [00:10<00:00,  3.27it/s, v_num=0]Epoch 0:  97%|█████████▋| 34/35 [00:10<00:00,  3.27it/s, v_num=0]Epoch 0: 100%|██████████| 35/35 [00:10<00:00,  3.28it/s, v_num=0]Epoch 0: 100%|██████████| 35/35 [00:10<00:00,  3.28it/s, v_num=0]Epoch 0: 100%|██████████| 35/35 [00:10<00:00,  3.28it/s, v_num=0]Epoch 0:   0%|          | 0/35 [00:00<?, ?it/s, v_num=0]         Epoch 1:   0%|          | 0/35 [00:00<?, ?it/s, v_num=0]Epoch 1:   3%|▎         | 1/35 [00:00<00:10,  3.11it/s, v_num=0]Epoch 1:   3%|▎         | 1/35 [00:00<00:10,  3.11it/s, v_num=0]Epoch 1:   6%|▌         | 2/35 [00:00<00:10,  3.22it/s, v_num=0]Epoch 1:   6%|▌         | 2/35 [00:00<00:10,  3.22it/s, v_num=0]Epoch 1:   9%|▊         | 3/35 [00:00<00:09,  3.26it/s, v_num=0]Epoch 1:   9%|▊         | 3/35 [00:00<00:09,  3.26it/s, v_num=0]Epoch 1:  11%|█▏        | 4/35 [00:01<00:09,  3.28it/s, v_num=0]Epoch 1:  11%|█▏        | 4/35 [00:01<00:09,  3.28it/s, v_num=0]Epoch 1:  14%|█▍        | 5/35 [00:01<00:09,  3.27it/s, v_num=0]Epoch 1:  14%|█▍        | 5/35 [00:01<00:09,  3.27it/s, v_num=0]Epoch 1:  17%|█▋        | 6/35 [00:01<00:08,  3.29it/s, v_num=0]Epoch 1:  17%|█▋        | 6/35 [00:01<00:08,  3.29it/s, v_num=0]Epoch 1:  20%|██        | 7/35 [00:02<00:08,  3.30it/s, v_num=0]Epoch 1:  20%|██        | 7/35 [00:02<00:08,  3.30it/s, v_num=0]Epoch 1:  23%|██▎       | 8/35 [00:02<00:08,  3.30it/s, v_num=0]Epoch 1:  23%|██▎       | 8/35 [00:02<00:08,  3.30it/s, v_num=0]Epoch 1:  26%|██▌       | 9/35 [00:02<00:07,  3.30it/s, v_num=0]Epoch 1:  26%|██▌       | 9/35 [00:02<00:07,  3.30it/s, v_num=0]Epoch 1:  29%|██▊       | 10/35 [00:03<00:07,  3.30it/s, v_num=0]Epoch 1:  29%|██▊       | 10/35 [00:03<00:07,  3.30it/s, v_num=0]Epoch 1:  31%|███▏      | 11/35 [00:03<00:07,  3.31it/s, v_num=0]Epoch 1:  31%|███▏      | 11/35 [00:03<00:07,  3.31it/s, v_num=0]Epoch 1:  34%|███▍      | 12/35 [00:03<00:06,  3.32it/s, v_num=0]Epoch 1:  34%|███▍      | 12/35 [00:03<00:06,  3.32it/s, v_num=0]Epoch 1:  37%|███▋      | 13/35 [00:03<00:06,  3.32it/s, v_num=0]Epoch 1:  37%|███▋      | 13/35 [00:03<00:06,  3.32it/s, v_num=0]Epoch 1:  40%|████      | 14/35 [00:04<00:06,  3.33it/s, v_num=0]Epoch 1:  40%|████      | 14/35 [00:04<00:06,  3.33it/s, v_num=0]Epoch 1:  43%|████▎     | 15/35 [00:04<00:06,  3.33it/s, v_num=0]Epoch 1:  43%|████▎     | 15/35 [00:04<00:06,  3.33it/s, v_num=0]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s][A
+Validation DataLoader 0:   7%|▋         | 1/15 [00:00<00:00, 18.19it/s][A
+Validation DataLoader 0:  13%|█▎        | 2/15 [00:00<00:01,  6.75it/s][A
+Validation DataLoader 0:  20%|██        | 3/15 [00:00<00:02,  5.76it/s][A
+Validation DataLoader 0:  27%|██▋       | 4/15 [00:00<00:02,  5.47it/s][A
+Validation DataLoader 0:  33%|███▎      | 5/15 [00:00<00:01,  5.31it/s][A
+Validation DataLoader 0:  40%|████      | 6/15 [00:01<00:01,  5.14it/s][A
+Validation DataLoader 0:  47%|████▋     | 7/15 [00:01<00:01,  4.92it/s][A
+Validation DataLoader 0:  53%|█████▎    | 8/15 [00:01<00:01,  4.86it/s][A
+Validation DataLoader 0:  60%|██████    | 9/15 [00:02<00:01,  4.23it/s][A
+Validation DataLoader 0:  67%|██████▋   | 10/15 [00:02<00:01,  4.25it/s][A
+Validation DataLoader 0:  73%|███████▎  | 11/15 [00:02<00:00,  4.28it/s][A
+Validation DataLoader 0:  80%|████████  | 12/15 [00:02<00:00,  4.30it/s][A
+Validation DataLoader 0:  87%|████████▋ | 13/15 [00:03<00:00,  4.31it/s][A
+Validation DataLoader 0:  93%|█████████▎| 14/15 [00:03<00:00,  4.33it/s][A
+Validation DataLoader 0: 100%|██████████| 15/15 [00:03<00:00,  4.47it/s][A
+                                                                        [AEpoch 1:  43%|████▎     | 15/35 [00:16<00:21,  0.92it/s, v_num=0]Epoch 1:  46%|████▌     | 16/35 [00:28<00:33,  0.56it/s, v_num=0]Epoch 1:  46%|████▌     | 16/35 [00:28<00:33,  0.56it/s, v_num=0]Epoch 1:  49%|████▊     | 17/35 [00:28<00:30,  0.59it/s, v_num=0]Epoch 1:  49%|████▊     | 17/35 [00:28<00:30,  0.59it/s, v_num=0]Epoch 1:  51%|█████▏    | 18/35 [00:29<00:27,  0.62it/s, v_num=0]Epoch 1:  51%|█████▏    | 18/35 [00:29<00:27,  0.62it/s, v_num=0]Epoch 1:  54%|█████▍    | 19/35 [00:29<00:24,  0.65it/s, v_num=0]Epoch 1:  54%|█████▍    | 19/35 [00:29<00:24,  0.65it/s, v_num=0]Epoch 1:  57%|█████▋    | 20/35 [00:29<00:22,  0.67it/s, v_num=0]Epoch 1:  57%|█████▋    | 20/35 [00:29<00:22,  0.67it/s, v_num=0]Epoch 1:  60%|██████    | 21/35 [00:30<00:20,  0.70it/s, v_num=0]Epoch 1:  60%|██████    | 21/35 [00:30<00:20,  0.70it/s, v_num=0]Epoch 1:  63%|██████▎   | 22/35 [00:30<00:17,  0.72it/s, v_num=0]Epoch 1:  63%|██████▎   | 22/35 [00:30<00:17,  0.72it/s, v_num=0]Epoch 1:  66%|██████▌   | 23/35 [00:30<00:16,  0.75it/s, v_num=0]Epoch 1:  66%|██████▌   | 23/35 [00:30<00:16,  0.75it/s, v_num=0]Epoch 1:  69%|██████▊   | 24/35 [00:31<00:14,  0.77it/s, v_num=0]Epoch 1:  69%|██████▊   | 24/35 [00:31<00:14,  0.77it/s, v_num=0]Epoch 1:  71%|███████▏  | 25/35 [00:31<00:12,  0.80it/s, v_num=0]Epoch 1:  71%|███████▏  | 25/35 [00:31<00:12,  0.80it/s, v_num=0]Epoch 1:  74%|███████▍  | 26/35 [00:31<00:10,  0.82it/s, v_num=0]Epoch 1:  74%|███████▍  | 26/35 [00:31<00:10,  0.82it/s, v_num=0]Epoch 1:  77%|███████▋  | 27/35 [00:31<00:09,  0.84it/s, v_num=0]Epoch 1:  77%|███████▋  | 27/35 [00:31<00:09,  0.84it/s, v_num=0]Epoch 1:  80%|████████  | 28/35 [00:32<00:08,  0.87it/s, v_num=0]Epoch 1:  80%|████████  | 28/35 [00:32<00:08,  0.87it/s, v_num=0]Epoch 1:  83%|████████▎ | 29/35 [00:32<00:06,  0.89it/s, v_num=0]Epoch 1:  83%|████████▎ | 29/35 [00:32<00:06,  0.89it/s, v_num=0]Epoch 1:  86%|████████▌ | 30/35 [00:32<00:05,  0.91it/s, v_num=0]Epoch 1:  86%|████████▌ | 30/35 [00:32<00:05,  0.91it/s, v_num=0]Epoch 1:  89%|████████▊ | 31/35 [00:33<00:04,  0.93it/s, v_num=0]Epoch 1:  89%|████████▊ | 31/35 [00:33<00:04,  0.93it/s, v_num=0]Epoch 1:  91%|█████████▏| 32/35 [00:33<00:03,  0.95it/s, v_num=0]Epoch 1:  91%|█████████▏| 32/35 [00:33<00:03,  0.95it/s, v_num=0]Epoch 1:  94%|█████████▍| 33/35 [00:33<00:02,  0.97it/s, v_num=0]Epoch 1:  94%|█████████▍| 33/35 [00:33<00:02,  0.97it/s, v_num=0]Epoch 1:  97%|█████████▋| 34/35 [00:34<00:01,  0.99it/s, v_num=0]Epoch 1:  97%|█████████▋| 34/35 [00:34<00:01,  0.99it/s, v_num=0]Epoch 1: 100%|██████████| 35/35 [00:34<00:00,  1.01it/s, v_num=0]Epoch 1: 100%|██████████| 35/35 [00:34<00:00,  1.01it/s, v_num=0]Epoch 1: 100%|██████████| 35/35 [00:34<00:00,  1.01it/s, v_num=0]Epoch 1:   0%|          | 0/35 [00:00<?, ?it/s, v_num=0]         Epoch 2:   0%|          | 0/30 [00:00<?, ?it/s, v_num=0]Epoch 2:   3%|▎         | 1/30 [00:00<00:12,  2.34it/s, v_num=0]Epoch 2:   3%|▎         | 1/30 [00:00<00:12,  2.34it/s, v_num=0]Epoch 2:   7%|▋         | 2/30 [00:00<00:10,  2.65it/s, v_num=0]Epoch 2:   7%|▋         | 2/30 [00:00<00:10,  2.65it/s, v_num=0]Epoch 2:  10%|█         | 3/30 [00:01<00:10,  2.53it/s, v_num=0]Epoch 2:  10%|█         | 3/30 [00:01<00:10,  2.53it/s, v_num=0]Epoch 2:  13%|█▎        | 4/30 [00:01<00:10,  2.58it/s, v_num=0]Epoch 2:  13%|█▎        | 4/30 [00:01<00:10,  2.58it/s, v_num=0]Epoch 2:  17%|█▋        | 5/30 [00:01<00:09,  2.65it/s, v_num=0]Epoch 2:  17%|█▋        | 5/30 [00:01<00:09,  2.65it/s, v_num=0]Epoch 2:  20%|██        | 6/30 [00:02<00:09,  2.65it/s, v_num=0]Epoch 2:  20%|██        | 6/30 [00:02<00:09,  2.65it/s, v_num=0]Epoch 2:  23%|██▎       | 7/30 [00:02<00:08,  2.65it/s, v_num=0]Epoch 2:  23%|██▎       | 7/30 [00:02<00:08,  2.65it/s, v_num=0]Epoch 2:  27%|██▋       | 8/30 [00:03<00:08,  2.60it/s, v_num=0]Epoch 2:  27%|██▋       | 8/30 [00:03<00:08,  2.60it/s, v_num=0]Epoch 2:  30%|███       | 9/30 [00:03<00:08,  2.57it/s, v_num=0]Epoch 2:  30%|███       | 9/30 [00:03<00:08,  2.57it/s, v_num=0]Epoch 2:  33%|███▎      | 10/30 [00:04<00:08,  2.50it/s, v_num=0]Epoch 2:  33%|███▎      | 10/30 [00:04<00:08,  2.49it/s, v_num=0]Epoch 2:  37%|███▋      | 11/30 [00:04<00:07,  2.47it/s, v_num=0]Epoch 2:  37%|███▋      | 11/30 [00:04<00:07,  2.47it/s, v_num=0]Epoch 2:  40%|████      | 12/30 [00:04<00:07,  2.46it/s, v_num=0]Epoch 2:  40%|████      | 12/30 [00:04<00:07,  2.46it/s, v_num=0]Epoch 2:  43%|████▎     | 13/30 [00:05<00:07,  2.42it/s, v_num=0]Epoch 2:  43%|████▎     | 13/30 [00:05<00:07,  2.42it/s, v_num=0]Epoch 2:  47%|████▋     | 14/30 [00:05<00:06,  2.44it/s, v_num=0]Epoch 2:  47%|████▋     | 14/30 [00:05<00:06,  2.44it/s, v_num=0]Epoch 2:  50%|█████     | 15/30 [00:06<00:06,  2.44it/s, v_num=0]Epoch 2:  50%|█████     | 15/30 [00:06<00:06,  2.44it/s, v_num=0]Epoch 2:  53%|█████▎    | 16/30 [00:06<00:05,  2.44it/s, v_num=0]Epoch 2:  53%|█████▎    | 16/30 [00:06<00:05,  2.44it/s, v_num=0]Epoch 2:  57%|█████▋    | 17/30 [00:06<00:05,  2.44it/s, v_num=0]Epoch 2:  57%|█████▋    | 17/30 [00:06<00:05,  2.44it/s, v_num=0]Epoch 2:  60%|██████    | 18/30 [00:07<00:04,  2.43it/s, v_num=0]Epoch 2:  60%|██████    | 18/30 [00:07<00:04,  2.43it/s, v_num=0]Epoch 2:  63%|██████▎   | 19/30 [00:07<00:04,  2.42it/s, v_num=0]Epoch 2:  63%|██████▎   | 19/30 [00:07<00:04,  2.42it/s, v_num=0]Epoch 2:  67%|██████▋   | 20/30 [00:08<00:04,  2.44it/s, v_num=0]Epoch 2:  67%|██████▋   | 20/30 [00:08<00:04,  2.44it/s, v_num=0]Epoch 2:  70%|███████   | 21/30 [00:08<00:03,  2.47it/s, v_num=0]Epoch 2:  70%|███████   | 21/30 [00:08<00:03,  2.47it/s, v_num=0]Epoch 2:  73%|███████▎  | 22/30 [00:08<00:03,  2.50it/s, v_num=0]Epoch 2:  73%|███████▎  | 22/30 [00:08<00:03,  2.50it/s, v_num=0]Epoch 2:  77%|███████▋  | 23/30 [00:09<00:02,  2.53it/s, v_num=0]Epoch 2:  77%|███████▋  | 23/30 [00:09<00:02,  2.53it/s, v_num=0]Epoch 2:  80%|████████  | 24/30 [00:09<00:02,  2.55it/s, v_num=0]Epoch 2:  80%|████████  | 24/30 [00:09<00:02,  2.55it/s, v_num=0]Epoch 2:  83%|████████▎ | 25/30 [00:09<00:01,  2.57it/s, v_num=0]Epoch 2:  83%|████████▎ | 25/30 [00:09<00:01,  2.57it/s, v_num=0]Epoch 2:  87%|████████▋ | 26/30 [00:10<00:01,  2.59it/s, v_num=0]Epoch 2:  87%|████████▋ | 26/30 [00:10<00:01,  2.59it/s, v_num=0]Epoch 2:  90%|█████████ | 27/30 [00:10<00:01,  2.61it/s, v_num=0]Epoch 2:  90%|█████████ | 27/30 [00:10<00:01,  2.61it/s, v_num=0]Epoch 2:  93%|█████████▎| 28/30 [00:10<00:00,  2.62it/s, v_num=0]Epoch 2:  93%|█████████▎| 28/30 [00:10<00:00,  2.62it/s, v_num=0]Epoch 2:  97%|█████████▋| 29/30 [00:10<00:00,  2.64it/s, v_num=0]Epoch 2:  97%|█████████▋| 29/30 [00:10<00:00,  2.64it/s, v_num=0]Epoch 2: 100%|██████████| 30/30 [00:11<00:00,  2.66it/s, v_num=0]Epoch 2: 100%|██████████| 30/30 [00:11<00:00,  2.66it/s, v_num=0]
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation: |          | 0/? [00:00<?, ?it/s][A
+Validation DataLoader 0:   0%|          | 0/15 [00:00<?, ?it/s][A
+Validation DataLoader 0:   7%|▋         | 1/15 [00:00<00:00, 19.25it/s][A
+Validation DataLoader 0:  13%|█▎        | 2/15 [00:00<00:01,  6.88it/s][A
+Validation DataLoader 0:  20%|██        | 3/15 [00:00<00:02,  5.73it/s][A
+Validation DataLoader 0:  27%|██▋       | 4/15 [00:00<00:02,  5.31it/s][A
+Validation DataLoader 0:  33%|███▎      | 5/15 [00:00<00:01,  5.10it/s][A
+Validation DataLoader 0:  40%|████      | 6/15 [00:01<00:01,  4.97it/s][A
+Validation DataLoader 0:  47%|████▋     | 7/15 [00:01<00:01,  4.90it/s][A
+Validation DataLoader 0:  53%|█████▎    | 8/15 [00:01<00:01,  4.85it/s][A
+Validation DataLoader 0:  60%|██████    | 9/15 [00:01<00:01,  4.82it/s][A
+Validation DataLoader 0:  67%|██████▋   | 10/15 [00:02<00:01,  4.30it/s][A
+Validation DataLoader 0:  73%|███████▎  | 11/15 [00:02<00:00,  4.28it/s][A
+Validation DataLoader 0:  80%|████████  | 12/15 [00:02<00:00,  4.30it/s][A
+Validation DataLoader 0:  87%|████████▋ | 13/15 [00:03<00:00,  4.31it/s][A
+Validation DataLoader 0:  93%|█████████▎| 14/15 [00:03<00:00,  4.31it/s][A
+Validation DataLoader 0: 100%|██████████| 15/15 [00:03<00:00,  4.45it/s][A
+                                                                        [AEpoch 2: 100%|██████████| 30/30 [00:23<00:00,  1.29it/s, v_num=0]Epoch 2: 100%|██████████| 30/30 [00:23<00:00,  1.29it/s, v_num=0]`Trainer.fit` stopped: `max_steps=100` reached.
+Epoch 2: 100%|██████████| 30/30 [00:23<00:00,  1.29it/s, v_num=0]
+trainer.fit() completed
+Training completed, saving final checkpoint...
+`weights_only` was not set, defaulting to `False`.
+
+$ /home2/saigum/envs/gts/bin/python -m state.__main__ tx predict --output-dir /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state --checkpoint last.ckpt --predict-only
+INFO:state._cli._tx._predict:Loaded config from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/config.yaml
+STATE_IN_MEMORY_X=1: serving cell_load expression rows from a dense in-memory X
+INFO:cell_load.data_modules.perturbation_dataloader:Loaded data module configuration from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/data_module.torch
+INFO:cell_load.config:Configuration validation passed
+INFO:cell_load.data_modules.perturbation_dataloader:Initializing DataModule: batch_size=4, workers=0, random_seed=42
+WARNING:cell_load.data_modules.perturbation_dataloader:is_log1p mode is ENABLED by configuration/default, but no uns/log1p metadata was detected.
+INFO:state._cli._tx._predict:Reloaded pert_onehot_map from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/pert_onehot_map.pt (dim=88)
+Processing datasets:   0%|          | 0/1 [00:00<?, ?it/s]Processing canonical:   0%|          | 0/1 [00:00<?, ?it/s]INFO:cell_load.data_modules.perturbation_dataloader:Processing dataset canonical:
+INFO:cell_load.data_modules.perturbation_dataloader:  - Training dataset: True
+INFO:cell_load.data_modules.perturbation_dataloader:  - Zeroshot cell types: []
+INFO:cell_load.data_modules.perturbation_dataloader:  - Fewshot cell types: ['K562(?)']
+WARNING:cell_load.dataset._perturbation:No cell barcode information found in /scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad. Generating generic barcodes.
+Processing canonical: 100%|██████████| 1/1 [00:00<00:00, 16.72it/s, 56607 train, 27729 val, 32793 test]INFO:cell_load.data_modules.perturbation_dataloader:
+
+                                                                                                       INFO:cell_load.data_modules.perturbation_dataloader:Done! Train / Val / Test splits: 1 / 1 / 1
+INFO:state.tx.data.in_memory_x:Loaded dense X (68603, 5060) (1.29 GB) from /scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad
+INFO:state._cli._tx._predict:Loaded data module from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/data_module.torch
+Seed set to 42
+INFO:state._cli._tx._predict:Loading model from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/checkpoints/last.ckpt
+StateTransitionPerturbationModel(
+  (loss_fn): SamplesLoss()
+  (gene_decoder): LatentToGeneDecoder(
+    (decoder): Sequential(
+      (0): Linear(in_features=5060, out_features=1024, bias=True)
+      (1): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      (2): GELU(approximate='none')
+      (3): Dropout(p=0.1, inplace=False)
+      (4): Linear(in_features=1024, out_features=1024, bias=True)
+      (5): LayerNorm((1024,), eps=1e-05, elementwise_affine=True)
+      (6): GELU(approximate='none')
+      (7): Dropout(p=0.1, inplace=False)
+      (8): Linear(in_features=1024, out_features=512, bias=True)
+      (9): LayerNorm((512,), eps=1e-05, elementwise_affine=True)
+      (10): GELU(approximate='none')
+      (11): Dropout(p=0.1, inplace=False)
+      (12): Linear(in_features=512, out_features=5060, bias=True)
+      (13): ReLU()
+    )
+  )
+  (pert_encoder): Sequential(
+    (0): Linear(in_features=88, out_features=696, bias=True)
+  )
+  (basal_encoder): Sequential(
+    (0): Linear(in_features=5060, out_features=696, bias=True)
+  )
+  (transformer_backbone): LlamaModel(
+    (embed_tokens): Embedding(32000, 696, padding_idx=0)
+    (layers): ModuleList(
+      (0-7): 8 x LlamaDecoderLayer(
+        (self_attn): LlamaAttention(
+          (q_proj): Linear(in_features=696, out_features=696, bias=False)
+          (k_proj): Linear(in_features=696, out_features=696, bias=False)
+          (v_proj): Linear(in_features=696, out_features=696, bias=False)
+          (o_proj): Linear(in_features=696, out_features=696, bias=False)
+        )
+        (mlp): LlamaMLP(
+          (gate_proj): Linear(in_features=696, out_features=2784, bias=False)
+          (up_proj): Linear(in_features=696, out_features=2784, bias=False)
+          (down_proj): Linear(in_features=2784, out_features=696, bias=False)
+          (act_fn): SiLUActivation()
+        )
+        (input_layernorm): LlamaRMSNorm((696,), eps=1e-06)
+        (post_attention_layernorm): LlamaRMSNorm((696,), eps=1e-06)
+      )
+    )
+    (norm): LlamaRMSNorm((696,), eps=1e-06)
+    (rotary_emb): LlamaRotaryEmbedding()
+  )
+  (project_out): Sequential(
+    (0): Linear(in_features=696, out_features=5060, bias=True)
+  )
+  (final_down_then_up): Sequential(
+    (0): Linear(in_features=5060, out_features=632, bias=True)
+    (1): GELU(approximate='none')
+    (2): Linear(in_features=632, out_features=5060, bias=True)
+  )
+  (relu): ReLU()
+)
+INFO:state.tx.models.base:Loaded decoder from checkpoint decoder_cfg: {'latent_dim': np.int64(5060), 'gene_dim': np.int64(5060), 'hidden_dims': [1024, 1024, 512], 'dropout': 0.1, 'residual_decoder': False}
+INFO:state._cli._tx._predict:Model loaded successfully.
+INFO:cell_load.data_modules.samplers:Creating perturbation batch sampler with metadata caching (using codes)...
+INFO:cell_load.data_modules.samplers:Total # cells 32793. Cell set size mean / std before resampling: 443.15 / 144.22.
+INFO:cell_load.data_modules.samplers:Creating meta-batches with cell_sentence_len=512...
+INFO:cell_load.data_modules.samplers:Of all batches, 74 were full and 0 were partial.
+INFO:cell_load.data_modules.samplers:Sampler created with 74 batches in 0.01 seconds.
+INFO:state._cli._tx._predict:Generating predictions on test set using manual loop...
+Predicting:   0%|          | 0/74 [00:00<?, ?batch/s]INFO:cell_load.data_modules.samplers:Of all batches, 74 were full and 0 were partial.
+Predicting:   1%|▏         | 1/74 [00:00<00:20,  3.63batch/s]Predicting:   3%|▎         | 2/74 [00:00<00:13,  5.52batch/s]Predicting:   5%|▌         | 4/74 [00:00<00:08,  8.07batch/s]Predicting:   8%|▊         | 6/74 [00:00<00:07,  9.18batch/s]Predicting:  11%|█         | 8/74 [00:00<00:06,  9.87batch/s]Predicting:  14%|█▎        | 10/74 [00:01<00:06, 10.32batch/s]Predicting:  16%|█▌        | 12/74 [00:01<00:06,  9.92batch/s]Predicting:  19%|█▉        | 14/74 [00:01<00:05, 10.06batch/s]Predicting:  22%|██▏       | 16/74 [00:01<00:05, 10.38batch/s]Predicting:  24%|██▍       | 18/74 [00:01<00:05, 10.61batch/s]Predicting:  27%|██▋       | 20/74 [00:02<00:05, 10.77batch/s]Predicting:  30%|██▉       | 22/74 [00:02<00:04, 11.54batch/s]Predicting:  32%|███▏      | 24/74 [00:02<00:04, 11.31batch/s]Predicting:  35%|███▌      | 26/74 [00:02<00:04, 11.47batch/s]Predicting:  38%|███▊      | 28/74 [00:02<00:03, 12.26batch/s]Predicting:  41%|████      | 30/74 [00:02<00:03, 12.17batch/s]Predicting:  43%|████▎     | 32/74 [00:03<00:03, 11.80batch/s]Predicting:  46%|████▌     | 34/74 [00:03<00:03, 12.91batch/s]Predicting:  49%|████▊     | 36/74 [00:03<00:03, 12.28batch/s]Predicting:  51%|█████▏    | 38/74 [00:03<00:03, 11.88batch/s]Predicting:  54%|█████▍    | 40/74 [00:03<00:02, 12.62batch/s]Predicting:  57%|█████▋    | 42/74 [00:03<00:02, 12.17batch/s]Predicting:  59%|█████▉    | 44/74 [00:04<00:02, 12.16batch/s]Predicting:  62%|██████▏   | 46/74 [00:04<00:02, 12.09batch/s]Predicting:  65%|██████▍   | 48/74 [00:04<00:02, 12.03batch/s]Predicting:  68%|██████▊   | 50/74 [00:04<00:02, 11.74batch/s]Predicting:  70%|███████   | 52/74 [00:04<00:01, 11.47batch/s]Predicting:  73%|███████▎  | 54/74 [00:04<00:01, 11.36batch/s]Predicting:  76%|███████▌  | 56/74 [00:05<00:01, 12.70batch/s]Predicting:  78%|███████▊  | 58/74 [00:05<00:01, 13.60batch/s]Predicting:  81%|████████  | 60/74 [00:05<00:01, 13.45batch/s]Predicting:  84%|████████▍ | 62/74 [00:05<00:00, 12.64batch/s]Predicting:  86%|████████▋ | 64/74 [00:05<00:00, 13.70batch/s]Predicting:  89%|████████▉ | 66/74 [00:05<00:00, 12.87batch/s]Predicting:  92%|█████████▏| 68/74 [00:05<00:00, 14.13batch/s]Predicting:  95%|█████████▍| 70/74 [00:05<00:00, 15.10batch/s]Predicting:  97%|█████████▋| 72/74 [00:06<00:00, 13.67batch/s]Predicting: 100%|██████████| 74/74 [00:06<00:00, 14.65batch/s]Predicting: 100%|██████████| 74/74 [00:06<00:00, 11.81batch/s]
+INFO:state._cli._tx._predict:Creating anndatas from predictions from manual loop...
+... storing 'condition' as categorical
+... storing 'cell_type' as categorical
+... storing 'ctrl_cell_barcode' as categorical
+... storing 'condition' as categorical
+... storing 'cell_type' as categorical
+... storing 'ctrl_cell_barcode' as categorical
+INFO:state._cli._tx._predict:Saved adata_pred to /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/eval_last.ckpt/adata_pred.h5ad
+INFO:state._cli._tx._predict:Saved adata_real to /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/eval_last.ckpt/adata_real.h5ad
+
+$ /home2/saigum/envs/gts/bin/python /scratch/saigum_code/src/PT-RAG_ICLR/scripts/compute_ptrag_metrics.py --run-dir /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state --source-h5ad /scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad --output-dir /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/metrics
+{
+  "dataset": "adamson",
+  "model": "state",
+  "fold": 0,
+  "test/mse": 0.02605289386378394,
+  "test/de_mse": 0.4650201416677899,
+  "test/pseudo_bulked_pcc": 0.955369851815373,
+  "test/pseudo_bulked_pcc_de": 0.8633453607560573,
+  "test/pseudo_bulked_delta_pcc": 0.048173798616883,
+  "test/pseudo_bulked_delta_pcc_de": 0.26045045197697747,
+  "test/signflip_percentage": 0.4955972771190162,
+  "test/singflip_percentage_de": 0.23888888888888893,
+  "test/n_test_conditions": 18,
+  "test/n_de_missing_conditions": 0,
+  "test/n_test_cells": 32793,
+  "test/n_control_cells": 24263,
+  "test/pvalue_skipped": true,
+  "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+  "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+  "test/distribution_metrics_approximate": false,
+  "test/distribution_sample_size": 0,
+  "test/deg_scored_conditions": 18,
+  "prediction_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/eval_last.ckpt/adata_pred.h5ad",
+  "ground_truth_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/state/results/runs/adamson/fold_0/state/eval_last.ckpt/adata_real.h5ad",
+  "source_h5ad": "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+  "test/wass2_dist": 32.47076983578908,
+  "test/emd_dist": 31.646423655667622,
+  "test/sinkhorn_dist": 9672.912207314272,
+  "test/sliced_wasserstein_dist": 0.2360827409558826,
+  "test/mmd": 0.009158817895998558,
+  "test/deg_overlap": 0.3333333333333333,
+  "test/deg_accuracy": 0.9922266139657443,
+  "test/deg_precision": 0.01666666666666667,
+  "test/deg_recall": 0.01666666666666667,
+  "test/deg_f1": 0.01666666666666667,
+  "test/deg_jaccard": 0.008547008547008548,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+}

@@ -1,0 +1,57 @@
+[
+  {
+    "dataset": "norman",
+    "model": "gat",
+    "fold": 0,
+    "generated_config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_0.yaml",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_0",
+    "task_type": "fixed_splits/norman/fold_0",
+    "source_split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_0.json",
+    "source_h5ad_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/norman_single_gene_only.h5ad",
+    "cache_h5ad_path": "/scratch/saigum/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad"
+  },
+  {
+    "dataset": "norman",
+    "model": "gat",
+    "fold": 1,
+    "generated_config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_1.yaml",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_1",
+    "task_type": "fixed_splits/norman/fold_1",
+    "source_split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_1.json",
+    "source_h5ad_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/norman_single_gene_only.h5ad",
+    "cache_h5ad_path": "/scratch/saigum/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad"
+  },
+  {
+    "dataset": "norman",
+    "model": "gat",
+    "fold": 2,
+    "generated_config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_2.yaml",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_2",
+    "task_type": "fixed_splits/norman/fold_2",
+    "source_split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_2.json",
+    "source_h5ad_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/norman_single_gene_only.h5ad",
+    "cache_h5ad_path": "/scratch/saigum/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad"
+  },
+  {
+    "dataset": "norman",
+    "model": "gat",
+    "fold": 3,
+    "generated_config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_3.yaml",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_3",
+    "task_type": "fixed_splits/norman/fold_3",
+    "source_split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_3.json",
+    "source_h5ad_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/norman_single_gene_only.h5ad",
+    "cache_h5ad_path": "/scratch/saigum/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad"
+  },
+  {
+    "dataset": "norman",
+    "model": "gat",
+    "fold": 4,
+    "generated_config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_4.yaml",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_4",
+    "task_type": "fixed_splits/norman/fold_4",
+    "source_split_json_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_4.json",
+    "source_h5ad_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/norman_single_gene_only.h5ad",
+    "cache_h5ad_path": "/scratch/saigum/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad"
+  }
+]

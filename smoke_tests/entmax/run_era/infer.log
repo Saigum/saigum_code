@@ -1,0 +1,18 @@
+[2026-10-21T10:16:51.764116+00:00] rank=0/1 evaluating adamson / retrieval_composed_delta_entmax_retrieval_pretrain / fold 0
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[2026-10-21T10:17:20.423161+00:00] wrote /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/deg_out/summary.json (1 results, 0 failures)
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/tree/benchmark_runs/infer_entmax_deg_metrics.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpe5l8xpq3/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/datasets.py
+TRACE finnish_model -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/tree/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/models.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/tree/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/tree/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/utils.py
+TRACE __main__ -> /tmp/claude-3339/-scratch-saigum-code/666698a6-bed4-4772-80b3-edb1ff1423ec/scratchpad/smoke_out/entmax_run_era/tree/benchmark_runs/infer_entmax_deg_metrics.py

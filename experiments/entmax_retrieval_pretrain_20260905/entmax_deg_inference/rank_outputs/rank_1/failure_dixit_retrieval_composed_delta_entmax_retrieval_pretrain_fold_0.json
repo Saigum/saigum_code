@@ -1,0 +1,12 @@
+{
+  "task": {
+    "dataset": "dixit",
+    "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+    "fold": 0,
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_0.json",
+    "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+  },
+  "error": "ValueError(\"No precomputed DE labels for test condition 'AURKB+ctrl' ('K562_AURKB+ctrl_1+1')\")",
+  "rank": 1
+}

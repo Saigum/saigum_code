@@ -1,0 +1,422 @@
+{
+ "ctrl+AHR": {
+  "condition": "AHR+ctrl",
+  "de_key": "A549_AHR+ctrl_1+1"
+ },
+ "ctrl+ARID1A": {
+  "condition": "ARID1A+ctrl",
+  "de_key": "A549_ARID1A+ctrl_1+1"
+ },
+ "ctrl+ARRDC3": {
+  "condition": "ARRDC3+ctrl",
+  "de_key": "A549_ARRDC3+ctrl_1+1"
+ },
+ "ctrl+ATL1": {
+  "condition": "ATL1+ctrl",
+  "de_key": "A549_ATL1+ctrl_1+1"
+ },
+ "ctrl+BAK1": {
+  "condition": "BAK1+ctrl",
+  "de_key": "A549_BAK1+ctrl_1+1"
+ },
+ "ctrl+BCL2L11": {
+  "condition": "BCL2L11+ctrl",
+  "de_key": "A549_BCL2L11+ctrl_1+1"
+ },
+ "ctrl+BCORL1": {
+  "condition": "BCORL1+ctrl",
+  "de_key": "A549_BCORL1+ctrl_1+1"
+ },
+ "ctrl+BPGM": {
+  "condition": "BPGM+ctrl",
+  "de_key": "A549_BPGM+ctrl_1+1"
+ },
+ "ctrl+C19orf26": {
+  "condition": "C19orf26+ctrl",
+  "de_key": "A549_C19orf26+ctrl_1+1"
+ },
+ "ctrl+C3orf72": {
+  "condition": "C3orf72+ctrl",
+  "de_key": "A549_C3orf72+ctrl_1+1"
+ },
+ "ctrl+CBFA2T3": {
+  "condition": "CBFA2T3+ctrl",
+  "de_key": "A549_CBFA2T3+ctrl_1+1"
+ },
+ "ctrl+CBL": {
+  "condition": "CBL+ctrl",
+  "de_key": "A549_CBL+ctrl_1+1"
+ },
+ "ctrl+CDKN1A": {
+  "condition": "CDKN1A+ctrl",
+  "de_key": "A549_CDKN1A+ctrl_1+1"
+ },
+ "ctrl+CDKN1B": {
+  "condition": "CDKN1B+ctrl",
+  "de_key": "A549_CDKN1B+ctrl_1+1"
+ },
+ "ctrl+CDKN1C": {
+  "condition": "CDKN1C+ctrl",
+  "de_key": "A549_CDKN1C+ctrl_1+1"
+ },
+ "ctrl+CEBPA": {
+  "condition": "CEBPA+ctrl",
+  "de_key": "A549_CEBPA+ctrl_1+1"
+ },
+ "ctrl+CEBPB": {
+  "condition": "CEBPB+ctrl",
+  "de_key": "A549_CEBPB+ctrl_1+1"
+ },
+ "ctrl+CEBPE": {
+  "condition": "CEBPE+ctrl",
+  "de_key": "A549_CEBPE+ctrl_1+1"
+ },
+ "ctrl+CELF2": {
+  "condition": "CELF2+ctrl",
+  "de_key": "A549_CELF2+ctrl_1+1"
+ },
+ "ctrl+CITED1": {
+  "condition": "CITED1+ctrl",
+  "de_key": "A549_CITED1+ctrl_1+1"
+ },
+ "ctrl+CKS1B": {
+  "condition": "CKS1B+ctrl",
+  "de_key": "A549_CKS1B+ctrl_1+1"
+ },
+ "ctrl+CLDN6": {
+  "condition": "CLDN6+ctrl",
+  "de_key": "A549_CLDN6+ctrl_1+1"
+ },
+ "ctrl+CNN1": {
+  "condition": "CNN1+ctrl",
+  "de_key": "A549_CNN1+ctrl_1+1"
+ },
+ "ctrl+CNNM4": {
+  "condition": "CNNM4+ctrl",
+  "de_key": "A549_CNNM4+ctrl_1+1"
+ },
+ "ctrl+COL1A1": {
+  "condition": "COL1A1+ctrl",
+  "de_key": "A549_COL1A1+ctrl_1+1"
+ },
+ "ctrl+COL2A1": {
+  "condition": "COL2A1+ctrl",
+  "de_key": "A549_COL2A1+ctrl_1+1"
+ },
+ "ctrl+CSRNP1": {
+  "condition": "CSRNP1+ctrl",
+  "de_key": "A549_CSRNP1+ctrl_1+1"
+ },
+ "ctrl+DLX2": {
+  "condition": "DLX2+ctrl",
+  "de_key": "A549_DLX2+ctrl_1+1"
+ },
+ "ctrl+DUSP9": {
+  "condition": "DUSP9+ctrl",
+  "de_key": "A549_DUSP9+ctrl_1+1"
+ },
+ "ctrl+EGR1": {
+  "condition": "EGR1+ctrl",
+  "de_key": "A549_EGR1+ctrl_1+1"
+ },
+ "ctrl+ELMSAN1": {
+  "condition": "ELMSAN1+ctrl",
+  "de_key": "A549_ELMSAN1+ctrl_1+1"
+ },
+ "ctrl+ETS2": {
+  "condition": "ETS2+ctrl",
+  "de_key": "A549_ETS2+ctrl_1+1"
+ },
+ "ctrl+FEV": {
+  "condition": "FEV+ctrl",
+  "de_key": "A549_FEV+ctrl_1+1"
+ },
+ "ctrl+FOSB": {
+  "condition": "FOSB+ctrl",
+  "de_key": "A549_FOSB+ctrl_1+1"
+ },
+ "ctrl+FOXA1": {
+  "condition": "FOXA1+ctrl",
+  "de_key": "A549_FOXA1+ctrl_1+1"
+ },
+ "ctrl+FOXA3": {
+  "condition": "FOXA3+ctrl",
+  "de_key": "A549_FOXA3+ctrl_1+1"
+ },
+ "ctrl+FOXF1": {
+  "condition": "FOXF1+ctrl",
+  "de_key": "A549_FOXF1+ctrl_1+1"
+ },
+ "ctrl+FOXL2": {
+  "condition": "FOXL2+ctrl",
+  "de_key": "A549_FOXL2+ctrl_1+1"
+ },
+ "ctrl+FOXO4": {
+  "condition": "FOXO4+ctrl",
+  "de_key": "A549_FOXO4+ctrl_1+1"
+ },
+ "ctrl+GLB1L2": {
+  "condition": "GLB1L2+ctrl",
+  "de_key": "A549_GLB1L2+ctrl_1+1"
+ },
+ "ctrl+HES7": {
+  "condition": "HES7+ctrl",
+  "de_key": "A549_HES7+ctrl_1+1"
+ },
+ "ctrl+HK2": {
+  "condition": "HK2+ctrl",
+  "de_key": "A549_HK2+ctrl_1+1"
+ },
+ "ctrl+HNF4A": {
+  "condition": "HNF4A+ctrl",
+  "de_key": "A549_HNF4A+ctrl_1+1"
+ },
+ "ctrl+HOXA13": {
+  "condition": "HOXA13+ctrl",
+  "de_key": "A549_HOXA13+ctrl_1+1"
+ },
+ "ctrl+HOXB9": {
+  "condition": "HOXB9+ctrl",
+  "de_key": "A549_HOXB9+ctrl_1+1"
+ },
+ "ctrl+HOXC13": {
+  "condition": "HOXC13+ctrl",
+  "de_key": "A549_HOXC13+ctrl_1+1"
+ },
+ "ctrl+IER5L": {
+  "condition": "IER5L+ctrl",
+  "de_key": "A549_IER5L+ctrl_1+1"
+ },
+ "ctrl+IGDCC3": {
+  "condition": "IGDCC3+ctrl",
+  "de_key": "A549_IGDCC3+ctrl_1+1"
+ },
+ "ctrl+IKZF3": {
+  "condition": "IKZF3+ctrl",
+  "de_key": "A549_IKZF3+ctrl_1+1"
+ },
+ "ctrl+IRF1": {
+  "condition": "IRF1+ctrl",
+  "de_key": "A549_IRF1+ctrl_1+1"
+ },
+ "ctrl+ISL2": {
+  "condition": "ISL2+ctrl",
+  "de_key": "A549_ISL2+ctrl_1+1"
+ },
+ "ctrl+JUN": {
+  "condition": "JUN+ctrl",
+  "de_key": "A549_JUN+ctrl_1+1"
+ },
+ "ctrl+KIAA1804": {
+  "condition": "KIAA1804+ctrl",
+  "de_key": "A549_KIAA1804+ctrl_1+1"
+ },
+ "ctrl+KIF18B": {
+  "condition": "KIF18B+ctrl",
+  "de_key": "A549_KIF18B+ctrl_1+1"
+ },
+ "ctrl+KIF2C": {
+  "condition": "KIF2C+ctrl",
+  "de_key": "A549_KIF2C+ctrl_1+1"
+ },
+ "ctrl+KLF1": {
+  "condition": "KLF1+ctrl",
+  "de_key": "A549_KLF1+ctrl_1+1"
+ },
+ "ctrl+KMT2A": {
+  "condition": "KMT2A+ctrl",
+  "de_key": "A549_KMT2A+ctrl_1+1"
+ },
+ "ctrl+LHX1": {
+  "condition": "LHX1+ctrl",
+  "de_key": "A549_LHX1+ctrl_1+1"
+ },
+ "ctrl+LYL1": {
+  "condition": "LYL1+ctrl",
+  "de_key": "A549_LYL1+ctrl_1+1"
+ },
+ "ctrl+MAML2": {
+  "condition": "MAML2+ctrl",
+  "de_key": "A549_MAML2+ctrl_1+1"
+ },
+ "ctrl+MAP2K3": {
+  "condition": "MAP2K3+ctrl",
+  "de_key": "A549_MAP2K3+ctrl_1+1"
+ },
+ "ctrl+MAP2K6": {
+  "condition": "MAP2K6+ctrl",
+  "de_key": "A549_MAP2K6+ctrl_1+1"
+ },
+ "ctrl+MAP4K3": {
+  "condition": "MAP4K3+ctrl",
+  "de_key": "A549_MAP4K3+ctrl_1+1"
+ },
+ "ctrl+MAP4K5": {
+  "condition": "MAP4K5+ctrl",
+  "de_key": "A549_MAP4K5+ctrl_1+1"
+ },
+ "ctrl+MAP7D1": {
+  "condition": "MAP7D1+ctrl",
+  "de_key": "A549_MAP7D1+ctrl_1+1"
+ },
+ "ctrl+MAPK1": {
+  "condition": "MAPK1+ctrl",
+  "de_key": "A549_MAPK1+ctrl_1+1"
+ },
+ "ctrl+MEIS1": {
+  "condition": "MEIS1+ctrl",
+  "de_key": "A549_MEIS1+ctrl_1+1"
+ },
+ "ctrl+MIDN": {
+  "condition": "MIDN+ctrl",
+  "de_key": "A549_MIDN+ctrl_1+1"
+ },
+ "ctrl+NCL": {
+  "condition": "NCL+ctrl",
+  "de_key": "A549_NCL+ctrl_1+1"
+ },
+ "ctrl+NIT1": {
+  "condition": "NIT1+ctrl",
+  "de_key": "A549_NIT1+ctrl_1+1"
+ },
+ "ctrl+OSR2": {
+  "condition": "OSR2+ctrl",
+  "de_key": "A549_OSR2+ctrl_1+1"
+ },
+ "ctrl+PLK4": {
+  "condition": "PLK4+ctrl",
+  "de_key": "A549_PLK4+ctrl_1+1"
+ },
+ "ctrl+POU3F2": {
+  "condition": "POU3F2+ctrl",
+  "de_key": "A549_POU3F2+ctrl_1+1"
+ },
+ "ctrl+PRDM1": {
+  "condition": "PRDM1+ctrl",
+  "de_key": "A549_PRDM1+ctrl_1+1"
+ },
+ "ctrl+PRTG": {
+  "condition": "PRTG+ctrl",
+  "de_key": "A549_PRTG+ctrl_1+1"
+ },
+ "ctrl+PTPN1": {
+  "condition": "PTPN1+ctrl",
+  "de_key": "A549_PTPN1+ctrl_1+1"
+ },
+ "ctrl+PTPN12": {
+  "condition": "PTPN12+ctrl",
+  "de_key": "A549_PTPN12+ctrl_1+1"
+ },
+ "ctrl+PTPN13": {
+  "condition": "PTPN13+ctrl",
+  "de_key": "A549_PTPN13+ctrl_1+1"
+ },
+ "ctrl+PTPN9": {
+  "condition": "PTPN9+ctrl",
+  "de_key": "A549_PTPN9+ctrl_1+1"
+ },
+ "ctrl+RHOXF2BB": {
+  "condition": "RHOXF2BB+ctrl",
+  "de_key": "A549_RHOXF2BB+ctrl_1+1"
+ },
+ "ctrl+RREB1": {
+  "condition": "RREB1+ctrl",
+  "de_key": "A549_RREB1+ctrl_1+1"
+ },
+ "ctrl+RUNX1T1": {
+  "condition": "RUNX1T1+ctrl",
+  "de_key": "A549_RUNX1T1+ctrl_1+1"
+ },
+ "ctrl+S1PR2": {
+  "condition": "S1PR2+ctrl",
+  "de_key": "A549_S1PR2+ctrl_1+1"
+ },
+ "ctrl+SAMD1": {
+  "condition": "SAMD1+ctrl",
+  "de_key": "A549_SAMD1+ctrl_1+1"
+ },
+ "ctrl+SET": {
+  "condition": "SET+ctrl",
+  "de_key": "A549_SET+ctrl_1+1"
+ },
+ "ctrl+SGK1": {
+  "condition": "SGK1+ctrl",
+  "de_key": "A549_SGK1+ctrl_1+1"
+ },
+ "ctrl+SLC38A2": {
+  "condition": "SLC38A2+ctrl",
+  "de_key": "A549_ctrl+SLC38A2_1+1"
+ },
+ "ctrl+SLC4A1": {
+  "condition": "SLC4A1+ctrl",
+  "de_key": "A549_SLC4A1+ctrl_1+1"
+ },
+ "ctrl+SLC6A9": {
+  "condition": "SLC6A9+ctrl",
+  "de_key": "A549_SLC6A9+ctrl_1+1"
+ },
+ "ctrl+SNAI1": {
+  "condition": "SNAI1+ctrl",
+  "de_key": "A549_SNAI1+ctrl_1+1"
+ },
+ "ctrl+SPI1": {
+  "condition": "SPI1+ctrl",
+  "de_key": "A549_SPI1+ctrl_1+1"
+ },
+ "ctrl+STIL": {
+  "condition": "STIL+ctrl",
+  "de_key": "A549_STIL+ctrl_1+1"
+ },
+ "ctrl+TBX2": {
+  "condition": "TBX2+ctrl",
+  "de_key": "A549_TBX2+ctrl_1+1"
+ },
+ "ctrl+TBX3": {
+  "condition": "TBX3+ctrl",
+  "de_key": "A549_TBX3+ctrl_1+1"
+ },
+ "ctrl+TGFBR2": {
+  "condition": "TGFBR2+ctrl",
+  "de_key": "A549_TGFBR2+ctrl_1+1"
+ },
+ "ctrl+TMSB4X": {
+  "condition": "TMSB4X+ctrl",
+  "de_key": "A549_TMSB4X+ctrl_1+1"
+ },
+ "ctrl+TP73": {
+  "condition": "TP73+ctrl",
+  "de_key": "A549_TP73+ctrl_1+1"
+ },
+ "ctrl+TSC22D1": {
+  "condition": "TSC22D1+ctrl",
+  "de_key": "A549_TSC22D1+ctrl_1+1"
+ },
+ "ctrl+UBASH3A": {
+  "condition": "UBASH3A+ctrl",
+  "de_key": "A549_UBASH3A+ctrl_1+1"
+ },
+ "ctrl+UBASH3B": {
+  "condition": "UBASH3B+ctrl",
+  "de_key": "A549_UBASH3B+ctrl_1+1"
+ },
+ "ctrl+ZBTB1": {
+  "condition": "ZBTB1+ctrl",
+  "de_key": "A549_ZBTB1+ctrl_1+1"
+ },
+ "ctrl+ZBTB10": {
+  "condition": "ZBTB10+ctrl",
+  "de_key": "A549_ZBTB10+ctrl_1+1"
+ },
+ "ctrl+ZBTB25": {
+  "condition": "ZBTB25+ctrl",
+  "de_key": "A549_ZBTB25+ctrl_1+1"
+ },
+ "ctrl+ZC3HAV1": {
+  "condition": "ZC3HAV1+ctrl",
+  "de_key": "A549_ZC3HAV1+ctrl_1+1"
+ },
+ "ctrl+ZNF318": {
+  "condition": "ZNF318+ctrl",
+  "de_key": "A549_ZNF318+ctrl_1+1"
+ }
+}

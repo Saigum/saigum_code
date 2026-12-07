@@ -1,0 +1,152 @@
+{
+ "adamson_0": {
+  "test/mse": 0.006535936787258834,
+  "test/de_mse": 0.2330759328656963,
+  "test/pseudo_bulked_delta_pcc": 0.65526040324143,
+  "test/pseudo_bulked_delta_pcc_de": 0.6136757044919899,
+  "test/pseudo_bulked_pcc_de": 0.9396130910941533,
+  "test/singflip_percentage_de": 0.15357143192418984,
+  "test/wass2_dist": 22.465824939789616,
+  "test/sinkhorn_dist": 9716.420702009054
+ },
+ "adamson_1": {
+  "test/mse": 0.003821698665463676,
+  "test/de_mse": 0.06289592904504389,
+  "test/pseudo_bulked_delta_pcc": 0.7814481417338054,
+  "test/pseudo_bulked_delta_pcc_de": 0.897302101055781,
+  "test/pseudo_bulked_pcc_de": 0.9836880564689636,
+  "test/singflip_percentage_de": 0.08000000193715096,
+  "test/wass2_dist": 22.29671373279585,
+  "test/sinkhorn_dist": 9747.740581100777
+ },
+ "adamson_2": {
+  "test/mse": 0.0036542433036419633,
+  "test/de_mse": 0.06933871993365195,
+  "test/pseudo_bulked_delta_pcc": 0.7925743873302753,
+  "test/pseudo_bulked_delta_pcc_de": 0.9308224870608404,
+  "test/pseudo_bulked_pcc_de": 0.9737647129939153,
+  "test/singflip_percentage_de": 0.03461538513119404,
+  "test/wass2_dist": 22.125989941205606,
+  "test/sinkhorn_dist": 9868.966967365217
+ },
+ "adamson_3": {
+  "test/mse": 0.004236389821016928,
+  "test/de_mse": 0.1775823993184531,
+  "test/pseudo_bulked_delta_pcc": 0.7823601588606834,
+  "test/pseudo_bulked_delta_pcc_de": 0.8310660503339022,
+  "test/pseudo_bulked_pcc_de": 0.9566382691264153,
+  "test/singflip_percentage_de": 0.10625000204890966,
+  "test/wass2_dist": 22.388544978819027,
+  "test/sinkhorn_dist": 9540.70624249224
+ },
+ "adamson_4": {
+  "test/mse": 0.003339701784117257,
+  "test/de_mse": 0.07953833108630907,
+  "test/pseudo_bulked_delta_pcc": 0.8076454050400678,
+  "test/pseudo_bulked_delta_pcc_de": 0.8433564989005818,
+  "test/pseudo_bulked_pcc_de": 0.972746870096992,
+  "test/singflip_percentage_de": 0.03529411817298216,
+  "test/wass2_dist": 21.850091585155795,
+  "test/sinkhorn_dist": 9659.347601276291
+ },
+ "replogle_k562_essential_0": {
+  "test/mse": 0.005981979466353853,
+  "test/de_mse": 0.12395176239311695,
+  "test/pseudo_bulked_delta_pcc": 0.5614178947359324,
+  "test/pseudo_bulked_delta_pcc_de": 0.6042688860123356,
+  "test/pseudo_bulked_pcc_de": 0.9316251571973165,
+  "test/singflip_percentage_de": 0.21333333646257718,
+  "test/wass2_dist": 29.241427126840826,
+  "test/sinkhorn_dist": 9750.899492935518
+ },
+ "replogle_k562_essential_1": {
+  "test/mse": 0.005063470412880696,
+  "test/de_mse": 0.1367706410725997,
+  "test/pseudo_bulked_delta_pcc": 0.5585400629895686,
+  "test/pseudo_bulked_delta_pcc_de": 0.5799900976052487,
+  "test/pseudo_bulked_pcc_de": 0.9266722140641048,
+  "test/singflip_percentage_de": 0.20344827945033708,
+  "test/wass2_dist": 29.433315526055836,
+  "test/sinkhorn_dist": 9714.555365687915
+ },
+ "replogle_k562_essential_2": {
+  "test/mse": 0.005462574995181058,
+  "test/de_mse": 0.11966735109454021,
+  "test/pseudo_bulked_delta_pcc": 0.5792511913925409,
+  "test/pseudo_bulked_delta_pcc_de": 0.6408478831406683,
+  "test/pseudo_bulked_pcc_de": 0.9197251468896865,
+  "test/singflip_percentage_de": 0.17312500206753612,
+  "test/wass2_dist": 29.023986146272637,
+  "test/sinkhorn_dist": 9740.901147416678
+ },
+ "replogle_k562_essential_3": {
+  "test/mse": 0.005170208214881963,
+  "test/de_mse": 0.1192475091399891,
+  "test/pseudo_bulked_delta_pcc": 0.5441532438887017,
+  "test/pseudo_bulked_delta_pcc_de": 0.5920705581882171,
+  "test/pseudo_bulked_pcc_de": 0.9235504517597811,
+  "test/singflip_percentage_de": 0.16071428864129952,
+  "test/wass2_dist": 28.97264649973139,
+  "test/sinkhorn_dist": 9723.15388404137
+ },
+ "replogle_k562_essential_4": {
+  "test/mse": 0.0048453533237842825,
+  "test/de_mse": 0.12764252697642164,
+  "test/pseudo_bulked_delta_pcc": 0.5222181118757132,
+  "test/pseudo_bulked_delta_pcc_de": 0.5267941822651131,
+  "test/pseudo_bulked_pcc_de": 0.9252801009978371,
+  "test/singflip_percentage_de": 0.23275862334445976,
+  "test/wass2_dist": 28.850064711250717,
+  "test/sinkhorn_dist": 9728.448787712843
+ },
+ "replogle_rpe1_essential_0": {
+  "test/mse": 0.010480128733441233,
+  "test/de_mse": 0.10855792500637472,
+  "test/pseudo_bulked_delta_pcc": 0.6680451702438295,
+  "test/pseudo_bulked_delta_pcc_de": 0.617066240414977,
+  "test/pseudo_bulked_pcc_de": 0.7123477837741375,
+  "test/singflip_percentage_de": 0.18560000306367874,
+  "test/wass2_dist": 28.115254517393584,
+  "test/sinkhorn_dist": 9519.247940746625
+ },
+ "replogle_rpe1_essential_1": {
+  "test/mse": 0.009421176127648938,
+  "test/de_mse": 0.09687268561872377,
+  "test/pseudo_bulked_delta_pcc": 0.6600671600349046,
+  "test/pseudo_bulked_delta_pcc_de": 0.6444463088881929,
+  "test/pseudo_bulked_pcc_de": 0.7593735837050386,
+  "test/singflip_percentage_de": 0.16722973290126067,
+  "test/wass2_dist": 27.907901093261916,
+  "test/sinkhorn_dist": 9496.258385171706
+ },
+ "replogle_rpe1_essential_2": {
+  "test/mse": 0.009384588453828831,
+  "test/de_mse": 0.08861463126857161,
+  "test/pseudo_bulked_delta_pcc": 0.6639921219463933,
+  "test/pseudo_bulked_delta_pcc_de": 0.6756770503298756,
+  "test/pseudo_bulked_pcc_de": 0.715196584931395,
+  "test/singflip_percentage_de": 0.17719298558669133,
+  "test/wass2_dist": 27.853044389161422,
+  "test/sinkhorn_dist": 9538.336498696639
+ },
+ "replogle_rpe1_essential_3": {
+  "test/mse": 0.010185661403393019,
+  "test/de_mse": 0.1060828518195555,
+  "test/pseudo_bulked_delta_pcc": 0.6272583973463163,
+  "test/pseudo_bulked_delta_pcc_de": 0.589959725206487,
+  "test/pseudo_bulked_pcc_de": 0.6544555833270728,
+  "test/singflip_percentage_de": 0.20041322631161074,
+  "test/wass2_dist": 28.10209942129037,
+  "test/sinkhorn_dist": 9588.529552218004
+ },
+ "replogle_rpe1_essential_4": {
+  "test/mse": 0.008837094892013243,
+  "test/de_mse": 0.08553392149515571,
+  "test/pseudo_bulked_delta_pcc": 0.6536521608221942,
+  "test/pseudo_bulked_delta_pcc_de": 0.6771084542378663,
+  "test/pseudo_bulked_pcc_de": 0.7126392317193795,
+  "test/singflip_percentage_de": 0.17439024804568873,
+  "test/wass2_dist": 27.625325953904152,
+  "test/sinkhorn_dist": 9519.55076495302
+ }
+}

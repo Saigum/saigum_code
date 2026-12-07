@@ -1,0 +1,24 @@
+# RECOVERED from transcript 57fb4e23-b414-4d3a-bc01-a19ff04e58aa.jsonl at 2026-10-15T08:14:04.804Z (tool_use toolu_011yaXrwrfrqDUHKLqk6cwD4); ran on gnode074 as an inline Bash command. Checks cells.py formatter reproduces the existing State K562/RPE1 cells (cwd = old scratchpad with cells.py).
+# Original shell wrapper:
+#   cd /tmp/claude-3339/-scratch-finish/57fb4e23-b414-4d3a-bc01-a19ff04e58aa/scratchpad && /home2/saigum/envs/gts/bin/python - <<'EOF'
+#   <python body below>
+#   
+#   EOF
+
+from cells import *
+lines=open("/home2/saigum/comparison_full.tex").read().split("\n")
+def table_cells(start, end, col):
+    t={}
+    for l in lines[start:end]:
+        for lab,_ in ROWS:
+            if l.startswith(lab) or l.startswith(lab.replace(" $"," ")):
+                t[lab]=[c.strip() for c in l.rstrip("\\ ").split("&")][col]
+    return t
+# test formatter: State column (index 6) on K562 (lines 62-83) and RPE1 (104-125), plus all other cells' style round-trip
+bad=0
+for ds,(a,b) in zip(DS,[(61,83),(103,125)]):
+    want=table_cells(a,b,6); got=column(state_ref(ds), blank=("test/mmd",))
+    for lab in want:
+        ok = want[lab]==got[lab]; bad+= not ok
+        if not ok: print("MISMATCH",ds[9:13],lab,"table:",want[lab],"mine:",got[lab])
+print("state cells checked, mismatches:",bad)

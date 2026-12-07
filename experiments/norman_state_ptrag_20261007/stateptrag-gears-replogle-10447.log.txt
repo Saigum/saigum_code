@@ -1,0 +1,29 @@
+Validated fresh manifest with 5 tasks: /scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/setup_rerun_20261007/manifest.json
+[2026-10-07T07:14:54+05:30] starting on gnode074; GPU IDs=0,1
+[2026-10-07T07:14:54+05:30] STATE/PT-RAG output=/scratch/saigum/runs/norman_single_gene_20261005/state_ptrag/results_rerun_20261007; GEARS Replogle output=/scratch/saigum/runs/replogle_gears_20261007
+[2026-10-07T07:14:54+05:30] checking/downloading GEARS dataset replogle_k562_essential
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Downloading...
+  0%|          | 0.00/199 [00:00<?, ?iB/s]100%|██████████| 199/199 [00:00<00:00, 342kiB/s]
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/scratch/saigum/source/DistributedscNOT/benchmark_runs/gears/pertdata.py", line 96, in __init__
+    self.gene2go = pickle.load(f)
+_pickle.UnpicklingError: invalid load key, '<'.
+[2026-10-07T07:15:18+05:30] GEARS dataset preparation failed for replogle_k562_essential (rc=1)
+[2026-10-07T07:15:18+05:30] GEARS Replogle stage failed (rc=1)
+[2026-10-07T07:15:18+05:30] STATE/PT-RAG stage: Norman folds 0-4, max two jobs
+[complete] norman/fold_0/state (gpu 0)
+[complete] norman/fold_0/ptrag (gpu 1)
+[complete] norman/fold_1/state (gpu 0)
+[complete] norman/fold_2/state (gpu 0)
+[train_failed] norman/fold_2/ptrag (gpu 1)
+[complete] norman/fold_1/ptrag (gpu 1)
+[complete] norman/fold_3/state (gpu 0)
+[complete] norman/fold_4/state (gpu 0)
+[train_failed] norman/fold_4/ptrag (gpu 1)
+[complete] norman/fold_3/ptrag (gpu 1)
+Tasks: 10; max_parallel: 2; failures: 2
+[2026-10-07T12:21:01+05:30] STATE/PT-RAG Norman stage failed (rc=1)
+[2026-10-07T12:21:01+05:30] rerun finished; failed stages: gears_replogle state_ptrag_norman

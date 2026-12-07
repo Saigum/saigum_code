@@ -1,0 +1,35 @@
+{
+  "cuda_visible_devices": "0",
+  "dataset": "adamson",
+  "deeper_metrics_mean": {},
+  "device": "cuda",
+  "distribution_metrics_mean": {},
+  "dropped_conditions": {
+    "test": [
+      "SLMO2+ctrl",
+      "TIMM23+ctrl"
+    ],
+    "train": [
+      "AMIGO3+ctrl",
+      "KCTD16+ctrl",
+      "SRPR+ctrl"
+    ],
+    "val": []
+  },
+  "dropped_conditions_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/runs/adamson/gears/fold_0/gears_dropped_conditions.json",
+  "elapsed_seconds": 214.078,
+  "filtered_split_pickle_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/runs/adamson/gears/fold_0/gears_filtered_split.pkl",
+  "finished_at": "2026-10-19T11:53:17+00:00",
+  "fold": 0,
+  "model": "gears",
+  "non_dropout_metrics_mean": {},
+  "original_split_pickle_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/splits/adamson/fold_0.pkl",
+  "overall_metrics": {
+    "mse": 0.007516295227105729,
+    "mse_de": 0.27545833496260774,
+    "pearson": 0.9872058629989624,
+    "pearson_de": 0.9251692957039708
+  },
+  "started_at": "2026-10-19T11:53:16+00:00",
+  "summary_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/runs/adamson/gears/fold_0/summary.json"
+}

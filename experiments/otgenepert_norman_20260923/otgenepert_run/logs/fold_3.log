@@ -1,0 +1,38 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (55760, 5045)
+Shape after filtering: (55379, 4239)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7274, Perturbed: 35310
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7259, Perturbed: 8505
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7254, Perturbed: 3181
+[ OTGenePert ] build_model type=flexible_embs n_genes=4239 sources=1
+[ OTGenePert ] build_model_done flexible_embs
+[ OTGenePert ] trainer_init
+[ OTGenePert ] model_on_device=cuda:0
+[ OTGenePert ] source_tensors=1
+[ OTGenePert ] pretrain_params=1156815
+[ OTGenePert Pretrain ]:   0%|          | 0/10 [00:00<?, ?it/s][ OTGenePert Pretrain ]:   0%|          | 0/10 [00:00<?, ?it/s, loss=384.479][ OTGenePert Pretrain ]:  10%|█         | 1/10 [00:00<00:05,  1.69it/s, loss=384.479][ OTGenePert Pretrain ]:  10%|█         | 1/10 [00:01<00:05,  1.69it/s, loss=182.532][ OTGenePert Pretrain ]:  20%|██        | 2/10 [00:01<00:04,  1.79it/s, loss=182.532][ OTGenePert Pretrain ]:  20%|██        | 2/10 [00:01<00:04,  1.79it/s, loss=181.971][ OTGenePert Pretrain ]:  30%|███       | 3/10 [00:01<00:03,  1.86it/s, loss=181.971][ OTGenePert Pretrain ]:  30%|███       | 3/10 [00:02<00:03,  1.86it/s, loss=181.864][ OTGenePert Pretrain ]:  40%|████      | 4/10 [00:02<00:03,  1.97it/s, loss=181.864][ OTGenePert Pretrain ]:  40%|████      | 4/10 [00:02<00:03,  1.97it/s, loss=183.116][ OTGenePert Pretrain ]:  50%|█████     | 5/10 [00:02<00:02,  2.10it/s, loss=183.116][ OTGenePert Pretrain ]:  50%|█████     | 5/10 [00:02<00:02,  2.10it/s, loss=182.925][ OTGenePert Pretrain ]:  60%|██████    | 6/10 [00:02<00:01,  2.21it/s, loss=182.925][ OTGenePert Pretrain ]:  60%|██████    | 6/10 [00:03<00:01,  2.21it/s, loss=181.282][ OTGenePert Pretrain ]:  70%|███████   | 7/10 [00:03<00:01,  2.29it/s, loss=181.282][ OTGenePert Pretrain ]:  70%|███████   | 7/10 [00:03<00:01,  2.29it/s, loss=176.739][ OTGenePert Pretrain ]:  80%|████████  | 8/10 [00:03<00:00,  2.38it/s, loss=176.739][ OTGenePert Pretrain ]:  80%|████████  | 8/10 [00:04<00:00,  2.38it/s, loss=174.098][ OTGenePert Pretrain ]:  90%|█████████ | 9/10 [00:04<00:00,  2.44it/s, loss=174.098][ OTGenePert Pretrain ]:  90%|█████████ | 9/10 [00:04<00:00,  2.44it/s, loss=173.939][ OTGenePert Pretrain ]: 100%|██████████| 10/10 [00:04<00:00,  2.48it/s, loss=173.939][ OTGenePert Pretrain ]: 100%|██████████| 10/10 [00:04<00:00,  2.23it/s, loss=173.939]
+[ OTGenePert Train ]:   0%|          | 0/50 [00:00<?, ?it/s][ OTGenePert Train ]:   0%|          | 0/50 [00:02<?, ?it/s, train=112.712, val=115.803][ OTGenePert Train ]:   2%|▏         | 1/50 [00:02<02:08,  2.63s/it, train=112.712, val=115.803][ OTGenePert Train ]:   2%|▏         | 1/50 [00:05<02:08,  2.63s/it, train=109.016, val=107.864][ OTGenePert Train ]:   4%|▍         | 2/50 [00:05<02:06,  2.63s/it, train=109.016, val=107.864][ OTGenePert Train ]:   4%|▍         | 2/50 [00:07<02:06,  2.63s/it, train=109.880, val=118.065][ OTGenePert Train ]:   6%|▌         | 3/50 [00:07<02:03,  2.64s/it, train=109.880, val=118.065][ OTGenePert Train ]:   6%|▌         | 3/50 [00:10<02:03,  2.64s/it, train=107.686, val=110.495][ OTGenePert Train ]:   8%|▊         | 4/50 [00:10<02:01,  2.64s/it, train=107.686, val=110.495][ OTGenePert Train ]:   8%|▊         | 4/50 [00:13<02:01,  2.64s/it, train=107.746, val=108.434][ OTGenePert Train ]:  10%|█         | 5/50 [00:13<01:58,  2.64s/it, train=107.746, val=108.434][ OTGenePert Train ]:  10%|█         | 5/50 [00:15<01:58,  2.64s/it, train=107.316, val=113.015][ OTGenePert Train ]:  12%|█▏        | 6/50 [00:15<01:56,  2.64s/it, train=107.316, val=113.015][ OTGenePert Train ]:  12%|█▏        | 6/50 [00:18<01:56,  2.64s/it, train=105.794, val=110.654][ OTGenePert Train ]:  14%|█▍        | 7/50 [00:18<01:53,  2.64s/it, train=105.794, val=110.654][ OTGenePert Train ]:  14%|█▍        | 7/50 [00:21<01:53,  2.64s/it, train=107.428, val=111.734][ OTGenePert Train ]:  16%|█▌        | 8/50 [00:21<01:50,  2.64s/it, train=107.428, val=111.734][ OTGenePert Train ]:  16%|█▌        | 8/50 [00:23<01:50,  2.64s/it, train=104.390, val=110.865][ OTGenePert Train ]:  18%|█▊        | 9/50 [00:23<01:48,  2.64s/it, train=104.390, val=110.865][ OTGenePert Train ]:  18%|█▊        | 9/50 [00:26<01:48,  2.64s/it, train=106.663, val=110.754][ OTGenePert Train ]:  20%|██        | 10/50 [00:26<01:45,  2.63s/it, train=106.663, val=110.754][ OTGenePert Train ]:  20%|██        | 10/50 [00:28<01:45,  2.63s/it, train=104.885, val=114.203][ OTGenePert Train ]:  22%|██▏       | 11/50 [00:28<01:42,  2.64s/it, train=104.885, val=114.203][ OTGenePert Train ]:  22%|██▏       | 11/50 [00:31<01:42,  2.64s/it, train=105.386, val=112.381][ OTGenePert Train ]:  24%|██▍       | 12/50 [00:31<01:40,  2.64s/it, train=105.386, val=112.381][ OTGenePert Train ]:  24%|██▍       | 12/50 [00:34<01:40,  2.64s/it, train=106.042, val=115.476][ OTGenePert Train ]:  26%|██▌       | 13/50 [00:34<01:37,  2.63s/it, train=106.042, val=115.476][ OTGenePert Train ]:  26%|██▌       | 13/50 [00:36<01:37,  2.63s/it, train=106.077, val=118.982][ OTGenePert Train ]:  28%|██▊       | 14/50 [00:36<01:35,  2.64s/it, train=106.077, val=118.982][ OTGenePert Train ]:  28%|██▊       | 14/50 [00:39<01:35,  2.64s/it, train=105.814, val=109.609][ OTGenePert Train ]:  30%|███       | 15/50 [00:39<01:32,  2.64s/it, train=105.814, val=109.609][ OTGenePert Train ]:  30%|███       | 15/50 [00:42<01:32,  2.64s/it, train=105.502, val=112.180][ OTGenePert Train ]:  32%|███▏      | 16/50 [00:42<01:29,  2.64s/it, train=105.502, val=112.180][ OTGenePert Train ]:  32%|███▏      | 16/50 [00:44<01:29,  2.64s/it, train=105.155, val=114.979][ OTGenePert Train ]:  34%|███▍      | 17/50 [00:44<01:27,  2.64s/it, train=105.155, val=114.979][ OTGenePert Train ]:  34%|███▍      | 17/50 [00:47<01:27,  2.64s/it, train=104.652, val=116.826][ OTGenePert Train ]:  36%|███▌      | 18/50 [00:47<01:24,  2.64s/it, train=104.652, val=116.826][ OTGenePert Train ]:  36%|███▌      | 18/50 [00:50<01:24,  2.64s/it, train=104.896, val=110.643][ OTGenePert Train ]:  38%|███▊      | 19/50 [00:50<01:21,  2.64s/it, train=104.896, val=110.643][ OTGenePert Train ]:  38%|███▊      | 19/50 [00:52<01:21,  2.64s/it, train=105.688, val=111.992][ OTGenePert Train ]:  40%|████      | 20/50 [00:52<01:19,  2.64s/it, train=105.688, val=111.992][ OTGenePert Train ]:  40%|████      | 20/50 [00:55<01:19,  2.64s/it, train=103.981, val=113.610][ OTGenePert Train ]:  42%|████▏     | 21/50 [00:55<01:16,  2.64s/it, train=103.981, val=113.610][ OTGenePert Train ]:  42%|████▏     | 21/50 [00:58<01:16,  2.64s/it, train=105.486, val=116.557][ OTGenePert Train ]:  42%|████▏     | 21/50 [00:58<01:20,  2.76s/it, train=105.486, val=116.557]
+Avg Wasserstein-2 Distance: 0.0000
+Avg Exact EMD (euclidean): 0.0000
+Avg Sinkhorn OT: 0.0000
+Avg Sliced Wasserstein: 0.0000
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0000
+Average PseudoBulked MSE on DE genes: 0.0000
+Average Sign Flip % (All Genes): 0.00%
+Average Sign Flip % (DE Genes):  0.00%
+Avg PCC (Mean-based / GEARS): 0.0000
+Avg PCC (Sum-based / Trad):   0.0000
+Avg PCC (Mean-based / DE):    0.0000
+Avg PCC (Sum-based / DE):     0.0000
+Avg Delta PCC (Mean-based / GEARS): 0.0000
+Avg Delta PCC (Sum-based / Trad):   0.0000
+Avg Delta PCC (Mean-based / DE):    0.0000
+Avg Delta PCC (Sum-based / DE):     0.0000
+Done.

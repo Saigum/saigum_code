@@ -1,0 +1,25 @@
+{
+  "started_at": 1791662870.4062302,
+  "tasks": {
+    "replogle_rpe1_essential/fold_1/state": {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 1,
+      "model": "state",
+      "run_dir": "/scratch/saigum_2/runs/state_replogle_20261010/results/runs/replogle_rpe1_essential/fold_1/state",
+      "toml_config": "/scratch/saigum_2/runs/state_replogle_20261010/setup/configs/replogle_rpe1_essential/fold_1.toml",
+      "gpu_id": "0",
+      "train_started_at": 1791662870.4080544,
+      "train_returncode": 0,
+      "train_finished_at": 1791665016.8489478,
+      "predict_started_at": 1791665016.849101,
+      "predict_returncode": 0,
+      "predict_finished_at": 1791665103.821531,
+      "metrics_started_at": 1791665103.821691,
+      "metrics_returncode": 0,
+      "metrics_finished_at": 1791665759.7000642,
+      "status": "complete"
+    }
+  },
+  "finished_at": 1791665759.7141392,
+  "failures": 0
+}

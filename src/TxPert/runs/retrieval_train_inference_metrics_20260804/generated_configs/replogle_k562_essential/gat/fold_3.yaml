@@ -1,0 +1,74 @@
+download_zenodo: false
+seed: 1
+match_cntr_for_eval: true
+mode: train
+model:
+  model_type: txpert
+  no_basal_model: false
+  no_pert_model: false
+  hidden_dim: 512
+  latent_dim: 64
+  dropout: 0.2
+  use_batch_norm: true
+  use_layer_norm: false
+  omit_cntr: false
+  mse_weight: 1
+  slow_benchmark: false
+  retrieval_enabled: true
+  retrieval_top_k: 5
+  retrieval_temperature: 0.1
+  cntr_model:
+    model_type: mlp
+    rank: 16
+    decode_latent: false
+    use_batch_norm: true
+    use_layer_norm: false
+  pert_model:
+    model_type: gnn
+    layer_type: gat_v2
+    num_layers: 4
+    hidden_dim: 128
+    skip: skip_cat
+    dropout: 0.2
+    num_heads: 2
+    concat: true
+    add_self_loops: true
+    use_edge_weight: false
+    use_struc_feat: false
+datamodule:
+  mode: train
+  task_type: fold_3
+  cache_dir: /scratch/saigum/TxPert/cache/retrieval_train_inference_metrics_20260804/fixed_splits/replogle_k562_essential
+  match_cntr: true
+  avg_cntr: true
+  batch_size: 64
+  embed_cntr: true
+  obsm_key: X_aido_cell
+  train_cell_types:
+  - K562
+  val_cell_type: K562
+  test_cell_type: K562
+  suppress_cell_type_validation: true
+graph:
+  graph_cfg:
+    graph1:
+      graph_type: string
+      reduce2perts: true
+      norm_weights: false
+      mode: top_20
+      p_downsample: 1.0
+      p_rewire_src: 0.0
+      p_rewire_tgt: 0.0
+training:
+  lr: 0.001
+  min_lr: 0.0
+  weight_decay: 0.0
+  lr_scheduler_args: {}
+  max_epochs: 50
+  default_root_dir: /scratch/saigum/TxPert/runs/retrieval_train_inference_metrics_20260804/runs/replogle_k562_essential/gat/fold_3
+  checkpoint_dir: /scratch/saigum/TxPert/runs/retrieval_train_inference_metrics_20260804/runs/replogle_k562_essential/gat/fold_3/checkpoints
+  monitor: val_pearson_delta
+  monitor_mode: max
+  save_top_k: 1
+  save_last: true
+  log_every_n_steps: 10

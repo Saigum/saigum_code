@@ -1,0 +1,32 @@
+{
+ "_note": "GENERATED 2026-10-19 from the runner argparse defaults (no overrides were passed by the launcher) + the per-fold paths the launcher used. GEARS has no config file of its own.",
+ "model": "gears",
+ "dataset": "replogle_k562_essential",
+ "fold": 0,
+ "hyperparameters": {
+  "batch_size": 32,
+  "test_batch_size": 128,
+  "epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "hidden_size": 64,
+  "num_go_gnn_layers": 1,
+  "num_gene_gnn_layers": 1,
+  "decoder_hidden_size": 16,
+  "num_similar_genes_go_graph": 20,
+  "num_similar_genes_co_express_graph": 20,
+  "coexpress_threshold": 0.4,
+  "uncertainty": false,
+  "uncertainty_reg": 1.0,
+  "direction_lambda": 0.1
+ },
+ "runner": "/scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py",
+ "runner_sha256": "2a5a9d367b10aec9b9091d899002983110b93bb60e88ab34bef5f4461e835858",
+ "launcher": "/scratch/saigum_code/experiments/gears_replogle_20261016/run_gears_replogle_gnode074.sbatch",
+ "split_pickle": "/scratch/saigum_2/runs/gears_replogle_20261016/splits/replogle_k562_essential/fold_0.pkl",
+ "split_pickle_copy": "experiments/gears_replogle_20261016/splits/replogle_k562_essential/fold_0.pkl",
+ "run_output_dir": "/scratch/saigum_2/runs/gears_replogle_20261016/runs/replogle_k562_essential/gears/fold_0",
+ "gears_resource_dir": "/scratch/saigum/inputs/gears_data (copy: data/gears_data)",
+ "notes": "train_gears_fold.py wrapper (GEARS internal deeper/non-dropout/distribution analyses disabled; training unchanged); --skip-de-recompute; scored by score_gears_fold.py",
+ "runner_original": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/run_gears_fixed_split_benchmark.py"
+}

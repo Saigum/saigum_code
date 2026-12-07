@@ -1,0 +1,49 @@
+V2 /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/infer/otgenepert/adamson/fold_0 {'test/deg_overlap': 7.8571, 'test/deg_accuracy': 0.9952, 'test/deg_precision': 0.3929, 'test/deg_recall': 0.3929, 'test/deg_f1': 0.3929, 'test/deg_jaccard': 0.2466, 'test/deg_true_count': 20.0, 'test/deg_predicted_count': 20.0} 14
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/rescore_native_deg.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpck__0e75/_remote_module_non_scriptable.py
+TRACE deg_mean -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/_ops.py
+TRACE _csparsetools -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/sparse/_csparsetools.cpython-310-x86_64-linux-gnu.so
+TRACE _cyutility -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_cyutility.cpython-310-x86_64-linux-gnu.so
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _loss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_loss/_loss.cpython-310-x86_64-linux-gnu.so
+TRACE _moduleTNC -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/optimize/_moduleTNC.cpython-310-x86_64-linux-gnu.so
+TRACE _ni_label -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/ndimage/_ni_label.cpython-310-x86_64-linux-gnu.so
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE anndata -> /home2/saigum/envs/gts/lib/python3.10/site-packages/anndata/__init__.py
+TRACE charset_normalizer -> /home2/saigum/envs/gts/lib/python3.10/site-packages/charset_normalizer/__init__.py
+TRACE dateutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dateutil/__init__.py
+TRACE dill -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dill/__init__.py
+TRACE exceptiongroup -> /home2/saigum/envs/gts/lib/python3.10/site-packages/exceptiongroup/__init__.py
+TRACE geomloss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/geomloss/__init__.py
+TRACE h5py -> /home2/saigum/envs/gts/lib/python3.10/site-packages/h5py/__init__.py
+TRACE ignite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ignite/__init__.py
+TRACE joblib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/joblib/__init__.py
+TRACE mpmath -> /home2/saigum/envs/gts/lib/python3.10/site-packages/mpmath/__init__.py
+TRACE natsort -> /home2/saigum/envs/gts/lib/python3.10/site-packages/natsort/__init__.py
+TRACE networkx -> /home2/saigum/envs/gts/lib/python3.10/site-packages/networkx/__init__.py
+TRACE numpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numpy/__init__.py
+TRACE ot -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ot/__init__.py
+TRACE packaging -> /home2/saigum/envs/gts/lib/python3.10/site-packages/packaging/__init__.py
+TRACE pandas -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pandas/__init__.py
+TRACE psutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/psutil/__init__.py
+TRACE pyarrow -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyarrow/__init__.py
+TRACE pytz -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pytz/__init__.py
+TRACE scipy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/__init__.py
+TRACE six -> /home2/saigum/envs/gts/lib/python3.10/site-packages/six.py
+TRACE sklearn -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/__init__.py
+TRACE sympy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sympy/__init__.py
+TRACE threadpoolctl -> /home2/saigum/envs/gts/lib/python3.10/site-packages/threadpoolctl.py
+TRACE torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+TRACE torchgen -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torchgen/__init__.py
+TRACE tqdm -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tqdm/__init__.py
+TRACE triton -> /home2/saigum/envs/gts/lib/python3.10/site-packages/triton/__init__.py
+TRACE typing_extensions -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_extensions.py
+TRACE yaml -> /home2/saigum/envs/gts/lib/python3.10/site-packages/yaml/__init__.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/rescore_native_deg.py
++ cd /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts
++ /home2/saigum/envs/gts/bin/python -c 'import deg_mean; print('\''LOWMEM_EVAL_IMPORTED_FROM'\'', deg_mean._spec.origin)'
+LOWMEM_EVAL_IMPORTED_FROM /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home/ada_ws/scLAMBDA/scripts/evaluate_prediction_artifact_lowmem.py

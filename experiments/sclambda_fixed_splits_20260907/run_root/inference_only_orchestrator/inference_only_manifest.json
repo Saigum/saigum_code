@@ -1,0 +1,68 @@
+{
+  "run_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907",
+  "evaluation_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation",
+  "selected_tasks": [
+    {
+      "dataset": "adamson",
+      "fold": 1
+    },
+    {
+      "dataset": "adamson",
+      "fold": 2
+    },
+    {
+      "dataset": "adamson",
+      "fold": 3
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 0
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 1
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 2
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 3
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 4
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 0
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 1
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 2
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 3
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 4
+    }
+  ],
+  "evaluator": "lowmem",
+  "gpu_ids": [
+    0,
+    1,
+    2
+  ],
+  "max_parallel": 3,
+  "cpus_per_allocation": 32,
+  "memory_gb": 102,
+  "training_scheduled": false
+}

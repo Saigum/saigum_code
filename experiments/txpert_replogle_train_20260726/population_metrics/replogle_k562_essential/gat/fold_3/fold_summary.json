@@ -1,0 +1,14 @@
+{
+  "dataset": "replogle_k562_essential",
+  "model": "gat",
+  "fold": 3,
+  "n_perturbations": 218,
+  "n_de_perturbations": 218,
+  "w2_all_mean": 29.400704760951676,
+  "w2_de_mean": 2.419072651913753,
+  "pseudobulk_delta_pearson_all_mean": 0.5229510973827992,
+  "pseudobulk_delta_pearson_de_mean": 0.6240880176075704,
+  "control_source": "dataset",
+  "de_top_k": 20,
+  "max_w2_samples": 512
+}

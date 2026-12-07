@@ -1,0 +1,14 @@
+{
+  "dataset": "replogle_rpe1_essential",
+  "model": "gat",
+  "fold": 1,
+  "n_perturbations": 307,
+  "n_de_perturbations": 307,
+  "w2_all_mean": 28.921946564128152,
+  "w2_de_mean": 1.8964284376500649,
+  "pseudobulk_delta_pearson_all_mean": 0.633699210711861,
+  "pseudobulk_delta_pearson_de_mean": 0.6411043146338294,
+  "control_source": "dataset",
+  "de_top_k": 20,
+  "max_w2_samples": 512
+}

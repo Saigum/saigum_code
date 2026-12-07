@@ -1,0 +1,4 @@
+[2026-10-14T20:15:31+05:30] model=ptrag task=3 dataset=replogle_k562_essential fold=3 host=gnode074 gpu=0
+[complete] replogle_k562_essential/fold_3/ptrag (gpu 0)
+Tasks: 1; max_parallel: 1; failures: 0
+[2026-10-14T21:20:46+05:30] task=3 finished

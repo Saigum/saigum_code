@@ -1,0 +1,93 @@
+== prep (launcher STAGE=prep heredoc, SRC swapped)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+[module] gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/__init__.py | runner -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Creating pyg object for each cell in the data...
+Creating dataset file...
+  0%|          | 0/82 [00:00<?, ?it/s]  1%|          | 1/82 [00:04<05:25,  4.02s/it]  2%|▏         | 2/82 [00:11<08:07,  6.09s/it]  4%|▎         | 3/82 [00:13<05:34,  4.23s/it]  5%|▍         | 4/82 [00:15<04:11,  3.22s/it]  6%|▌         | 5/82 [00:17<03:31,  2.74s/it]  7%|▋         | 6/82 [00:18<03:00,  2.37s/it]  9%|▊         | 7/82 [00:22<03:35,  2.87s/it] 10%|▉         | 8/82 [00:24<03:10,  2.58s/it] 11%|█         | 9/82 [00:28<03:39,  3.01s/it] 12%|█▏        | 10/82 [00:32<03:53,  3.24s/it] 13%|█▎        | 11/82 [00:33<02:54,  2.46s/it] 15%|█▍        | 12/82 [00:34<02:31,  2.16s/it] 16%|█▌        | 13/82 [00:35<02:10,  1.89s/it] 17%|█▋        | 14/82 [00:37<01:56,  1.71s/it] 18%|█▊        | 15/82 [00:39<02:01,  1.82s/it] 20%|█▉        | 16/82 [00:40<01:44,  1.58s/it] 21%|██        | 17/82 [00:41<01:34,  1.46s/it] 22%|██▏       | 18/82 [00:43<01:44,  1.63s/it] 23%|██▎       | 19/82 [00:44<01:30,  1.43s/it] 24%|██▍       | 20/82 [00:45<01:23,  1.34s/it] 26%|██▌       | 21/82 [00:47<01:30,  1.48s/it] 27%|██▋       | 22/82 [00:48<01:30,  1.52s/it] 28%|██▊       | 23/82 [00:49<01:21,  1.38s/it] 29%|██▉       | 24/82 [00:51<01:20,  1.38s/it] 30%|███       | 25/82 [00:53<01:24,  1.49s/it] 32%|███▏      | 26/82 [00:55<01:32,  1.65s/it] 33%|███▎      | 27/82 [00:56<01:23,  1.51s/it] 34%|███▍      | 28/82 [00:57<01:20,  1.50s/it] 35%|███▌      | 29/82 [00:59<01:18,  1.48s/it] 37%|███▋      | 30/82 [01:00<01:13,  1.42s/it] 38%|███▊      | 31/82 [01:01<01:13,  1.45s/it] 39%|███▉      | 32/82 [01:03<01:14,  1.48s/it] 40%|████      | 33/82 [01:05<01:16,  1.56s/it] 41%|████▏     | 34/82 [01:07<01:20,  1.69s/it] 43%|████▎     | 35/82 [01:08<01:11,  1.51s/it] 44%|████▍     | 36/82 [01:09<01:10,  1.54s/it] 45%|████▌     | 37/82 [01:12<01:16,  1.69s/it] 46%|████▋     | 38/82 [01:13<01:14,  1.68s/it] 48%|████▊     | 39/82 [01:15<01:16,  1.77s/it] 49%|████▉     | 40/82 [01:16<01:08,  1.64s/it] 50%|█████     | 41/82 [01:18<01:04,  1.58s/it] 51%|█████     | 42/82 [01:19<00:58,  1.45s/it] 52%|█████▏    | 43/82 [01:20<00:51,  1.33s/it] 54%|█████▎    | 44/82 [01:21<00:43,  1.14s/it] 55%|█████▍    | 45/82 [01:22<00:43,  1.17s/it] 56%|█████▌    | 46/82 [01:24<00:48,  1.34s/it] 57%|█████▋    | 47/82 [01:26<00:51,  1.47s/it] 59%|█████▊    | 48/82 [01:27<00:53,  1.56s/it] 60%|█████▉    | 49/82 [01:29<00:49,  1.51s/it] 61%|██████    | 50/82 [01:30<00:47,  1.48s/it] 62%|██████▏   | 51/82 [01:32<00:47,  1.53s/it] 63%|██████▎   | 52/82 [01:35<01:03,  2.10s/it] 65%|██████▍   | 53/82 [01:37<00:57,  1.97s/it] 66%|██████▌   | 54/82 [01:38<00:49,  1.75s/it] 67%|██████▋   | 55/82 [01:41<00:56,  2.10s/it] 68%|██████▊   | 56/82 [01:44<00:58,  2.24s/it] 70%|██████▉   | 57/82 [01:45<00:49,  2.00s/it] 71%|███████   | 58/82 [01:47<00:44,  1.85s/it] 72%|███████▏  | 59/82 [01:48<00:41,  1.79s/it] 73%|███████▎  | 60/82 [01:50<00:42,  1.94s/it] 74%|███████▍  | 61/82 [01:52<00:35,  1.67s/it] 76%|███████▌  | 62/82 [01:54<00:35,  1.79s/it] 77%|███████▋  | 63/82 [01:56<00:34,  1.83s/it] 78%|███████▊  | 64/82 [01:56<00:27,  1.54s/it] 79%|███████▉  | 65/82 [01:58<00:26,  1.56s/it] 80%|████████  | 66/82 [01:59<00:19,  1.24s/it] 82%|████████▏ | 67/82 [02:00<00:17,  1.18s/it] 83%|████████▎ | 68/82 [02:00<00:15,  1.11s/it] 84%|████████▍ | 69/82 [02:02<00:16,  1.25s/it] 85%|████████▌ | 70/82 [02:04<00:16,  1.34s/it] 87%|████████▋ | 71/82 [02:04<00:12,  1.10s/it] 88%|████████▊ | 72/82 [02:05<00:10,  1.07s/it] 89%|████████▉ | 73/82 [02:06<00:08,  1.00it/s] 90%|█████████ | 74/82 [02:07<00:08,  1.11s/it] 91%|█████████▏| 75/82 [02:09<00:09,  1.37s/it] 93%|█████████▎| 76/82 [02:11<00:08,  1.35s/it] 94%|█████████▍| 77/82 [02:13<00:07,  1.51s/it] 95%|█████████▌| 78/82 [02:14<00:05,  1.45s/it] 96%|█████████▋| 79/82 [02:15<00:04,  1.43s/it] 98%|█████████▊| 80/82 [02:17<00:02,  1.43s/it] 99%|█████████▉| 81/82 [02:18<00:01,  1.48s/it]100%|██████████| 82/82 [02:20<00:00,  1.46s/it]100%|██████████| 82/82 [02:20<00:00,  1.71s/it]
+Done!
+Saving new dataset pyg object at /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/data/adamson/data_pyg/cell_graphs.pkl
+Done!
+adamson: 65899 cells x 5060 genes after GO filter; 82 conditions; /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/gears/data/adamson/data_pyg/cell_graphs.pkl 2.71 GB
+== split pickle (launcher STAGE=train heredoc, SRC swapped)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+== train (1 epoch instead of the default 20)
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/train_gears_fold.py: /scratch/saigum/source/DistributedscNOT -> /scratch/saigum_code/src/DistributedscNOT_saigum_source (1x)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Done!
+Creating dataloaders....
+Done!
+Found local copy...
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.5093
+Epoch 1 Step 51 Train Loss: 0.6744
+Epoch 1 Step 101 Train Loss: 0.4781
+Epoch 1 Step 151 Train Loss: 0.5797
+Epoch 1 Step 201 Train Loss: 0.5774
+Epoch 1 Step 251 Train Loss: 0.6327
+Epoch 1 Step 301 Train Loss: 0.5673
+Epoch 1 Step 351 Train Loss: 0.4873
+Epoch 1 Step 401 Train Loss: 0.5148
+Epoch 1 Step 451 Train Loss: 0.6727
+Epoch 1 Step 501 Train Loss: 0.5605
+Epoch 1 Step 551 Train Loss: 0.5942
+Epoch 1 Step 601 Train Loss: 0.5218
+Epoch 1 Step 651 Train Loss: 0.6603
+Epoch 1 Step 701 Train Loss: 0.5810
+Epoch 1 Step 751 Train Loss: 0.4743
+Epoch 1 Step 801 Train Loss: 0.6012
+Epoch 1 Step 851 Train Loss: 0.5387
+Epoch 1 Step 901 Train Loss: 0.5001
+Epoch 1 Step 951 Train Loss: 0.5206
+Epoch 1 Step 1001 Train Loss: 0.5756
+Epoch 1 Step 1051 Train Loss: 0.4907
+Epoch 1 Step 1101 Train Loss: 0.6370
+Epoch 1 Step 1151 Train Loss: 0.5458
+Epoch 1 Step 1201 Train Loss: 0.5391
+Epoch 1 Step 1251 Train Loss: 0.5326
+Epoch 1 Step 1301 Train Loss: 0.5546
+Epoch 1 Step 1351 Train Loss: 0.5366
+Epoch 1 Step 1401 Train Loss: 0.5329
+Epoch 1 Step 1451 Train Loss: 0.4993
+Epoch 1 Step 1501 Train Loss: 0.4970
+Epoch 1 Step 1551 Train Loss: 0.5789
+Epoch 1 Step 1601 Train Loss: 0.5321
+Epoch 1 Step 1651 Train Loss: 0.5610
+Epoch 1 Step 1701 Train Loss: 0.5352
+Epoch 1: Train Overall MSE: 0.0162 Validation Overall MSE: 0.0130. 
+Train Top 20 DE MSE: 0.2512 Validation Top 20 DE MSE: 0.1193. 
+Done!
+Start Testing...
+Best performing model: Test Top 20 DE MSE: 0.6211
+Done!
+[module] gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/__init__.py
+[module] gears.gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/gears.py
+[module] gears.inference -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/inference.py
+[module] gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/pertdata.py
+[module] run_gears_fixed_split_benchmark -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py
+[module] benchmark_runs.otgenepert_benchmark_common -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/otgenepert_benchmark_common.py
+[module] evaluate_saved_txpert_checkpoints -> not loaded
+[module] deg_mean -> not loaded
+[module] torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+[module] torch_geometric -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_geometric/__init__.py
+== score
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/score_gears_fold.py: /scratch/saigum/source/DistributedscNOT -> /scratch/saigum_code/src/DistributedscNOT_saigum_source (1x)
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/score_gears_fold.py: /scratch/finish/4_otgenepert_deg_replogle/code/DistributedscNOT_original -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer (1x)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Local copy of pyg dataset is detected. Loading...

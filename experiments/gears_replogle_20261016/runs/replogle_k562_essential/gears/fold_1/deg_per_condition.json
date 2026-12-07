@@ -1,0 +1,2182 @@
+{
+ "ABT1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ACTL6A+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ACTR6+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ACTR8+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ANKRD11+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ATF5+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ATR+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ATRIP+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BANP+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BAP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BDP1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BRIX1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BTF3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "BUB3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "C12orf45+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CASP8AP2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CCDC174+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CCDC84+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CCT2+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CCT5+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CDAN1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CDC23+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CENPJ+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CEP192+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CHMP3+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CKAP5+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CNOT2+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "COG3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CTDP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CUL1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CUL2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CUL7+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "CYCS+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DBR1+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DDB1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DDX10+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DDX23+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DDX47+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DDX54+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DHDDS+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DHX15+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DIS3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DLD+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DNAJC17+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DNAJC19+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DYNC1H1+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DYNLL1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "DYNLRB1+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ECD+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EEF1G+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EIF2B4+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EIF3D+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EIF3G+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EIF3J+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ETF1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EXOSC2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EXOSC5+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EXOSC8+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "EXOSC9+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "FAM136A+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "FARSA+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "FBXO5+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GINS3+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GPKOW+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GRB2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GRPEL1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GTF2B+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GTF2E2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GTF2H1+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GTF3C3+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "GTPBP4+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "HSD17B12+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "HSF1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "HSPA5+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "HSPA8+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "IK+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ILF3+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "INTS4+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "JAZF1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "KANSL2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "KARS+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "KRI1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "LETM1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "LONP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MAK16+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MARS2+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MCM3+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED12+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED20+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED28+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED30+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED6+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MED8+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "METTL3+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MICOS10+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MRPL10+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MRPL37+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MRPS2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MRPS35+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MTBP+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MTOR+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MYBL2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "MZT1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "N6AMT1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NAA15+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NAA20+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NARS+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NAT10+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NCAPH+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NCKAP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NDUFA8+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NDUFB10+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NEPRO+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NFRKB+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NFS1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NIP7+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NOB1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NOC3L+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NOL11+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NRBP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "NRDE2+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "OPA1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PDRG1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PFDN2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PGAM1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PHB2+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PLRG1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POLA1+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POLR3B+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POLR3C+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POLR3E+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POLRMT+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "POP7+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PPIE+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PPIH+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PPP1CA+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PRELID1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PRELID3B+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PRPF19+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PRPF4+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMA1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMA7+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMB5+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMC4+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMC6+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMD11+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PSMD2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "PWP2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RABGGTA+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RAD51C+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RBBP6+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RBM42+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RBM48+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RBMX2+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RBX1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RMI1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPAP2+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPF1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPL14+ctrl": {
+  "test/deg_overlap": 9.0,
+  "test/deg_accuracy": 0.9956,
+  "test/deg_precision": 0.45,
+  "test/deg_recall": 0.45,
+  "test/deg_f1": 0.45,
+  "test/deg_jaccard": 0.2903225806451613,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPL27A+ctrl": {
+  "test/deg_overlap": 9.0,
+  "test/deg_accuracy": 0.9956,
+  "test/deg_precision": 0.45,
+  "test/deg_recall": 0.45,
+  "test/deg_f1": 0.45,
+  "test/deg_jaccard": 0.2903225806451613,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPL34+ctrl": {
+  "test/deg_overlap": 8.0,
+  "test/deg_accuracy": 0.9952,
+  "test/deg_precision": 0.4,
+  "test/deg_recall": 0.4,
+  "test/deg_f1": 0.4000000000000001,
+  "test/deg_jaccard": 0.25,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPL37+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPL4+ctrl": {
+  "test/deg_overlap": 8.0,
+  "test/deg_accuracy": 0.9952,
+  "test/deg_precision": 0.4,
+  "test/deg_recall": 0.4,
+  "test/deg_f1": 0.4000000000000001,
+  "test/deg_jaccard": 0.25,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPLP2+ctrl": {
+  "test/deg_overlap": 8.0,
+  "test/deg_accuracy": 0.9952,
+  "test/deg_precision": 0.4,
+  "test/deg_recall": 0.4,
+  "test/deg_f1": 0.4000000000000001,
+  "test/deg_jaccard": 0.25,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPP14+ctrl": {
+  "test/deg_overlap": 3.0,
+  "test/deg_accuracy": 0.9932,
+  "test/deg_precision": 0.15,
+  "test/deg_recall": 0.15,
+  "test/deg_f1": 0.15,
+  "test/deg_jaccard": 0.08108108108108109,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS13+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS18+ctrl": {
+  "test/deg_overlap": 8.0,
+  "test/deg_accuracy": 0.9952,
+  "test/deg_precision": 0.4,
+  "test/deg_recall": 0.4,
+  "test/deg_f1": 0.4000000000000001,
+  "test/deg_jaccard": 0.25,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS20+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS26+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS27+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS3A+ctrl": {
+  "test/deg_overlap": 8.0,
+  "test/deg_accuracy": 0.9952,
+  "test/deg_precision": 0.4,
+  "test/deg_recall": 0.4,
+  "test/deg_f1": 0.4000000000000001,
+  "test/deg_jaccard": 0.25,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RPS9+ctrl": {
+  "test/deg_overlap": 7.0,
+  "test/deg_accuracy": 0.9948,
+  "test/deg_precision": 0.35,
+  "test/deg_recall": 0.35,
+  "test/deg_f1": 0.35,
+  "test/deg_jaccard": 0.21212121212121213,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "RTCB+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SAE1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SART3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SCFD1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SEC13+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SEH1L+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SF3B3+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SKP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SMC3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SMN2+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNAPC1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNAPC3+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNIP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNRNP27+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNRNP70+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SNW1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SPC25+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SRBD1+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SRP72+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SRRM2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SRSF2+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SSBP1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SSRP1+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "SSU72+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "STRAP+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TERF2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "THOC7+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TPX2+ctrl": {
+  "test/deg_overlap": 6.0,
+  "test/deg_accuracy": 0.9944,
+  "test/deg_precision": 0.3,
+  "test/deg_recall": 0.3,
+  "test/deg_f1": 0.3,
+  "test/deg_jaccard": 0.17647058823529413,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TRMT5+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TRRAP+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TSR2+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "TXN+ctrl": {
+  "test/deg_overlap": 2.0,
+  "test/deg_accuracy": 0.9928,
+  "test/deg_precision": 0.1,
+  "test/deg_recall": 0.1,
+  "test/deg_f1": 0.10000000000000002,
+  "test/deg_jaccard": 0.05263157894736842,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "U2AF1+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "U2SURP+ctrl": {
+  "test/deg_overlap": 1.0,
+  "test/deg_accuracy": 0.9924,
+  "test/deg_precision": 0.05,
+  "test/deg_recall": 0.05,
+  "test/deg_f1": 0.05000000000000001,
+  "test/deg_jaccard": 0.02564102564102564,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "UBA2+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "UQCRFS1+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "UTP20+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "VPS72+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "WDR12+ctrl": {
+  "test/deg_overlap": 4.0,
+  "test/deg_accuracy": 0.9936,
+  "test/deg_precision": 0.2,
+  "test/deg_recall": 0.2,
+  "test/deg_f1": 0.20000000000000004,
+  "test/deg_jaccard": 0.1111111111111111,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "WDR3+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "WDR36+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "WDR74+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "WDR75+ctrl": {
+  "test/deg_overlap": 5.0,
+  "test/deg_accuracy": 0.994,
+  "test/deg_precision": 0.25,
+  "test/deg_recall": 0.25,
+  "test/deg_f1": 0.25,
+  "test/deg_jaccard": 0.14285714285714285,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ZNF236+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ },
+ "ZNHIT6+ctrl": {
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0
+ }
+}

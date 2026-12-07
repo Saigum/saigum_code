@@ -1,0 +1,838 @@
+{
+  "schema_version": 1,
+  "description": "Checkpoint manifest for Entmax DE agreement inference.",
+  "datasets": [
+    "adamson",
+    "dixit",
+    "norman",
+    "replogle_k562_essential",
+    "replogle_rpe1_essential"
+  ],
+  "variants": [
+    "retrieval_composed_delta_entmax",
+    "retrieval_composed_delta_entmax_retrieval_pretrain",
+    "retrieval_only_entmax_retrieval_pretrain_deweighted",
+    "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tasks": [
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/adamson/retrieval_composed_delta_entmax/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/adamson/retrieval_composed_delta_entmax/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/adamson/retrieval_composed_delta_entmax/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/adamson/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/adamson/retrieval_composed_delta_entmax/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/adamson/retrieval_composed_delta_entmax/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/adamson/retrieval_composed_delta_entmax/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/adamson/retrieval_composed_delta_entmax/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/adamson/retrieval_composed_delta_entmax/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/adamson/retrieval_composed_delta_entmax/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "adamson",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/adamson/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/norman/retrieval_composed_delta_entmax/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/norman/retrieval_composed_delta_entmax/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/norman/retrieval_composed_delta_entmax/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/norman/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/norman/retrieval_composed_delta_entmax/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/norman/retrieval_composed_delta_entmax/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/norman/retrieval_composed_delta_entmax/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/norman/retrieval_composed_delta_entmax/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/norman/retrieval_composed_delta_entmax/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/norman/retrieval_composed_delta_entmax/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "norman",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_k562_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 2,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_2.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_2/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 3,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_3.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_3/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain",
+      "fold": 4,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_4.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_retrieval_only_pretrain_v1/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain/fold_4/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_0.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+      "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_1.json",
+      "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+    }
+  ],
+  "skipped_missing_artifacts": [
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 0,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 1,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_1/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "dixit",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4.yaml",
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/dixit/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 2,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_2/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 3,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_3/ot_gene_pert_model.pth"
+      ]
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "variant": "retrieval_composed_delta_entmax_retrieval_pretrain_deweighted",
+      "fold": 4,
+      "missing": [
+        "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/replogle_rpe1_essential/retrieval_composed_delta_entmax_retrieval_pretrain_deweighted/fold_4/ot_gene_pert_model.pth"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "gpus": 3,
+  "gpu_ids": [
+    0,
+    1,
+    2
+  ],
+  "max_parallel": 3,
+  "cpus_per_allocation": 32,
+  "memory_gb": 102,
+  "cpus_per_task_environment": 10,
+  "datasets": [
+    "adamson",
+    "norman",
+    "replogle_k562_essential",
+    "replogle_rpe1_essential"
+  ],
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "inference_failure_is_nonfatal_to_training": true
+}

@@ -1,0 +1,174 @@
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/run.trace
++ export CUDA_VISIBLE_DEVICES=0 PYTHONDONTWRITEBYTECODE=1 WANDB_MODE=disabled WANDB_DISABLED=true PYTHONUNBUFFERED=1
++ CUDA_VISIBLE_DEVICES=0
++ PYTHONDONTWRITEBYTECODE=1
++ WANDB_MODE=disabled
++ WANDB_DISABLED=true
++ PYTHONUNBUFFERED=1
++ export OMP_NUM_THREADS=8 MKL_NUM_THREADS=8 OPENBLAS_NUM_THREADS=8
++ OMP_NUM_THREADS=8
++ MKL_NUM_THREADS=8
++ OPENBLAS_NUM_THREADS=8
++ PY=/home2/saigum/envs/gts/bin/python
++ SC=/scratch/saigum_code
++ T=/scratch/saigum_code/smoke_tests/_common/trace_run.py
++ ME=/scratch/saigum_code/smoke_tests/entmax
++ OUT=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax
++ mkdir -p /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax
++ cd /scratch/saigum_code/src/DistributedscNOT
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py main.py --config_path /scratch/saigum_code/smoke_tests/entmax/fold_0_smoke.yaml
++ /home2/saigum/envs/gts/bin/python -
++ cp /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/manifest.json /scratch/saigum_code/smoke_tests/entmax/manifest.json
++ cd /scratch/saigum_code/src/DistributedscNOT
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py benchmark_runs/infer_entmax_deg_metrics.py --manifest /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/manifest.json --output-root /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference --prediction-batch-size 512 --deg-top-k 20 --control-mode matched_test --precomputed-label-key top_non_dropout_de_20 --precomputed-rank-key rank_genes_groups_cov_all --seed 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/train.log
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[ OTGenePert ] trainer_init
+[ OTGenePert ] model_on_device=cuda:0
+[ OTGenePert ] source_tensors=4
+[ OTGenePert ] pretrain_params=2165744
+
+[ OTGenePert Pretrain ]:   0%|          | 0/1 [00:00<?, ?it/s, loss=987.104]
+[ OTGenePert Pretrain ]: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s, loss=987.104]
+[ OTGenePert Pretrain ]: 100%|██████████| 1/1 [00:00<00:00,  2.23it/s, loss=987.104]
+
+[ OTGenePert RetrievalPretrain ]:   0%|          | 0/1 [00:03<?, ?it/s, loss=0.1511, cos=0.1377, mag=0.1205]
+[ OTGenePert RetrievalPretrain ]: 100%|██████████| 1/1 [00:03<00:00,  3.04s/it, loss=0.1511, cos=0.1377, mag=0.1205]
+[ OTGenePert RetrievalPretrain ]: 100%|██████████| 1/1 [00:03<00:00,  3.04s/it, loss=0.1511, cos=0.1377, mag=0.1205]
+[ OTGenePert ] retrieval_pretrain loss_initial=0.1511 loss_final=0.1511 cos_final=0.1377 mag_final=0.1205
+[ OTGenePert ] retrieval_metric_frozen=true
+
+[ OTGenePert Train ]:   0%|          | 0/1 [00:00<?, ?it/s][ OTGenePert ][ retrieval_debug ] pert=SLC39A7+ctrl self_match_would_have_occurred=True excluded_count=1 support_size=23 max_weight=0.13751071691513062 entropy=2.681459426879883 effective_neighbors=12.453124046325684 response_disagreement=0.10017669200897217 signed_mode=entmax negative_ratio=None positive_support=None negative_support=None alpha=1.5 top_conditions=['TMEM167A+ctrl', 'STT3A+ctrl', 'DERL2+ctrl', 'SEC63+ctrl', 'YIPF5+ctrl', 'SEL1L+ctrl', 'PDIA6+ctrl', 'SPCS3+ctrl'] top_indices=[19, 12, 22, 27, 6, 14, 15, 54] attn_weights=[0.13751071691513062, 0.11303319036960602, 0.09572887420654297, 0.09151724725961685, 0.08780074119567871, 0.07529786974191666, 0.06918884813785553, 0.06790336221456528]
+
+[ OTGenePert Train ]:   0%|          | 0/1 [00:04<?, ?it/s, train=315.868, val=254.681]
+[ OTGenePert Train ]: 100%|██████████| 1/1 [00:04<00:00,  4.52s/it, train=315.868, val=254.681]
+[ OTGenePert Train ]: 100%|██████████| 1/1 [00:04<00:00,  4.52s/it, train=315.868, val=254.681]
+Avg Wasserstein-2 Distance: 23.3756
+Avg Exact EMD (euclidean): 23.1092
+Avg Sinkhorn OT: 10499.5269
+Avg Sliced Wasserstein: 0.3090
+Avg MMD: 0.5121
+Average PseudoBulked MSE: 0.0076
+Average PseudoBulked MSE on DE genes: 0.2210
+Average Sign Flip % (All Genes): 36.14%
+Average Sign Flip % (DE Genes):  9.29%
+Avg PCC (Mean-based / GEARS): 0.9873
+Avg PCC (Sum-based / Trad):   0.9806
+Avg PCC (Mean-based / DE):    0.9431
+Avg PCC (Sum-based / DE):     0.8727
+Avg Delta PCC (Mean-based / GEARS): 0.6412
+Avg Delta PCC (Sum-based / Trad):   0.4568
+Avg Delta PCC (Mean-based / DE):    0.7017
+Avg Delta PCC (Sum-based / DE):     0.4946
+Done.
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT/main.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp6s95za0s/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT/datasets.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT/od_rsr.py
+TRACE torch.classes -> /scratch/saigum_code/src/DistributedscNOT/_classes.py
+TRACE torch.ops -> /scratch/saigum_code/src/DistributedscNOT/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT/utils.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT/main.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py main.py --config_path /scratch/saigum_code/smoke_tests/entmax/fold_0_smoke.yaml"
+	User time (seconds): 6698.96
+	System time (seconds): 63.58
+	Percent of CPU this job got: 586%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 19:12.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 13950440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 130
+	Minor (reclaiming a frame) page faults: 23414911
+	Voluntary context switches: 145787
+	Involuntary context switches: 35424
+	Swaps: 0
+	File system inputs: 13432
+	File system outputs: 109680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference.log
+[2026-10-19T10:22:05.227698+00:00] rank=0/1 evaluating adamson / retrieval_composed_delta_entmax_retrieval_pretrain / fold 0
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[2026-10-19T10:22:31.047574+00:00] FAILED adamson / retrieval_composed_delta_entmax_retrieval_pretrain / fold 0: Retrieval bank shape mismatch for 'ARHGAP22+ctrl': indices=(55, 1) deltas=(55, 5060)
+[2026-10-19T10:22:31.105839+00:00] wrote /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference/summary.json (0 results, 1 failures)
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/infer_entmax_deg_metrics.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp45cy781e/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT/datasets.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT/od_rsr.py
+TRACE torch.classes -> /scratch/saigum_code/src/DistributedscNOT/_classes.py
+TRACE torch.ops -> /scratch/saigum_code/src/DistributedscNOT/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT/utils.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/infer_entmax_deg_metrics.py
+Command exited with non-zero status 1
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py benchmark_runs/infer_entmax_deg_metrics.py --manifest /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/manifest.json --output-root /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference --prediction-batch-size 512 --deg-top-k 20 --control-mode matched_test --precomputed-label-key top_non_dropout_de_20 --precomputed-rank-key rank_genes_groups_cov_all --seed 0"
+	User time (seconds): 24.20
+	System time (seconds): 13.26
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5344784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1448279
+	Voluntary context switches: 12018
+	Involuntary context switches: 475
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference_saigum_source_cpu.log
+[2026-10-19T11:06:27.991546+00:00] rank=0/1 evaluating adamson / retrieval_composed_delta_entmax_retrieval_pretrain / fold 0
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[2026-10-19T11:06:57.951394+00:00] wrote /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/deg_inference_saigum_source_cpu/summary.json (1 results, 0 failures)
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/infer_entmax_deg_metrics.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpcjd051o7/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/datasets.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/od_rsr.py
+TRACE torch.classes -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/_classes.py
+TRACE torch.ops -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/utils.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/infer_entmax_deg_metrics.py

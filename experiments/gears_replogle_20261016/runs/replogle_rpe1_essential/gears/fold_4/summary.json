@@ -1,0 +1,39 @@
+{
+  "cuda_visible_devices": "0",
+  "dataset": "replogle_rpe1_essential",
+  "deeper_metrics_mean": {},
+  "device": "cuda",
+  "distribution_metrics_mean": {},
+  "dropped_conditions": {
+    "test": [
+      "ALG1L+ctrl"
+    ],
+    "train": [
+      "AC118549.1+ctrl",
+      "C14orf178+ctrl",
+      "C7orf26+ctrl",
+      "FAM102B+ctrl",
+      "FAU+ctrl",
+      "GNB1L+ctrl",
+      "RPS10-NUDT3+ctrl",
+      "SEM1+ctrl"
+    ],
+    "val": []
+  },
+  "dropped_conditions_path": "/scratch/saigum_2/runs/gears_replogle_20261016/runs/replogle_rpe1_essential/gears/fold_4/gears_dropped_conditions.json",
+  "elapsed_seconds": 9554.082,
+  "filtered_split_pickle_path": "/scratch/saigum_2/runs/gears_replogle_20261016/runs/replogle_rpe1_essential/gears/fold_4/gears_filtered_split.pkl",
+  "finished_at": "2026-10-17T22:17:16+00:00",
+  "fold": 4,
+  "model": "gears",
+  "non_dropout_metrics_mean": {},
+  "original_split_pickle_path": "/scratch/saigum_2/runs/gears_replogle_20261016/splits/replogle_rpe1_essential/fold_4.pkl",
+  "overall_metrics": {
+    "mse": 0.014822974612220442,
+    "mse_de": 0.12254871885539745,
+    "pearson": 0.970050036907196,
+    "pearson_de": 0.6893080283937102
+  },
+  "started_at": "2026-10-17T22:17:14+00:00",
+  "summary_path": "/scratch/saigum_2/runs/gears_replogle_20261016/runs/replogle_rpe1_essential/gears/fold_4/summary.json"
+}

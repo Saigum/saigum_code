@@ -1,0 +1,67 @@
+{
+  "pending": [],
+  "active": [],
+  "completed": [
+    {
+      "dataset": "norman",
+      "model": "gat",
+      "fold": 0,
+      "status": "completed",
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_0.yaml",
+      "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_0",
+      "metrics_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_0/checkpoints/last.ckpt",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/node_local_orchestrator_gat/task_logs/norman_gat_fold_0.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "gat",
+      "fold": 1,
+      "status": "completed",
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_1.yaml",
+      "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_1",
+      "metrics_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_1/checkpoints/last.ckpt",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/node_local_orchestrator_gat/task_logs/norman_gat_fold_1.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "gat",
+      "fold": 2,
+      "status": "completed",
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_2.yaml",
+      "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_2",
+      "metrics_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_2/checkpoints/last.ckpt",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/node_local_orchestrator_gat/task_logs/norman_gat_fold_2.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "gat",
+      "fold": 3,
+      "status": "completed",
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_3.yaml",
+      "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_3",
+      "metrics_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_3/checkpoints/last.ckpt",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/node_local_orchestrator_gat/task_logs/norman_gat_fold_3.log"
+    },
+    {
+      "dataset": "norman",
+      "model": "gat",
+      "fold": 4,
+      "status": "completed",
+      "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_4.yaml",
+      "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_4",
+      "metrics_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/runs/norman/gat/fold_4/checkpoints/last.ckpt",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/txpert/norman_true_single_gene_20260923/node_local_orchestrator_gat/task_logs/norman_gat_fold_4.log"
+    }
+  ],
+  "failed": []
+}

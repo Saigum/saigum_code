@@ -1,0 +1,110 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24220, Perturbed: 32072
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24057, Perturbed: 8847
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23968, Perturbed: 3275
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+Avg Wasserstein-2 Distance: 22.2947
+Avg Exact EMD (euclidean): 22.0262
+Avg Sinkhorn OT: 9756.5821
+Avg Sliced Wasserstein: 0.2567
+Avg MMD: 0.0445
+Average PseudoBulked MSE: 0.0038
+Average PseudoBulked MSE on DE genes: 0.0628
+Average Sign Flip % (All Genes): 30.85%
+Average Sign Flip % (DE Genes):  8.00%
+Avg PCC (Mean-based / GEARS): 0.9934
+Avg PCC (Sum-based / Trad):   0.9922
+Avg PCC (Mean-based / DE):    0.9837
+Avg PCC (Sum-based / DE):     0.9560
+Avg Delta PCC (Mean-based / GEARS): 0.7814
+Avg Delta PCC (Sum-based / Trad):   0.6813
+Avg Delta PCC (Mean-based / DE):    0.8974
+Avg Delta PCC (Sum-based / DE):     0.5609
+Done.
+NATIVE_REPRO (rerun, recorded) adamson 1 {'test/mse': (0.0038, 0.0038), 'test/de_mse': (0.0628, 0.0629), 'test/pseudo_bulked_delta_pcc': (0.7814, 0.7814), 'test/pseudo_bulked_delta_pcc_de': (0.8974, 0.8973)}
+TXPERT_CONV adamson 1 {"test/mse": 0.0038, "test/de_mse": 0.0626, "test/pseudo_bulked_pcc": 0.9934, "test/pseudo_bulked_pcc_de": 0.98374, "test/pseudo_bulked_delta_pcc": 0.78307, "test/pseudo_bulked_delta_pcc_de": 0.89851, "test/signflip_percentage": 0.30755, "test/singflip_percentage_de": 0.08, "test/wass2_dist": 22.36631, "test/emd_dist": 22.08576, "test/sinkhorn_dist": 9747.04732, "test/sliced_wasserstein_dist": 0.25415, "test/mmd": 0.0445, "test/n_heldout_conditions": 17, "test/n_scored_conditions": 15}
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24178, Perturbed: 32632
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24153, Perturbed: 8411
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23989, Perturbed: 3153
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+Avg Wasserstein-2 Distance: 22.1257
+Avg Exact EMD (euclidean): 21.8772
+Avg Sinkhorn OT: 9863.2873
+Avg Sliced Wasserstein: 0.2506
+Avg MMD: 0.0462
+Average PseudoBulked MSE: 0.0036
+Average PseudoBulked MSE on DE genes: 0.0685
+Average Sign Flip % (All Genes): 29.92%
+Average Sign Flip % (DE Genes):  3.08%
+Avg PCC (Mean-based / GEARS): 0.9936
+Avg PCC (Sum-based / Trad):   0.9926
+Avg PCC (Mean-based / DE):    0.9741
+Avg PCC (Sum-based / DE):     0.9481
+Avg Delta PCC (Mean-based / GEARS): 0.7935
+Avg Delta PCC (Sum-based / Trad):   0.6876
+Avg Delta PCC (Mean-based / DE):    0.9320
+Avg Delta PCC (Sum-based / DE):     0.7090
+Done.
+NATIVE_REPRO (rerun, recorded) adamson 2 {'test/mse': (0.0036, 0.0037), 'test/de_mse': (0.0685, 0.0693), 'test/pseudo_bulked_delta_pcc': (0.7935, 0.7926), 'test/pseudo_bulked_delta_pcc_de': (0.932, 0.9308)}
+TXPERT_CONV adamson 2 {"test/mse": 0.00364, "test/de_mse": 0.0685, "test/pseudo_bulked_pcc": 0.99361, "test/pseudo_bulked_pcc_de": 0.97407, "test/pseudo_bulked_delta_pcc": 0.79381, "test/pseudo_bulked_delta_pcc_de": 0.93215, "test/signflip_percentage": 0.29959, "test/singflip_percentage_de": 0.03077, "test/wass2_dist": 22.1743, "test/emd_dist": 21.91968, "test/sinkhorn_dist": 9846.2698, "test/sliced_wasserstein_dist": 0.24993, "test/mmd": 0.04616, "test/n_heldout_conditions": 17, "test/n_scored_conditions": 13}
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24207, Perturbed: 31655
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24078, Perturbed: 9325
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23991, Perturbed: 3214
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+Avg Wasserstein-2 Distance: 22.3898
+Avg Exact EMD (euclidean): 22.1179
+Avg Sinkhorn OT: 9528.7418
+Avg Sliced Wasserstein: 0.2589
+Avg MMD: 0.0385
+Average PseudoBulked MSE: 0.0042
+Average PseudoBulked MSE on DE genes: 0.1758
+Average Sign Flip % (All Genes): 30.49%
+Average Sign Flip % (DE Genes):  10.00%
+Avg PCC (Mean-based / GEARS): 0.9927
+Avg PCC (Sum-based / Trad):   0.9931
+Avg PCC (Mean-based / DE):    0.9569
+Avg PCC (Sum-based / DE):     0.9202
+Avg Delta PCC (Mean-based / GEARS): 0.7798
+Avg Delta PCC (Sum-based / Trad):   0.7149
+Avg Delta PCC (Mean-based / DE):    0.8324
+Avg Delta PCC (Sum-based / DE):     0.6682
+Done.
+NATIVE_REPRO (rerun, recorded) adamson 3 {'test/mse': (0.0042, 0.0042), 'test/de_mse': (0.1758, 0.1776), 'test/pseudo_bulked_delta_pcc': (0.7798, 0.7824), 'test/pseudo_bulked_delta_pcc_de': (0.8324, 0.8311)}
+TXPERT_CONV adamson 3 {"test/mse": 0.00425, "test/de_mse": 0.17613, "test/pseudo_bulked_pcc": 0.99269, "test/pseudo_bulked_pcc_de": 0.95672, "test/pseudo_bulked_delta_pcc": 0.78096, "test/pseudo_bulked_delta_pcc_de": 0.83343, "test/signflip_percentage": 0.30445, "test/singflip_percentage_de": 0.1, "test/wass2_dist": 22.42607, "test/emd_dist": 22.1505, "test/sinkhorn_dist": 9515.1066, "test/sliced_wasserstein_dist": 0.25554, "test/mmd": 0.03846, "test/n_heldout_conditions": 17, "test/n_scored_conditions": 16}
+Traceback (most recent call last):
+  File "/scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py", line 165, in <module>
+    main()
+  File "/scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py", line 149, in main
+    run_main(cfg_path)
+  File "/scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py", line 80, in run_main
+    exec(compile(block, "main_entry", "exec"), M.__dict__)
+  File "main_entry", line 125, in <module>
+    train_ot_gene_pert_model,
+  File "/home2/saigum/envs/gts/lib/python3.10/site-packages/pydantic/main.py", line 1026, in __getattr__
+    raise AttributeError(f'{type(self).__name__!r} object has no attribute {item!r}')
+AttributeError: 'ModelConfig' object has no attribute 'ot_gene_pert_target_aligned_bank'

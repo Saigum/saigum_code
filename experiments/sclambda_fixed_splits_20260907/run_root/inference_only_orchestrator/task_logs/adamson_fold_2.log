@@ -1,0 +1,153 @@
+Running inference only: /home2/saigum/envs/gts/bin/python /scratch/saigum/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py --sclambda-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907 --dataset adamson --fold 2 --output-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation --gpu-id 1 --prediction-batch-size 64 --prediction-control-cells 0 --deg-control-cells 1024 --distribution-sample-size 0
+[lowmem] adamson fold 2: AARS+ctrl (1/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([360, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([360, 5060]).
+[lowmem] adamson fold 2: ATP5B+ctrl (2/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([547, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([547, 5060]).
+[lowmem] adamson fold 2: BHLHE40+ctrl (3/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([504, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([504, 5060]).
+[lowmem] adamson fold 2: COPZ1+ctrl (4/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([220, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([220, 5060]).
+[lowmem] adamson fold 2: DDIT3+ctrl (5/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([435, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([435, 5060]).
+[lowmem] adamson fold 2: DDRGK1+ctrl (6/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([513, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([513, 5060]).
+[lowmem] adamson fold 2: GMPPB+ctrl (7/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([506, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([506, 5060]).
+[lowmem] adamson fold 2: HYOU1+ctrl (8/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([432, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([432, 5060]).
+[lowmem] adamson fold 2: IARS2+ctrl (9/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([923, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([923, 5060]).
+[lowmem] adamson fold 2: KCTD16+ctrl (10/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([405, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([405, 5060]).
+[lowmem] adamson fold 2: MARS+ctrl (11/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([434, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([434, 5060]).
+[lowmem] adamson fold 2: QARS+ctrl (12/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([305, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([305, 5060]).
+[lowmem] adamson fold 2: SEC61A1+ctrl (13/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([962, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([962, 5060]).
+[lowmem] adamson fold 2: SYVN1+ctrl (14/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([553, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([553, 5060]).
+[lowmem] adamson fold 2: TIMM44+ctrl (15/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([487, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([487, 5060]).
+[lowmem] adamson fold 2: TMEM167A+ctrl (16/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([385, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([385, 5060]).
+[lowmem] adamson fold 2: UFL1+ctrl (17/17)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([482, 5060]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([24263, 5060]) != torch.Size([482, 5060]).
+{
+  "dataset": "adamson",
+  "model": "sclambda",
+  "fold": 2,
+  "test/n_test_conditions": 17,
+  "test/n_test_cells": 8453,
+  "test/n_control_cells": 24263,
+  "test/prediction_control_cells": 24263,
+  "test/deg_control_cells": 1024,
+  "test/pvalue_skipped": true,
+  "test/distribution_metrics_approximate": false,
+  "test/distribution_sample_size": 0,
+  "test/distribution_only": false,
+  "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_2/model/ckpt.pth",
+  "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+  "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_2.json",
+  "missing_embedding_count": 3,
+  "test/mse": 0.004808224953354939,
+  "test/de_mse": 0.0,
+  "test/pseudo_bulked_pcc": 0.99157026060146,
+  "test/pseudo_bulked_pcc_de": 0.0,
+  "test/pseudo_bulked_delta_pcc": 0.6720330043127246,
+  "test/pseudo_bulked_delta_pcc_de": 0.0,
+  "test/signflip_percentage": 0.28813066728667747,
+  "test/singflip_percentage_de": 0.0,
+  "test/n_de_conditions": 86,
+  "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+  "test/wass2_dist": 21.768347113475308,
+  "test/emd_dist": 21.366868354206414,
+  "test/sinkhorn_dist": 50236.09307400643,
+  "test/sliced_wasserstein_dist": 0.23594549648901997,
+  "test/deg_scored_conditions": 0
+}

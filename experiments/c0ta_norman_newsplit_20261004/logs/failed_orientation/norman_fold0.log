@@ -1,0 +1,15 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (91205, 5045)
+Shape after filtering: (90519, 4532)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Traceback (most recent call last):
+  File "/scratch/saigum/DistributedscNOT/main.py", line 2689, in <module>
+    main(
+  File "/scratch/saigum/DistributedscNOT/main.py", line 1109, in main
+    train_dataset = PerturbationDataset(adata_object=train_adata, subset_percent=SUBSET_PERCENT, use_latents=USE_LATENT)
+  File "/scratch/saigum/DistributedscNOT/datasets.py", line 134, in __init__
+    de_genes = adata_.uns['rank_genes_groups_cov_all'][cond_name][:num_degenes]
+KeyError: 'A549_ctrl+BCORL1_1+1'

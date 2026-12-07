@@ -1,0 +1,26 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Original shape: (162733, 5000)
+Shape after filtering: (162733, 5000)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 11385, Perturbed: 15575
+Avg Wasserstein-2 Distance: 38.6314
+Avg Exact EMD (euclidean): 38.3731
+Avg Sinkhorn OT: 9564.0818
+Avg Sliced Wasserstein: 0.1465
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0125
+Average PseudoBulked MSE on DE genes: 0.0977
+Average Sign Flip % (All Genes): 35.60%
+Average Sign Flip % (DE Genes):  19.08%
+Avg PCC (Mean-based / GEARS): 0.9746
+Avg PCC (Sum-based / Trad):   0.9377
+Avg PCC (Mean-based / DE):    0.7259
+Avg PCC (Sum-based / DE):     0.7155
+Avg Delta PCC (Mean-based / GEARS): 0.6048
+Avg Delta PCC (Sum-based / Trad):   0.4745
+Avg Delta PCC (Mean-based / DE):    0.6890
+Avg Delta PCC (Sum-based / DE):     0.6018
+RESULT tar_base add test replogle_rpe1_essential 0 {"test/mse": 0.01252, "test/de_mse": 0.09769, "test/pseudo_bulked_pcc": 0.97459, "test/pseudo_bulked_pcc_de": 0.72595, "test/pseudo_bulked_delta_pcc": 0.60484, "test/pseudo_bulked_delta_pcc_de": 0.68901, "test/signflip_percentage": 0.35604, "test/singflip_percentage_de": 0.1908, "test/wass2_dist": 38.6314, "test/emd_dist": 38.37312, "test/sinkhorn_dist": 9564.08182, "test/sliced_wasserstein_dist": 0.14655, "test/mmd": 0.0, "test/n_scored_conditions": 125, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 29.4259
+Avg Exact EMD (euclidean): 29.1733

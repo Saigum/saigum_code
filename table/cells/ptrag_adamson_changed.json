@@ -1,0 +1,281 @@
+{
+ "folds": [
+  {
+   "dataset": "adamson",
+   "model": "ptrag",
+   "fold": 0,
+   "test/mse": 0.004226815604072597,
+   "test/de_mse": 0.14012512730966722,
+   "test/pseudo_bulked_pcc": 0.9930766644058172,
+   "test/pseudo_bulked_pcc_de": 0.9623993039692511,
+   "test/pseudo_bulked_delta_pcc": 0.6960329185256697,
+   "test/pseudo_bulked_delta_pcc_de": 0.6120295748027501,
+   "test/signflip_percentage": 0.3251552795031056,
+   "test/singflip_percentage_de": 0.08214285714285714,
+   "test/n_test_conditions": 14,
+   "test/n_de_missing_conditions": 0,
+   "test/n_test_cells": 31148,
+   "test/n_control_cells": 24263,
+   "test/pvalue_skipped": true,
+   "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+   "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+   "test/distribution_metrics_approximate": false,
+   "test/distribution_sample_size": 0,
+   "test/deg_scored_conditions": 14,
+   "prediction_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_0/ptrag/eval_last.ckpt/adata_pred.h5ad",
+   "ground_truth_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_0/ptrag/eval_last.ckpt/adata_real.h5ad",
+   "source_h5ad": "/scratch/finish/2_state_ptrag_adamson_de/data/adamson/perturb_processed_embeddings.h5ad",
+   "test/wass2_dist": 30.761703968289076,
+   "test/emd_dist": 30.49790998290251,
+   "test/sinkhorn_dist": 8426.097837857926,
+   "test/sliced_wasserstein_dist": 0.07224430915500436,
+   "test/mmd": 0.0,
+   "test/deg_overlap": 7.357142857142857,
+   "test/deg_accuracy": 0.9950028232636929,
+   "test/deg_precision": 0.3678571428571429,
+   "test/deg_recall": 0.3678571428571429,
+   "test/deg_f1": 0.3678571428571429,
+   "test/deg_jaccard": 0.2312824749460694,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  {
+   "dataset": "adamson",
+   "model": "ptrag",
+   "fold": 1,
+   "test/mse": 0.0026379824072743454,
+   "test/de_mse": 0.040423839904057485,
+   "test/pseudo_bulked_pcc": 0.9954248454753694,
+   "test/pseudo_bulked_pcc_de": 0.9872299492658414,
+   "test/pseudo_bulked_delta_pcc": 0.7614364402332309,
+   "test/pseudo_bulked_delta_pcc_de": 0.6490182355832637,
+   "test/signflip_percentage": 0.29337285902503296,
+   "test/singflip_percentage_de": 0.06666666666666668,
+   "test/n_test_conditions": 15,
+   "test/n_de_missing_conditions": 0,
+   "test/n_test_cells": 31991,
+   "test/n_control_cells": 24263,
+   "test/pvalue_skipped": true,
+   "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+   "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+   "test/distribution_metrics_approximate": false,
+   "test/distribution_sample_size": 0,
+   "test/deg_scored_conditions": 15,
+   "prediction_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_1/ptrag/eval_last.ckpt/adata_pred.h5ad",
+   "ground_truth_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_1/ptrag/eval_last.ckpt/adata_real.h5ad",
+   "source_h5ad": "/scratch/finish/2_state_ptrag_adamson_de/data/adamson/perturb_processed_embeddings.h5ad",
+   "test/wass2_dist": 30.386453793326144,
+   "test/emd_dist": 30.106291677719888,
+   "test/sinkhorn_dist": 8575.897431736214,
+   "test/sliced_wasserstein_dist": 0.06731802746653556,
+   "test/mmd": 9.505164052825421e-06,
+   "test/deg_overlap": 9.266666666666667,
+   "test/deg_accuracy": 0.9957575757575757,
+   "test/deg_precision": 0.4633333333333333,
+   "test/deg_recall": 0.4633333333333333,
+   "test/deg_f1": 0.4633333333333333,
+   "test/deg_jaccard": 0.305215100500712,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  {
+   "dataset": "adamson",
+   "model": "ptrag",
+   "fold": 2,
+   "test/mse": 0.0064425470773130655,
+   "test/de_mse": 0.1957327166500573,
+   "test/pseudo_bulked_pcc": 0.9895813466366038,
+   "test/pseudo_bulked_pcc_de": 0.9631790891601817,
+   "test/pseudo_bulked_delta_pcc": 0.5648148798611702,
+   "test/pseudo_bulked_delta_pcc_de": 0.4325339993049559,
+   "test/signflip_percentage": 0.36538461538461536,
+   "test/singflip_percentage_de": 0.18846153846153843,
+   "test/n_test_conditions": 13,
+   "test/n_de_missing_conditions": 0,
+   "test/n_test_cells": 31070,
+   "test/n_control_cells": 24263,
+   "test/pvalue_skipped": true,
+   "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+   "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+   "test/distribution_metrics_approximate": false,
+   "test/distribution_sample_size": 0,
+   "test/deg_scored_conditions": 13,
+   "prediction_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_2/ptrag/eval_last.ckpt/adata_pred.h5ad",
+   "ground_truth_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_2/ptrag/eval_last.ckpt/adata_real.h5ad",
+   "source_h5ad": "/scratch/finish/2_state_ptrag_adamson_de/data/adamson/perturb_processed_embeddings.h5ad",
+   "test/wass2_dist": 30.185053716403615,
+   "test/emd_dist": 29.916276761005978,
+   "test/sinkhorn_dist": 8446.818410438425,
+   "test/sliced_wasserstein_dist": 0.07840899492685612,
+   "test/mmd": 0.0,
+   "test/deg_overlap": 8.076923076923077,
+   "test/deg_accuracy": 0.9952873213742779,
+   "test/deg_precision": 0.40384615384615397,
+   "test/deg_recall": 0.40384615384615397,
+   "test/deg_f1": 0.40384615384615397,
+   "test/deg_jaccard": 0.26423700834811215,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  {
+   "dataset": "adamson",
+   "model": "ptrag",
+   "fold": 3,
+   "test/mse": 0.0034343368861300405,
+   "test/de_mse": 0.13393373817052634,
+   "test/pseudo_bulked_pcc": 0.9941983752460211,
+   "test/pseudo_bulked_pcc_de": 0.9676284884897526,
+   "test/pseudo_bulked_delta_pcc": 0.7410504084939523,
+   "test/pseudo_bulked_delta_pcc_de": 0.7454086234942143,
+   "test/signflip_percentage": 0.28484436758893283,
+   "test/singflip_percentage_de": 0.07500000000000001,
+   "test/n_test_conditions": 16,
+   "test/n_de_missing_conditions": 0,
+   "test/n_test_cells": 33087,
+   "test/n_control_cells": 24263,
+   "test/pvalue_skipped": true,
+   "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+   "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+   "test/distribution_metrics_approximate": false,
+   "test/distribution_sample_size": 0,
+   "test/deg_scored_conditions": 16,
+   "prediction_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_3/ptrag/eval_last.ckpt/adata_pred.h5ad",
+   "ground_truth_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_3/ptrag/eval_last.ckpt/adata_real.h5ad",
+   "source_h5ad": "/scratch/finish/2_state_ptrag_adamson_de/data/adamson/perturb_processed_embeddings.h5ad",
+   "test/wass2_dist": 30.589276662523083,
+   "test/emd_dist": 30.30529616545003,
+   "test/sinkhorn_dist": 8360.398804411394,
+   "test/sliced_wasserstein_dist": 0.07053513173013926,
+   "test/mmd": 0.0,
+   "test/deg_overlap": 8.375,
+   "test/deg_accuracy": 0.995405138339921,
+   "test/deg_precision": 0.41875,
+   "test/deg_recall": 0.41875,
+   "test/deg_f1": 0.41875000000000007,
+   "test/deg_jaccard": 0.27293169075194035,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  {
+   "dataset": "adamson",
+   "model": "ptrag",
+   "fold": 4,
+   "test/mse": 0.0036640019491588805,
+   "test/de_mse": 0.11673128692542806,
+   "test/pseudo_bulked_pcc": 0.9939148403248247,
+   "test/pseudo_bulked_pcc_de": 0.9681794925847425,
+   "test/pseudo_bulked_delta_pcc": 0.6888661670867695,
+   "test/pseudo_bulked_delta_pcc_de": 0.5813280610933388,
+   "test/signflip_percentage": 0.31077656358986283,
+   "test/singflip_percentage_de": 0.07941176470588236,
+   "test/n_test_conditions": 17,
+   "test/n_de_missing_conditions": 0,
+   "test/n_test_cells": 33341,
+   "test/n_control_cells": 24263,
+   "test/pvalue_skipped": true,
+   "test/deg_method": "mean-based: top-|truth| |pred mean - real ctrl mean| vs top_non_dropout_de_20",
+   "test/de_gene_source": "rank_genes_groups_cov_all top 20",
+   "test/distribution_metrics_approximate": false,
+   "test/distribution_sample_size": 0,
+   "test/deg_scored_conditions": 17,
+   "prediction_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_4/ptrag/eval_last.ckpt/adata_pred.h5ad",
+   "ground_truth_path": "/scratch/saigum_2/runs/state_ptrag_adamson_20261014/results/runs/adamson/fold_4/ptrag/eval_last.ckpt/adata_real.h5ad",
+   "source_h5ad": "/scratch/finish/2_state_ptrag_adamson_de/data/adamson/perturb_processed_embeddings.h5ad",
+   "test/wass2_dist": 30.655513833363464,
+   "test/emd_dist": 30.372202678191055,
+   "test/sinkhorn_dist": 8380.598577428127,
+   "test/sliced_wasserstein_dist": 0.07002436720273074,
+   "test/mmd": 6.714485875015859e-06,
+   "test/deg_overlap": 7.0588235294117645,
+   "test/deg_accuracy": 0.9948849104859336,
+   "test/deg_precision": 0.3529411764705883,
+   "test/deg_recall": 0.3529411764705883,
+   "test/deg_f1": 0.3529411764705883,
+   "test/deg_jaccard": 0.2226345357833247,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  }
+ ],
+ "cells": {
+  "MSE $": [
+   "$0.0042\\pm0.0010$",
+   "$0.0041\\pm0.0013$"
+  ],
+  "DE MSE $": [
+   "--",
+   "$0.125\\pm0.050$"
+  ],
+  "Average $p$-value": [
+   "$0.284\\pm0.021$",
+   "--"
+  ],
+  "PCC $": [
+   "$0.993\\pm0.0016$",
+   "$0.993\\pm0.0020$"
+  ],
+  "DE PCC $": [
+   "--",
+   "$0.970\\pm0.0091$"
+  ],
+  "$\\Delta$PCC $": [
+   "$0.691\\pm0.061$",
+   "$0.690\\pm0.068$"
+  ],
+  "DE $\\Delta$PCC $": [
+   "--",
+   "$0.604\\pm0.102$"
+  ],
+  "Sign-flip fraction $": [
+   "$0.315\\pm0.024$",
+   "$0.316\\pm0.028$"
+  ],
+  "DE sign-flip fraction $": [
+   "--",
+   "$0.098\\pm0.045$"
+  ],
+  "Wasserstein-2 $": [
+   "$30.79\\pm0.171$",
+   "$30.52\\pm0.206$"
+  ],
+  "EMD $": [
+   "$30.52\\pm0.170$",
+   "$30.24\\pm0.205$"
+  ],
+  "Sinkhorn $": [
+   "$8704.2\\pm87.40$",
+   "$8438.0\\pm75.57$"
+  ],
+  "Sliced Wasserstein $": [
+   "$0.081\\pm0.0034$",
+   "$0.072\\pm0.0037$"
+  ],
+  "MMD $": [
+   "$0.0079\\pm8.94\\times10^{-5}$",
+   "--"
+  ],
+  "DEG overlap $": [
+   "$6.96\\pm0.938$",
+   "$8.03\\pm0.781$"
+  ],
+  "DEG accuracy $": [
+   "$0.995\\pm0.0004$",
+   "$0.995\\pm0.0003$"
+  ],
+  "DEG precision $": [
+   "$0.348\\pm0.047$",
+   "$0.401\\pm0.039$"
+  ],
+  "DEG recall $": [
+   "$0.348\\pm0.047$",
+   "$0.401\\pm0.039$"
+  ],
+  "DEG F1 $": [
+   "$0.348\\pm0.047$",
+   "$0.401\\pm0.039$"
+  ],
+  "DEG Jaccard $": [
+   "$0.218\\pm0.036$",
+   "$0.259\\pm0.030$"
+  ]
+ }
+}

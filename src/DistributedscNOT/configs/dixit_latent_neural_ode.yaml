@@ -1,0 +1,41 @@
+seed: 0
+
+model:
+  hidden_dim: 256
+  use_latent: true
+  latent_dim: 64
+  pert_embedding_dim: 64
+  ode_steps: 4
+  time_span: 1.0
+  dropout: 0.1
+  vae_hidden_dims: [1024, 512]
+  vae_dropout: 0.1
+
+data:
+  h5ad_path: "/scratch/saigum/DistributedscNOT/datasets/dixit/dixit/perturb_processed_embeddings.h5ad"
+  splits:
+    train: 0.8
+    val: 0.1
+    test: 0.2
+  subset_percent: null
+  use_hvg: false
+
+training:
+  batch_size: 16
+  num_epochs: 20
+  num_steps: 200
+  lr: 0.0001
+  weight_decay: 0.0
+  use_sinkhorn: true
+  use_pseudobulk_mse: false
+  lambda_directionality: 0.15
+  lambda_var_matching: 0.05
+  lambda_cov_matching: 0.05
+  vae_epochs: 25
+  vae_batch_size: 256
+  vae_lr: 0.001
+  vae_beta: 0.001
+  validation_steps: 100
+  test_steps: 200
+  run_test: true
+  output_dir: "./benchmark_runs/dixit_latent_neural_ode"

@@ -1,0 +1,6 @@
+#!/bin/bash
+# RECOVERED from transcript /home2/saigum/.claude/projects/-scratch-saigum-DistributedscNOT/03a0c672-5b10-4e09-9985-8d32a9784ae4/subagents/agent-a6fb57f7c0a0861af.jsonl at 2026-10-10T11:34:36.753Z; original path /scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/scripts/run_all.sh on gnode071; history replayed in order: heredoc-cat@2026-10-10T11:34:36.753Z; may differ from final version if later edited outside the transcripts. 
+source ~/envs/gts/bin/activate
+export CUDA_VISIBLE_DEVICES=2 WANDB_MODE=disabled PYTHONUNBUFFERED=1 OMP_NUM_THREADS=4 MPLCONFIGDIR=/scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/logs/mpl NUMBA_CACHE_DIR=/scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/logs/numba
+cd /scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010
+for f in 0 1 2 3 4; do python /scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/scripts/infer_gears_deg.py --fold $f > /scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/logs/fold_$f.log 2>&1; echo "fold $f rc=$?" >> /scratch/saigum/DistributedscNOT/benchmark_runs/gears_norman_newsplit_inference_20261010/logs/run_all.status; done

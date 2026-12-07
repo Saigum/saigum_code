@@ -1,0 +1,37 @@
+[
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "fold": 0,
+    "generated_config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_0.yaml",
+    "run_output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_0"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "fold": 1,
+    "generated_config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_1.yaml",
+    "run_output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_1"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "fold": 2,
+    "generated_config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_2.yaml",
+    "run_output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_2"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "fold": 3,
+    "generated_config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_3.yaml",
+    "run_output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_3"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "fold": 4,
+    "generated_config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_4.yaml",
+    "run_output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_4"
+  }
+]

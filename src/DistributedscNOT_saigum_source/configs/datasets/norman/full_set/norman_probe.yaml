@@ -1,0 +1,59 @@
+seed: 0
+
+model:
+  hidden_dim: 256
+  nhead: 4
+  z_size: 4
+  use_latent: false
+  use_graph: false
+  use_sinkhorn: false
+  use_gears: false
+  use_gene_ontology: false
+  latent_dim: 50
+  pert_embeddings_file: "/scratch/saigum/DistributedscNOT/hig2vec_human_1000dim.pth"
+  freeze_pert_embeddings: true
+  use_cheaper_potential: false
+  conditional_potential: false
+  use_hypernetwork: false
+  use_pcnet: true
+  use_budgeted_pcnet: true
+  pcnet_edge_budget: 32463
+
+data:
+  h5ad_path: "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad"
+  grn_tsv_path: null
+  splits:
+    train: 0.8
+    val: 0.1
+    test: 0.2
+  ae_weights_path: null
+  go_root_path: "/scratch/saigum/DistributedscNOT/godata/norman"
+  use_hvg: false
+
+training:
+  batch_size: 4
+  num_epochs: 1
+  num_steps: 1
+  t_iter: 1
+  f_iter: 1
+  gamma: 0.1
+  lr_transport: 0.0001
+  lr_potential: 0.0001
+  lambda_directionality: 0.2
+  use_sinkhorn: false
+  use_pseudobulk_mse: true
+  use_sinkhorn_pseudobulk: false
+  weight_decay: 0.0
+  ablate_potential_network: false
+  contrastive_pretraining: false
+  enforce_cycle_consistency: false
+  warmup_epochs: 0
+  validation_steps: 1
+  test_steps: 0
+  run_test: false
+  use_aido_potential: false
+  output_dir: "/scratch/saigum/DistributedscNOT/ot_runs/pcnet_norman_probe"
+  foundation_emb_key: "X_aido_cell"
+  foundation_pretrain_epochs: 1
+  foundation_pretrain_batch_size: 64
+  foundation_pretrain_lr: 0.0005

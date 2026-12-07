@@ -1,0 +1,3354 @@
+{
+ "report_type": "sclambda_current_training_inference_results",
+ "generated_on": "2026-09-09",
+ "model": "sclambda",
+ "folds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "primary_run_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907",
+ "datasets": {
+  "adamson": {
+   "status": "training_and_inference_complete",
+   "training_completed_folds": 5,
+   "inference_completed_folds": 5,
+   "metrics_available_folds": 5,
+   "aggregate_mean_metrics": {
+    "test/mse": 0.0043025083064552085,
+    "test/de_mse": 0.0,
+    "test/pseudo_bulked_pcc": 0.9926979250076194,
+    "test/pseudo_bulked_pcc_de": 0.0,
+    "test/pseudo_bulked_delta_pcc": 0.7313581627619972,
+    "test/pseudo_bulked_delta_pcc_de": 0.0,
+    "test/wass2_dist": 22.01188220882157,
+    "test/emd_dist": 21.712836820946965
+   },
+   "folds": [
+    {
+     "fold": 0,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_0.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "original_train_eval_run",
+      "retry_orchestrator_status": null,
+      "log_path": null
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_0/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "adamson",
+      "model": "sclambda",
+      "fold": 0,
+      "test/mse": 0.007027972502530449,
+      "test/de_mse": 0.0,
+      "test/avg_pvalue": 0.9915411971319137,
+      "test/pseudo_bulked_pcc": 0.9883341590563456,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.6897547907299466,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.3172595451275508,
+      "test/singflip_percentage_de": 0.0,
+      "test/wass2_dist": 23.05973558791033,
+      "test/emd_dist": 22.792077207847356,
+      "test/sinkhorn_dist": 51880.16135293606,
+      "test/sliced_wasserstein_dist": 0.24599703152974448,
+      "test/mmd": 0.02092020772397518,
+      "test/deg_overlap": 0.0,
+      "test/deg_accuracy": 0.0,
+      "test/deg_precision": 0.0,
+      "test/deg_recall": 0.0,
+      "test/deg_f1": 0.0,
+      "test/deg_jaccard": 0.0,
+      "test/deg_true_count": 0.0,
+      "test/deg_predicted_count": 0.0,
+      "test/deg_scored_conditions": 0,
+      "test/n_test_conditions": 18,
+      "test/n_test_cells": 8530,
+      "test/n_control_cells": 24263,
+      "test/n_de_conditions": 86,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_0.json",
+      "missing_embedding_count": 3
+     }
+    },
+    {
+     "fold": 1,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_1.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_1.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_1/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "adamson",
+      "model": "sclambda",
+      "fold": 1,
+      "test/n_test_conditions": 17,
+      "test/n_test_cells": 8905,
+      "test/n_control_cells": 24263,
+      "test/prediction_control_cells": 24263,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_1/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_1.json",
+      "missing_embedding_count": 3,
+      "test/mse": 0.0029850832412621994,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9948173721283186,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.7261345373829959,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.29444315275517324,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 86,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 21.866593895749787,
+      "test/emd_dist": 21.615094365891554,
+      "test/sinkhorn_dist": 48266.927841563265,
+      "test/sliced_wasserstein_dist": 0.22779703490874348,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 2,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_2.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_2.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_2/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "adamson",
+      "model": "sclambda",
+      "fold": 2,
+      "test/n_test_conditions": 17,
+      "test/n_test_cells": 8453,
+      "test/n_control_cells": 24263,
+      "test/prediction_control_cells": 24263,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_2/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_2.json",
+      "missing_embedding_count": 3,
+      "test/mse": 0.004808224953354939,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.99157026060146,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.6720330043127246,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.28813066728667747,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 86,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 21.768347113475308,
+      "test/emd_dist": 21.366868354206414,
+      "test/sinkhorn_dist": 50236.09307400643,
+      "test/sliced_wasserstein_dist": 0.23594549648901997,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 3,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_3.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_3.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_3/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "adamson",
+      "model": "sclambda",
+      "fold": 3,
+      "test/n_test_conditions": 17,
+      "test/n_test_cells": 9374,
+      "test/n_control_cells": 24263,
+      "test/prediction_control_cells": 24263,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_3/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_3.json",
+      "missing_embedding_count": 3,
+      "test/mse": 0.003717137685538653,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.993791428416777,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.7625784465221931,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.26999534991862356,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 86,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 21.62140710684872,
+      "test/emd_dist": 21.327391682644496,
+      "test/sinkhorn_dist": 45472.67502902599,
+      "test/sliced_wasserstein_dist": 0.22514510592993567,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 4,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_4.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "original_train_eval_run",
+      "retry_orchestrator_status": null,
+      "log_path": null
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_4/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "adamson",
+      "model": "sclambda",
+      "fold": 4,
+      "test/mse": 0.0029741231495897997,
+      "test/de_mse": 0.0,
+      "test/avg_pvalue": 0.9948422490365573,
+      "test/pseudo_bulked_pcc": 0.9949764048351961,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.8062900348621256,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.28411996539901285,
+      "test/singflip_percentage_de": 0.0,
+      "test/wass2_dist": 21.74332734012371,
+      "test/emd_dist": 21.46275249414501,
+      "test/sinkhorn_dist": 47632.25583951804,
+      "test/sliced_wasserstein_dist": 0.22223664907848134,
+      "test/mmd": 0.015560116618871689,
+      "test/deg_overlap": 0.0,
+      "test/deg_accuracy": 0.0,
+      "test/deg_precision": 0.0,
+      "test/deg_recall": 0.0,
+      "test/deg_f1": 0.0,
+      "test/deg_jaccard": 0.0,
+      "test/deg_true_count": 0.0,
+      "test/deg_predicted_count": 0.0,
+      "test/deg_scored_conditions": 0,
+      "test/n_test_conditions": 17,
+      "test/n_test_cells": 9078,
+      "test/n_control_cells": 24263,
+      "test/n_de_conditions": 86,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_4/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_4.json",
+      "missing_embedding_count": 3
+     }
+    }
+   ]
+  },
+  "replogle_k562_essential": {
+   "status": "training_and_inference_complete",
+   "training_completed_folds": 5,
+   "inference_completed_folds": 5,
+   "metrics_available_folds": 5,
+   "aggregate_mean_metrics": {
+    "test/mse": 0.0056780464816136335,
+    "test/de_mse": 0.0,
+    "test/pseudo_bulked_pcc": 0.9897030683440188,
+    "test/pseudo_bulked_pcc_de": 0.0,
+    "test/pseudo_bulked_delta_pcc": 0.40619856535690557,
+    "test/pseudo_bulked_delta_pcc_de": 0.0,
+    "test/wass2_dist": 29.067041296942097,
+    "test/emd_dist": 28.762629575201952
+   },
+   "folds": [
+    {
+     "fold": 0,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_0.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_0.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_0/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_k562_essential",
+      "model": "sclambda",
+      "fold": 0,
+      "test/n_test_conditions": 219,
+      "test/n_test_cells": 30611,
+      "test/n_control_cells": 10691,
+      "test/prediction_control_cells": 10691,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_0/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_0.json",
+      "missing_embedding_count": 7,
+      "test/mse": 0.005883259976231684,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9893369339115614,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.40832032580914573,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.3658365296803653,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1092,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 29.029871298237204,
+      "test/emd_dist": 28.723991493762966,
+      "test/sinkhorn_dist": 129396.90259590143,
+      "test/sliced_wasserstein_dist": 0.31961752399462,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 1,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_1.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_1.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_1/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_k562_essential",
+      "model": "sclambda",
+      "fold": 1,
+      "test/n_test_conditions": 219,
+      "test/n_test_cells": 30545,
+      "test/n_control_cells": 10691,
+      "test/prediction_control_cells": 10691,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_1/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_1.json",
+      "missing_embedding_count": 7,
+      "test/mse": 0.005567097437321357,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9898748018343925,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.40031210092986985,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.367110502283105,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1092,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 29.18434957644967,
+      "test/emd_dist": 28.870089295719144,
+      "test/sinkhorn_dist": 128974.79566830867,
+      "test/sliced_wasserstein_dist": 0.32231688989351875,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 2,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_2.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_2.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_2/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_k562_essential",
+      "model": "sclambda",
+      "fold": 2,
+      "test/n_test_conditions": 218,
+      "test/n_test_cells": 29884,
+      "test/n_control_cells": 10691,
+      "test/prediction_control_cells": 10691,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_2/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_2.json",
+      "missing_embedding_count": 7,
+      "test/mse": 0.006458468961373501,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9882815488724948,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.4199611628663643,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.36356146788990823,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1092,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 29.286554170453375,
+      "test/emd_dist": 28.9812720679436,
+      "test/sinkhorn_dist": 129685.94864888342,
+      "test/sliced_wasserstein_dist": 0.3227655227304599,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 3,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_3.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_3.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_3/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_k562_essential",
+      "model": "sclambda",
+      "fold": 3,
+      "test/n_test_conditions": 218,
+      "test/n_test_cells": 28587,
+      "test/n_control_cells": 10691,
+      "test/prediction_control_cells": 10691,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_3/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_3.json",
+      "missing_embedding_count": 7,
+      "test/mse": 0.005441092124257937,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9901582622120666,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.40226766233773237,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.36646605504587154,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1092,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.906669175207437,
+      "test/emd_dist": 28.6130942047563,
+      "test/sinkhorn_dist": 131822.86024074705,
+      "test/sliced_wasserstein_dist": 0.31955779637765447,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 4,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_4.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_4.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_4/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_k562_essential",
+      "model": "sclambda",
+      "fold": 4,
+      "test/n_test_conditions": 218,
+      "test/n_test_cells": 32433,
+      "test/n_control_cells": 10691,
+      "test/prediction_control_cells": 10691,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_4/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_4.json",
+      "missing_embedding_count": 7,
+      "test/mse": 0.0050403139088836865,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9908637948895789,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.40013157484141565,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.36534403669724774,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1092,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.927762264362798,
+      "test/emd_dist": 28.62470081382775,
+      "test/sinkhorn_dist": 126203.7672335461,
+      "test/sliced_wasserstein_dist": 0.3176638378736076,
+      "test/deg_scored_conditions": 0
+     }
+    }
+   ]
+  },
+  "replogle_rpe1_essential": {
+   "status": "training_and_inference_complete",
+   "training_completed_folds": 5,
+   "inference_completed_folds": 5,
+   "metrics_available_folds": 5,
+   "aggregate_mean_metrics": {
+    "test/mse": 0.010614092081823621,
+    "test/de_mse": 0.0,
+    "test/pseudo_bulked_pcc": 0.978684074874686,
+    "test/pseudo_bulked_pcc_de": 0.0,
+    "test/pseudo_bulked_delta_pcc": 0.5585774298811331,
+    "test/pseudo_bulked_delta_pcc_de": 0.0,
+    "test/wass2_dist": 28.24316789531614,
+    "test/emd_dist": 27.93838479840597
+   },
+   "folds": [
+    {
+     "fold": 0,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_0.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_0.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_0/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_rpe1_essential",
+      "model": "sclambda",
+      "fold": 0,
+      "test/n_test_conditions": 309,
+      "test/n_test_cells": 29506,
+      "test/n_control_cells": 11485,
+      "test/prediction_control_cells": 11485,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_0/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_0.json",
+      "missing_embedding_count": 15,
+      "test/mse": 0.011753951747145226,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9763485279862658,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.5760680103465542,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.31936181229773464,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1543,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.37452560996248,
+      "test/emd_dist": 28.062090688313358,
+      "test/sinkhorn_dist": 119975.0816398277,
+      "test/sliced_wasserstein_dist": 0.2923957320671637,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 1,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_1.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_1.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_1/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_rpe1_essential",
+      "model": "sclambda",
+      "fold": 1,
+      "test/n_test_conditions": 309,
+      "test/n_test_cells": 31650,
+      "test/n_control_cells": 11485,
+      "test/prediction_control_cells": 11485,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_1/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_1.json",
+      "missing_embedding_count": 15,
+      "test/mse": 0.009642563471314421,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9806039752199113,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.5414111300095268,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.32742071197411005,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1543,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.066531321684703,
+      "test/emd_dist": 27.772238251248478,
+      "test/sinkhorn_dist": 112672.48692693988,
+      "test/sliced_wasserstein_dist": 0.28670221297100523,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 2,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_2.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_2.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_2/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_rpe1_essential",
+      "model": "sclambda",
+      "fold": 2,
+      "test/n_test_conditions": 309,
+      "test/n_test_cells": 30699,
+      "test/n_control_cells": 11485,
+      "test/prediction_control_cells": 11485,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_2/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_2.json",
+      "missing_embedding_count": 15,
+      "test/mse": 0.011003743604346989,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9778791885054602,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.5383020920510201,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.32915598705501614,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1543,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.28807966271679,
+      "test/emd_dist": 27.98326631463085,
+      "test/sinkhorn_dist": 115922.03793250506,
+      "test/sliced_wasserstein_dist": 0.28848194535881955,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 3,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_3.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_3.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_3/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_rpe1_essential",
+      "model": "sclambda",
+      "fold": 3,
+      "test/n_test_conditions": 308,
+      "test/n_test_cells": 30956,
+      "test/n_control_cells": 11485,
+      "test/prediction_control_cells": 11485,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_3/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_3.json",
+      "missing_embedding_count": 15,
+      "test/mse": 0.01028863494942122,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9793380778210944,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.5610561722697038,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.3209954545454546,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1543,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.314358259396034,
+      "test/emd_dist": 28.002204395743696,
+      "test/sinkhorn_dist": 116606.56995420807,
+      "test/sliced_wasserstein_dist": 0.2899627654583423,
+      "test/deg_scored_conditions": 0
+     }
+    },
+    {
+     "fold": 4,
+     "training": {
+      "status": "completed",
+      "checkpoint_present": true,
+      "original_orchestrator_status": "completed_inference_failed",
+      "returncode": 0,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_4.log"
+     },
+     "inference": {
+      "status": "completed",
+      "metrics_present": true,
+      "source": "inference_only_retry",
+      "retry_orchestrator_status": "completed",
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_4.log"
+     },
+     "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_4/sclambda_test_metrics.json",
+     "metrics": {
+      "dataset": "replogle_rpe1_essential",
+      "model": "sclambda",
+      "fold": 4,
+      "test/n_test_conditions": 308,
+      "test/n_test_cells": 28437,
+      "test/n_control_cells": 11485,
+      "test/prediction_control_cells": 11485,
+      "test/deg_control_cells": 1024,
+      "test/pvalue_skipped": true,
+      "test/distribution_metrics_approximate": false,
+      "test/distribution_sample_size": 0,
+      "test/distribution_only": false,
+      "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_4/model/ckpt.pth",
+      "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+      "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_4.json",
+      "missing_embedding_count": 15,
+      "test/mse": 0.010381566636890245,
+      "test/de_mse": 0.0,
+      "test/pseudo_bulked_pcc": 0.9792506048406984,
+      "test/pseudo_bulked_pcc_de": 0.0,
+      "test/pseudo_bulked_delta_pcc": 0.5760497447288607,
+      "test/pseudo_bulked_delta_pcc_de": 0.0,
+      "test/signflip_percentage": 0.3182915584415585,
+      "test/singflip_percentage_de": 0.0,
+      "test/n_de_conditions": 1543,
+      "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+      "test/wass2_dist": 28.1723446228207,
+      "test/emd_dist": 27.87212434209347,
+      "test/sinkhorn_dist": 118051.87949201626,
+      "test/sliced_wasserstein_dist": 0.28865891075753547,
+      "test/deg_scored_conditions": 0
+     }
+    }
+   ]
+  },
+  "norman": {
+   "status": "training_failed_inference_not_started",
+   "training_completed_folds": 0,
+   "inference_completed_folds": 0,
+   "metrics_available_folds": 0,
+   "current_run_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907",
+   "failure": "ModuleNotFoundError: No module named 'sclambda'",
+   "folds": [
+    {
+     "fold": 0,
+     "training": {
+      "status": "failed",
+      "orchestrator_status": "failed",
+      "returncode": 1,
+      "error": "ModuleNotFoundError: No module named 'sclambda'",
+      "checkpoint_present": false,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_0.log",
+      "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0/train_inference_status.json"
+     },
+     "inference": {
+      "status": "not_started",
+      "reason": "training_failed",
+      "metrics_present": false
+     },
+     "metrics_path": null,
+     "metrics": null,
+     "status_payload": {
+      "dataset": "norman",
+      "fold": 0,
+      "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0",
+      "training": {
+       "status": "failed",
+       "command": [
+        "/home2/saigum/envs/gts/bin/python",
+        "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+        "--dataset",
+        "norman",
+        "--fold",
+        "0",
+        "--data-path",
+        "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+        "--split-path",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_0.json",
+        "--gene-embeddings",
+        "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+        "--output-dir",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0"
+       ],
+       "started_at": "2026-09-09T02:55:27+0530",
+       "returncode": 1,
+       "finished_at": "2026-09-09T02:55:28+0530"
+      },
+      "inference": {
+       "status": "not_started",
+       "reason": "training_failed"
+      }
+     }
+    },
+    {
+     "fold": 1,
+     "training": {
+      "status": "failed",
+      "orchestrator_status": "failed",
+      "returncode": 1,
+      "error": "ModuleNotFoundError: No module named 'sclambda'",
+      "checkpoint_present": false,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_1.log",
+      "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1/train_inference_status.json"
+     },
+     "inference": {
+      "status": "not_started",
+      "reason": "training_failed",
+      "metrics_present": false
+     },
+     "metrics_path": null,
+     "metrics": null,
+     "status_payload": {
+      "dataset": "norman",
+      "fold": 1,
+      "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1",
+      "training": {
+       "status": "failed",
+       "command": [
+        "/home2/saigum/envs/gts/bin/python",
+        "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+        "--dataset",
+        "norman",
+        "--fold",
+        "1",
+        "--data-path",
+        "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+        "--split-path",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_1.json",
+        "--gene-embeddings",
+        "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+        "--output-dir",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1"
+       ],
+       "started_at": "2026-09-09T02:55:27+0530",
+       "returncode": 1,
+       "finished_at": "2026-09-09T02:55:28+0530"
+      },
+      "inference": {
+       "status": "not_started",
+       "reason": "training_failed"
+      }
+     }
+    },
+    {
+     "fold": 2,
+     "training": {
+      "status": "failed",
+      "orchestrator_status": "failed",
+      "returncode": 1,
+      "error": "ModuleNotFoundError: No module named 'sclambda'",
+      "checkpoint_present": false,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_2.log",
+      "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2/train_inference_status.json"
+     },
+     "inference": {
+      "status": "not_started",
+      "reason": "training_failed",
+      "metrics_present": false
+     },
+     "metrics_path": null,
+     "metrics": null,
+     "status_payload": {
+      "dataset": "norman",
+      "fold": 2,
+      "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2",
+      "training": {
+       "status": "failed",
+       "command": [
+        "/home2/saigum/envs/gts/bin/python",
+        "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+        "--dataset",
+        "norman",
+        "--fold",
+        "2",
+        "--data-path",
+        "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+        "--split-path",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_2.json",
+        "--gene-embeddings",
+        "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+        "--output-dir",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2"
+       ],
+       "started_at": "2026-09-09T02:55:27+0530",
+       "returncode": 1,
+       "finished_at": "2026-09-09T02:55:28+0530"
+      },
+      "inference": {
+       "status": "not_started",
+       "reason": "training_failed"
+      }
+     }
+    },
+    {
+     "fold": 3,
+     "training": {
+      "status": "failed",
+      "orchestrator_status": "failed",
+      "returncode": 1,
+      "error": "ModuleNotFoundError: No module named 'sclambda'",
+      "checkpoint_present": false,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_3.log",
+      "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3/train_inference_status.json"
+     },
+     "inference": {
+      "status": "not_started",
+      "reason": "training_failed",
+      "metrics_present": false
+     },
+     "metrics_path": null,
+     "metrics": null,
+     "status_payload": {
+      "dataset": "norman",
+      "fold": 3,
+      "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3",
+      "training": {
+       "status": "failed",
+       "command": [
+        "/home2/saigum/envs/gts/bin/python",
+        "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+        "--dataset",
+        "norman",
+        "--fold",
+        "3",
+        "--data-path",
+        "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+        "--split-path",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_3.json",
+        "--gene-embeddings",
+        "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+        "--output-dir",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3"
+       ],
+       "started_at": "2026-09-09T02:55:42+0530",
+       "returncode": 1,
+       "finished_at": "2026-09-09T02:55:43+0530"
+      },
+      "inference": {
+       "status": "not_started",
+       "reason": "training_failed"
+      }
+     }
+    },
+    {
+     "fold": 4,
+     "training": {
+      "status": "failed",
+      "orchestrator_status": "failed",
+      "returncode": 1,
+      "error": "ModuleNotFoundError: No module named 'sclambda'",
+      "checkpoint_present": false,
+      "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_4.log",
+      "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4/train_inference_status.json"
+     },
+     "inference": {
+      "status": "not_started",
+      "reason": "training_failed",
+      "metrics_present": false
+     },
+     "metrics_path": null,
+     "metrics": null,
+     "status_payload": {
+      "dataset": "norman",
+      "fold": 4,
+      "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4",
+      "training": {
+       "status": "failed",
+       "command": [
+        "/home2/saigum/envs/gts/bin/python",
+        "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+        "--dataset",
+        "norman",
+        "--fold",
+        "4",
+        "--data-path",
+        "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+        "--split-path",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_4.json",
+        "--gene-embeddings",
+        "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+        "--output-dir",
+        "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4"
+       ],
+       "started_at": "2026-09-09T02:55:42+0530",
+       "returncode": 1,
+       "finished_at": "2026-09-09T02:55:43+0530"
+      },
+      "inference": {
+       "status": "not_started",
+       "reason": "training_failed"
+      }
+     }
+    }
+   ]
+  }
+ },
+ "notes": [
+  "Adamson and both Replogle datasets have checkpoint and metric artifacts for all five folds.",
+  "Adamson folds 1-3 and all Replogle folds completed through the inference-only retry; Adamson folds 0 and 4 completed in the original run.",
+  "Norman failed before training in every fold because the copied Norman runner could not import the sclambda package; inference was not started.",
+  "This report reflects filesystem artifacts and orchestrator logs as of 2026-09-09; no jobs were launched while generating it."
+ ],
+ "gapfill_20261010": {
+  "note": "Added 2026-10-10 by inference-only gap fill (benchmark_runs/missing_metrics_inference_20261010). DEG is mean-based: truth=top_non_dropout_de_20, predicted=top-|truth| genes by |pred mean - ctrl mean|; std = np.std over 5 folds. Norman uses the X+ctrl DE key when both orientations exist. From checkpoint inference in benchmark_runs/sclambda_inference_20261010; DE sign-flip uses top-20 of rank_genes_groups_cov_all.",
+  "summary": {
+   "adamson": {
+    "n_folds": 5,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "signflip_de": {
+     "mean": 0.07352941176470588,
+     "sd_np_std": 0.02374897557433689,
+     "per_fold": [
+      0.10000000000000002,
+      0.1,
+      0.05,
+      0.07352941176470588,
+      0.04411764705882353
+     ]
+    },
+    "deg_overlap": {
+     "mean": 7.4261437908496735,
+     "sd_np_std": 0.41749104658162584,
+     "per_fold": [
+      6.777777777777778,
+      7.529411764705882,
+      7.176470588235294,
+      8.0,
+      7.647058823529412
+     ]
+    },
+    "deg_accuracy": {
+     "mean": 0.9950300963600197,
+     "sd_np_std": 0.00016501622394525563,
+     "per_fold": [
+      0.994773825208608,
+      0.9950709137409904,
+      0.9949314112996978,
+      0.9952569169960475,
+      0.9951174145547548
+     ]
+    },
+    "deg_precision": {
+     "mean": 0.37130718954248365,
+     "sd_np_std": 0.020874552329081298,
+     "per_fold": [
+      0.33888888888888885,
+      0.3764705882352941,
+      0.35882352941176476,
+      0.4,
+      0.38235294117647056
+     ]
+    },
+    "deg_recall": {
+     "mean": 0.37130718954248365,
+     "sd_np_std": 0.020874552329081298,
+     "per_fold": [
+      0.33888888888888885,
+      0.3764705882352941,
+      0.35882352941176476,
+      0.4,
+      0.38235294117647056
+     ]
+    },
+    "deg_f1": {
+     "mean": 0.37130718954248365,
+     "sd_np_std": 0.020874552329081284,
+     "per_fold": [
+      0.3388888888888889,
+      0.3764705882352941,
+      0.35882352941176476,
+      0.4,
+      0.38235294117647056
+     ]
+    },
+    "deg_jaccard": {
+     "mean": 0.2373812241841073,
+     "sd_np_std": 0.016704880844259133,
+     "per_fold": [
+      0.21208956252135752,
+      0.24069679106513575,
+      0.22733209999145623,
+      0.2614812270857789,
+      0.24530644025680798
+     ]
+    },
+    "mse": {
+     "mean": 0.004300403985076163,
+     "sd_np_std": 0.0015175312154027734,
+     "per_fold": [
+      0.007025751130034526,
+      0.0029815458726850062,
+      0.004800116530318251,
+      0.003722194054930964,
+      0.0029724123374120716
+     ]
+    },
+    "de_mse": {
+     "mean": 0.1366438831009421,
+     "sd_np_std": 0.051427203557255975,
+     "per_fold": [
+      0.22259057954781586,
+      0.06719135374227977,
+      0.14822114600033007,
+      0.1381847893250832,
+      0.10703154688920169
+     ]
+    },
+    "pcc": {
+     "mean": 0.9927016793872065,
+     "sd_np_std": 0.002496455084851222,
+     "per_fold": [
+      0.9883369922147245,
+      0.9948232502920709,
+      0.9915843922744614,
+      0.9937838021512766,
+      0.9949799600034995
+     ]
+    },
+    "pcc_de": {
+     "mean": 0.9582725334463502,
+     "sd_np_std": 0.015960437626719684,
+     "per_fold": [
+      0.9380833492535717,
+      0.9812888247546678,
+      0.9425789662599465,
+      0.9627999731193568,
+      0.9666115538442083
+     ]
+    },
+    "delta_pcc": {
+     "mean": 0.7080786274605487,
+     "sd_np_std": 0.04614779745669418,
+     "per_fold": [
+      0.6377257241406223,
+      0.7261839550162743,
+      0.672221166476348,
+      0.7622246066046053,
+      0.7420376850648939
+     ]
+    },
+    "delta_pcc_de": {
+     "mean": 0.6191148060540842,
+     "sd_np_std": 0.0656117938789616,
+     "per_fold": [
+      0.5537905823104228,
+      0.5539360659322812,
+      0.6588829941212024,
+      0.7249433656123042,
+      0.6040210222942103
+     ]
+    },
+    "delta_pcc_mean": {
+     "mean": 0.7658132500374691,
+     "sd_np_std": 0.04141784584211824,
+     "per_fold": [
+      0.6896679774234643,
+      0.7898342266756806,
+      0.7559313324266134,
+      0.7872758549166269,
+      0.8063568587449603
+     ]
+    },
+    "delta_pcc_mean_de": {
+     "mean": 0.8473789446323391,
+     "sd_np_std": 0.05476103680482943,
+     "per_fold": [
+      0.73894285192734,
+      0.8764969097757068,
+      0.872385843834049,
+      0.8865223420480706,
+      0.8625467755765284
+     ]
+    },
+    "signflip": {
+     "mean": 0.2909599834663773,
+     "sd_np_std": 0.015423412453982214,
+     "per_fold": [
+      0.31741326306543693,
+      0.294594280399907,
+      0.287840037200651,
+      0.2702976052080911,
+      0.28465473145780046
+     ]
+    },
+    "deg_scored_conditions": {
+     "mean": 17.2,
+     "sd_np_std": 0.39999999999999997,
+     "per_fold": [
+      18.0,
+      17.0,
+      17.0,
+      17.0,
+      17.0
+     ]
+    }
+   },
+   "replogle_k562_essential": {
+    "n_folds": 5,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "signflip_de": {
+     "mean": 0.2414400318377948,
+     "sd_np_std": 0.011588155935074184,
+     "per_fold": [
+      0.2242009132420091,
+      0.2561643835616438,
+      0.2325688073394495,
+      0.2444954128440367,
+      0.24977064220183484
+     ]
+    },
+    "deg_overlap": {
+     "mean": 3.6952704117967405,
+     "sd_np_std": 0.13102803224817242,
+     "per_fold": [
+      3.589041095890411,
+      3.5662100456621006,
+      3.8807339449541285,
+      3.614678899082569,
+      3.8256880733944953
+     ]
+    },
+    "deg_accuracy": {
+     "mean": 0.9934781081647188,
+     "sd_np_std": 5.2411212899268815e-05,
+     "per_fold": [
+      0.9934356164383563,
+      0.9934264840182649,
+      0.9935522935779818,
+      0.9934458715596332,
+      0.9935302752293579
+     ]
+    },
+    "deg_precision": {
+     "mean": 0.18476352058983703,
+     "sd_np_std": 0.006551401612408616,
+     "per_fold": [
+      0.17945205479452053,
+      0.17831050228310502,
+      0.19403669724770642,
+      0.18073394495412848,
+      0.19128440366972474
+     ]
+    },
+    "deg_recall": {
+     "mean": 0.18476352058983703,
+     "sd_np_std": 0.006551401612408616,
+     "per_fold": [
+      0.17945205479452053,
+      0.17831050228310502,
+      0.19403669724770642,
+      0.18073394495412848,
+      0.19128440366972474
+     ]
+    },
+    "deg_f1": {
+     "mean": 0.18476352058983703,
+     "sd_np_std": 0.006551401612408616,
+     "per_fold": [
+      0.17945205479452053,
+      0.17831050228310502,
+      0.19403669724770642,
+      0.18073394495412848,
+      0.19128440366972474
+     ]
+    },
+    "deg_jaccard": {
+     "mean": 0.11271857379554158,
+     "sd_np_std": 0.0045237042201908585,
+     "per_fold": [
+      0.10860398640369073,
+      0.10818084511877132,
+      0.1183054204735162,
+      0.11045082948723843,
+      0.11805178749449124
+     ]
+    },
+    "mse": {
+     "mean": 0.00567827643510145,
+     "sd_np_std": 0.0004745530063895743,
+     "per_fold": [
+      0.005882183862233441,
+      0.005567693849493958,
+      0.006458941600370913,
+      0.005442314595678274,
+      0.005040248267730664
+     ]
+    },
+    "de_mse": {
+     "mean": 0.12858225812996887,
+     "sd_np_std": 0.008580484921792041,
+     "per_fold": [
+      0.13468700171486564,
+      0.13928997379910524,
+      0.1307501483221598,
+      0.11513140430212568,
+      0.12305276251158788
+     ]
+    },
+    "pcc": {
+     "mean": 0.9897027074875693,
+     "sd_np_std": 0.0008646652997187761,
+     "per_fold": [
+      0.9893391076092267,
+      0.9898740080148366,
+      0.9882803008616954,
+      0.9901566461616843,
+      0.9908634747904034
+     ]
+    },
+    "pcc_de": {
+     "mean": 0.9260362267207045,
+     "sd_np_std": 0.0031422532335838283,
+     "per_fold": [
+      0.9237235788730368,
+      0.9238645107057445,
+      0.9244987314137798,
+      0.9259804968317933,
+      0.9321138157791676
+     ]
+    },
+    "delta_pcc": {
+     "mean": 0.4062430076602775,
+     "sd_np_std": 0.00754942950104054,
+     "per_fold": [
+      0.40842101458354196,
+      0.4002967926473339,
+      0.4200944609443889,
+      0.40224291444587373,
+      0.40015985568024914
+     ]
+    },
+    "delta_pcc_de": {
+     "mean": 0.4778577758898546,
+     "sd_np_std": 0.02685319558473127,
+     "per_fold": [
+      0.5016632789738772,
+      0.4416359799773505,
+      0.5142779225285806,
+      0.47334686057498326,
+      0.4583648373944815
+     ]
+    },
+    "delta_pcc_mean": {
+     "mean": 0.48745036070161163,
+     "sd_np_std": 0.00973548632871454,
+     "per_fold": [
+      0.4859132368485003,
+      0.4789155886131133,
+      0.5063513712981389,
+      0.48192482372185297,
+      0.4841467830264528
+     ]
+    },
+    "delta_pcc_mean_de": {
+     "mean": 0.5762080340025643,
+     "sd_np_std": 0.027465499966580553,
+     "per_fold": [
+      0.5686768478567216,
+      0.5533794926403939,
+      0.6297768503822656,
+      0.56984554952128,
+      0.5593614296121602
+     ]
+    },
+    "signflip": {
+     "mean": 0.3656711365254912,
+     "sd_np_std": 0.0011868587211743018,
+     "per_fold": [
+      0.36583470319634703,
+      0.3670264840182649,
+      0.3636256880733945,
+      0.3665889908256881,
+      0.3652798165137615
+     ]
+    },
+    "deg_scored_conditions": {
+     "mean": 218.4,
+     "sd_np_std": 0.4898979485566356,
+     "per_fold": [
+      219.0,
+      219.0,
+      218.0,
+      218.0,
+      218.0
+     ]
+    }
+   },
+   "replogle_rpe1_essential": {
+    "n_folds": 5,
+    "folds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "signflip_de": {
+     "mean": 0.18730046652376747,
+     "sd_np_std": 0.009394154844782851,
+     "per_fold": [
+      0.19045307443365694,
+      0.18932038834951456,
+      0.17750809061488673,
+      0.2022727272727273,
+      0.17694805194805194
+     ]
+    },
+    "deg_overlap": {
+     "mean": 1.3447484554280669,
+     "sd_np_std": 0.046968625825768294,
+     "per_fold": [
+      1.372168284789644,
+      1.4045307443365695,
+      1.3106796116504855,
+      1.2727272727272727,
+      1.3636363636363635
+     ]
+    },
+    "deg_accuracy": {
+     "mean": 0.9925378993821712,
+     "sd_np_std": 1.8787450330331752e-05,
+     "per_fold": [
+      0.9925488673139158,
+      0.9925618122977345,
+      0.9925242718446602,
+      0.9925090909090908,
+      0.9925454545454547
+     ]
+    },
+    "deg_precision": {
+     "mean": 0.06723742277140335,
+     "sd_np_std": 0.0023484312912884137,
+     "per_fold": [
+      0.0686084142394822,
+      0.07022653721682848,
+      0.06553398058252427,
+      0.06363636363636364,
+      0.06818181818181818
+     ]
+    },
+    "deg_recall": {
+     "mean": 0.06723742277140335,
+     "sd_np_std": 0.0023484312912884137,
+     "per_fold": [
+      0.0686084142394822,
+      0.07022653721682848,
+      0.06553398058252427,
+      0.06363636363636364,
+      0.06818181818181818
+     ]
+    },
+    "deg_f1": {
+     "mean": 0.06723742277140335,
+     "sd_np_std": 0.002348431291288417,
+     "per_fold": [
+      0.0686084142394822,
+      0.07022653721682849,
+      0.06553398058252427,
+      0.06363636363636364,
+      0.06818181818181818
+     ]
+    },
+    "deg_jaccard": {
+     "mean": 0.03775027815980931,
+     "sd_np_std": 0.0012394848997773777,
+     "per_fold": [
+      0.038074207421289225,
+      0.03902165167908052,
+      0.037400716813345815,
+      0.035536469936595275,
+      0.038718344948735696
+     ]
+    },
+    "mse": {
+     "mean": 0.010614858415935395,
+     "sd_np_std": 0.0007157551453616499,
+     "per_fold": [
+      0.011756885548508018,
+      0.00964252281769007,
+      0.011004151501594877,
+      0.010290179580416796,
+      0.010380552631467218
+     ]
+    },
+    "de_mse": {
+     "mean": 0.11854718796973607,
+     "sd_np_std": 0.004930986257682203,
+     "per_fold": [
+      0.1225594830490923,
+      0.11658469863721203,
+      0.12301095422492196,
+      0.12078970791991231,
+      0.10979109601754175
+     ]
+    },
+    "pcc": {
+     "mean": 0.9786826800527562,
+     "sd_np_std": 0.0014540981366266633,
+     "per_fold": [
+      0.9763414211676403,
+      0.9806048811770142,
+      0.9778794136414631,
+      0.9793349609122162,
+      0.9792527233654471
+     ]
+    },
+    "pcc_de": {
+     "mean": 0.7333711122256732,
+     "sd_np_std": 0.020621472698201245,
+     "per_fold": [
+      0.7207063260168826,
+      0.7723578348918959,
+      0.7344392444314336,
+      0.7137762689925201,
+      0.7255758867956339
+     ]
+    },
+    "delta_pcc": {
+     "mean": 0.5585710054220774,
+     "sd_np_std": 0.016265441261552657,
+     "per_fold": [
+      0.576005797081718,
+      0.5413622477859797,
+      0.538314202254368,
+      0.5611112422784532,
+      0.5760615377098686
+     ]
+    },
+    "delta_pcc_de": {
+     "mean": 0.5659086354089835,
+     "sd_np_std": 0.008851645982748072,
+     "per_fold": [
+      0.5613214390838868,
+      0.5693433907886706,
+      0.5542008458826182,
+      0.5639974926795227,
+      0.5806800086102194
+     ]
+    },
+    "delta_pcc_mean": {
+     "mean": 0.6313686134595875,
+     "sd_np_std": 0.012941979869473862,
+     "per_fold": [
+      0.6461364140754864,
+      0.6151086481296352,
+      0.6186574920945398,
+      0.6316672963688794,
+      0.6452732166293965
+     ]
+    },
+    "delta_pcc_mean_de": {
+     "mean": 0.6653824992198109,
+     "sd_np_std": 0.018417283857118927,
+     "per_fold": [
+      0.6581848808067303,
+      0.6497256059203795,
+      0.6694620352694318,
+      0.6502124501755114,
+      0.6993275239270013
+     ]
+    },
+    "signflip": {
+     "mean": 0.3230429004329004,
+     "sd_np_std": 0.0044067276652986955,
+     "per_fold": [
+      0.3193378640776699,
+      0.32745177993527513,
+      0.32914368932038834,
+      0.3209746753246753,
+      0.3183064935064935
+     ]
+    },
+    "deg_scored_conditions": {
+     "mean": 308.6,
+     "sd_np_std": 0.48989794855663565,
+     "per_fold": [
+      309.0,
+      309.0,
+      309.0,
+      308.0,
+      308.0
+     ]
+    }
+   }
+  },
+  "reproduction_checks": [
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "mse",
+    "rerun": 0.007025751130034526,
+    "existing": 0.007027972502530449,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 2.221372495923163e-06,
+    "rel_diff": 0.0003160758661368338
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "pcc",
+    "rerun": 0.9883369922147245,
+    "existing": 0.9883341590563456,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 2.8331583789009684e-06,
+    "rel_diff": 2.8665996747558012e-06
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "delta_pcc",
+    "rerun": 0.6377257241406223,
+    "existing": 0.6897547907299466,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.05202906658932427,
+    "rel_diff": 0.07543125076994896
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6896679774234643,
+    "existing": 0.6897547907299466,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 8.68133064823029e-05,
+    "rel_diff": 0.00012586111419455456
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "signflip",
+    "rerun": 0.31741326306543693,
+    "existing": 0.3172595451275508,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.0001537179378861553,
+    "rel_diff": 0.000484517929395488
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 18,
+    "existing": 18,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "de_mse",
+    "rerun": 0.22259057954781586,
+    "existing": 0.22261686912841266,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 2.628958059680553e-05,
+    "rel_diff": 0.00011809338932729685
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "pcc_de",
+    "rerun": 0.9380833492535717,
+    "existing": 0.9380753392549008,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 8.009998670899243e-06,
+    "rel_diff": 8.538758387211698e-06
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5537905823104228,
+    "existing": 0.7387834473429374,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.18499286503251466,
+    "rel_diff": 0.25040201658259736
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.73894285192734,
+    "existing": 0.7387834473429374,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.000159404584402556,
+    "rel_diff": 0.00021576631823013985
+   },
+   {
+    "dataset": "adamson",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 18,
+    "existing": 18,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "mse",
+    "rerun": 0.0029815458726850062,
+    "existing": 0.0029850832412621994,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 3.537368577193143e-06,
+    "rel_diff": 0.0011850150536161994
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "pcc",
+    "rerun": 0.9948232502920709,
+    "existing": 0.9948173721283186,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 5.878163752304211e-06,
+    "rel_diff": 5.908786795438072e-06
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "delta_pcc",
+    "rerun": 0.7261839550162743,
+    "existing": 0.7261345373829959,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 4.941763327837023e-05,
+    "rel_diff": 6.80557537677142e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.7898342266756806,
+    "existing": 0.7261345373829959,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.06369968929268466,
+    "rel_diff": 0.08772436237816159
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "signflip",
+    "rerun": 0.294594280399907,
+    "existing": 0.29444315275517324,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.00015112764473373952,
+    "rel_diff": 0.0005132659507263215
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "de_mse",
+    "rerun": 0.06719135374227977,
+    "existing": 0.06728718401042416,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 9.583026814438678e-05,
+    "rel_diff": 0.0014241979294235393
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "pcc_de",
+    "rerun": 0.9812888247546678,
+    "existing": 0.9812567893527541,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 3.203540191376586e-05,
+    "rel_diff": 3.264731746202409e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5539360659322812,
+    "existing": 0.8746411197395062,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.320705053807225,
+    "rel_diff": 0.3666704509647802
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.8764969097757068,
+    "existing": 0.8746411197395062,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0018557900362006219,
+    "rel_diff": 0.0021217731413694916
+   },
+   {
+    "dataset": "adamson",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "mse",
+    "rerun": 0.004800116530318251,
+    "existing": 0.004808224953354939,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 8.108423036687872e-06,
+    "rel_diff": 0.0016863651587328955
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "pcc",
+    "rerun": 0.9915843922744614,
+    "existing": 0.99157026060146,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 1.4131673001349654e-05,
+    "rel_diff": 1.4251812062997693e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "delta_pcc",
+    "rerun": 0.672221166476348,
+    "existing": 0.6720330043127246,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.00018816216362338434,
+    "rel_diff": 0.00027998946839793114
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.7559313324266134,
+    "existing": 0.6720330043127246,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.08389832811388875,
+    "rel_diff": 0.12484257108724887
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "signflip",
+    "rerun": 0.287840037200651,
+    "existing": 0.28813066728667747,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.00029063008602647766,
+    "rel_diff": 0.001008674601573436
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "de_mse",
+    "rerun": 0.14822114600033007,
+    "existing": 0.1484634615070022,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 0.00024231550667214163,
+    "rel_diff": 0.001632155846377817
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "pcc_de",
+    "rerun": 0.9425789662599465,
+    "existing": 0.9424908441614201,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 8.812209852637753e-05,
+    "rel_diff": 9.349915606319131e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "delta_pcc_de",
+    "rerun": 0.6588829941212024,
+    "existing": 0.8721602403499663,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.21327724622876387,
+    "rel_diff": 0.2445390610138149
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.872385843834049,
+    "existing": 0.8721602403499663,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.000225603484082737,
+    "rel_diff": 0.0002586720577771471
+   },
+   {
+    "dataset": "adamson",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "mse",
+    "rerun": 0.003722194054930964,
+    "existing": 0.003717137685538653,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 5.0563693923112545e-06,
+    "rel_diff": 0.0013602857413602995
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "pcc",
+    "rerun": 0.9937838021512766,
+    "existing": 0.993791428416777,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 7.626265500437768e-06,
+    "rel_diff": 7.673909516997221e-06
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "delta_pcc",
+    "rerun": 0.7622246066046053,
+    "existing": 0.7625784465221931,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.00035383991758775046,
+    "rel_diff": 0.00046400461382231417
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.7872758549166269,
+    "existing": 0.7625784465221931,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.024697408394433795,
+    "rel_diff": 0.032386711828885965
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "signflip",
+    "rerun": 0.2702976052080911,
+    "existing": 0.26999534991862356,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.00030225528946753455,
+    "rel_diff": 0.0011194833153927804
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "de_mse",
+    "rerun": 0.1381847893250832,
+    "existing": 0.13799703772768707,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 0.00018775159739614633,
+    "rel_diff": 0.00136054802688331
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "pcc_de",
+    "rerun": 0.9627999731193568,
+    "existing": 0.9628447286587783,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 4.475553942151489e-05,
+    "rel_diff": 4.64826135402521e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "delta_pcc_de",
+    "rerun": 0.7249433656123042,
+    "existing": 0.8868050141939919,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.16186164858168772,
+    "rel_diff": 0.18252225234518113
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.8865223420480706,
+    "existing": 0.8868050141939919,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0002826721459213699,
+    "rel_diff": 0.0003187534366596785
+   },
+   {
+    "dataset": "adamson",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "mse",
+    "rerun": 0.0029724123374120716,
+    "existing": 0.0029741231495897997,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 1.7108121777281021e-06,
+    "rel_diff": 0.0005752324606881402
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "pcc",
+    "rerun": 0.9949799600034995,
+    "existing": 0.9949764048351961,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 3.5551683034151793e-06,
+    "rel_diff": 3.5731182027417454e-06
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "delta_pcc",
+    "rerun": 0.7420376850648939,
+    "existing": 0.8062900348621256,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.06425234979723171,
+    "rel_diff": 0.07968887995523691
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.8063568587449603,
+    "existing": 0.8062900348621256,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 6.682388283474339e-05,
+    "rel_diff": 8.287821992760976e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "signflip",
+    "rerun": 0.28465473145780046,
+    "existing": 0.28411996539901285,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.0005347660587876057,
+    "rel_diff": 0.0018821840205301664
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "de_mse",
+    "rerun": 0.10703154688920169,
+    "existing": 0.10720443298273227,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 0.00017288609353058315,
+    "rel_diff": 0.001612676721665329
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "pcc_de",
+    "rerun": 0.9666115538442083,
+    "existing": 0.9665719390472046,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 3.961479700365089e-05,
+    "rel_diff": 4.0984840758672405e-05
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "delta_pcc_de",
+    "rerun": 0.6040210222942103,
+    "existing": 0.8616324097102241,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.25761138741601386,
+    "rel_diff": 0.2989806146018245
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.8625467755765284,
+    "existing": 0.8616324097102241,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0009143658663042231,
+    "rel_diff": 0.0010612018025317011
+   },
+   {
+    "dataset": "adamson",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 17,
+    "existing": 17,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "mse",
+    "rerun": 0.005882183862233441,
+    "existing": 0.005883259976231684,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 1.0761139982431653e-06,
+    "rel_diff": 0.00018291117553714367
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "pcc",
+    "rerun": 0.9893391076092267,
+    "existing": 0.9893369339115614,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 2.173697665308616e-06,
+    "rel_diff": 2.1971257625189667e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "delta_pcc",
+    "rerun": 0.40842101458354196,
+    "existing": 0.40832032580914573,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.00010068877439622925,
+    "rel_diff": 0.00024659260887074355
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.4859132368485003,
+    "existing": 0.40832032580914573,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.07759291103935456,
+    "rel_diff": 0.1900295090272398
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "signflip",
+    "rerun": 0.36583470319634703,
+    "existing": 0.3658365296803653,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 1.8264840182524722e-06,
+    "rel_diff": 4.992623398894277e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 219,
+    "existing": 219,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "de_mse",
+    "rerun": 0.13468700171486564,
+    "existing": 0.13472041273787277,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 3.3411023007134943e-05,
+    "rel_diff": 0.0002480026770118586
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "pcc_de",
+    "rerun": 0.9237235788730368,
+    "existing": 0.9237122006499642,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.1378223072622262e-05,
+    "rel_diff": 1.231793091464641e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5016632789738772,
+    "existing": 0.5686345521480083,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0669712731741311,
+    "rel_diff": 0.11777559580427911
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.5686768478567216,
+    "existing": 0.5686345521480083,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 4.2295708713280256e-05,
+    "rel_diff": 7.438117953527246e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 219,
+    "existing": 219,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "mse",
+    "rerun": 0.005567693849493958,
+    "existing": 0.005567097437321357,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 5.964121726010144e-07,
+    "rel_diff": 0.00010713162097769601
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "pcc",
+    "rerun": 0.9898740080148366,
+    "existing": 0.9898748018343925,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 7.938195558665484e-07,
+    "rel_diff": 8.019393507092785e-07
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "delta_pcc",
+    "rerun": 0.4002967926473339,
+    "existing": 0.40031210092986985,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 1.530828253593075e-05,
+    "rel_diff": 3.8240868813037925e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.4789155886131133,
+    "existing": 0.40031210092986985,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.07860348768324343,
+    "rel_diff": 0.19635551236312457
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "signflip",
+    "rerun": 0.3670264840182649,
+    "existing": 0.367110502283105,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 8.401826484011332e-05,
+    "rel_diff": 0.00022886369177017133
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 219,
+    "existing": 219,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "de_mse",
+    "rerun": 0.13928997379910524,
+    "existing": 0.13922660712144214,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 6.336667766310145e-05,
+    "rel_diff": 0.00045513338989744303
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "pcc_de",
+    "rerun": 0.9238645107057445,
+    "existing": 0.9238662919010547,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.7811953102464528e-06,
+    "rel_diff": 1.927979541911047e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "delta_pcc_de",
+    "rerun": 0.4416359799773505,
+    "existing": 0.5530644566473306,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.11142847666998013,
+    "rel_diff": 0.20147466598280075
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.5533794926403939,
+    "existing": 0.5530644566473306,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0003150359930632618,
+    "rel_diff": 0.0005696189463575472
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 219,
+    "existing": 219,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "mse",
+    "rerun": 0.006458941600370913,
+    "existing": 0.006458468961373501,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 4.726389974119005e-07,
+    "rel_diff": 7.31812756612499e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "pcc",
+    "rerun": 0.9882803008616954,
+    "existing": 0.9882815488724948,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 1.2480107993706469e-06,
+    "rel_diff": 1.2628089645045692e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "delta_pcc",
+    "rerun": 0.4200944609443889,
+    "existing": 0.4199611628663643,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.0001332980780245907,
+    "rel_diff": 0.0003174057265552611
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.5063513712981389,
+    "existing": 0.4199611628663643,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.08639020843177458,
+    "rel_diff": 0.20570999432932036
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "signflip",
+    "rerun": 0.3636256880733945,
+    "existing": 0.36356146788990823,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 6.422018348628544e-05,
+    "rel_diff": 0.00017664188633359864
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "de_mse",
+    "rerun": 0.1307501483221598,
+    "existing": 0.13078570262520411,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 3.555430304430507e-05,
+    "rel_diff": 0.00027185160404110786
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "pcc_de",
+    "rerun": 0.9244987314137798,
+    "existing": 0.9244886944202402,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.0036993539630501e-05,
+    "rel_diff": 1.0856805064473872e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5142779225285806,
+    "existing": 0.629636185458949,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.11535826293036833,
+    "rel_diff": 0.18321415699175927
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6297768503822656,
+    "existing": 0.629636185458949,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.00014066492331665792,
+    "rel_diff": 0.0002234066697010523
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "mse",
+    "rerun": 0.005442314595678274,
+    "existing": 0.005441092124257937,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 1.2224714203371706e-06,
+    "rel_diff": 0.00022467390597689848
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "pcc",
+    "rerun": 0.9901566461616843,
+    "existing": 0.9901582622120666,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 1.6160503822915118e-06,
+    "rel_diff": 1.6321132125698457e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "delta_pcc",
+    "rerun": 0.40224291444587373,
+    "existing": 0.40226766233773237,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 2.474789185863413e-05,
+    "rel_diff": 6.152095774941142e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.48192482372185297,
+    "existing": 0.40226766233773237,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.0796571613841206,
+    "rel_diff": 0.19802029554451916
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "signflip",
+    "rerun": 0.3665889908256881,
+    "existing": 0.36646605504587154,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 0.00012293577981653536,
+    "rel_diff": 0.0003354629388556797
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "de_mse",
+    "rerun": 0.11513140430212568,
+    "existing": 0.11509998313604144,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 3.14211660842334e-05,
+    "rel_diff": 0.0002729901884268342
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "pcc_de",
+    "rerun": 0.9259804968317933,
+    "existing": 0.925997193975607,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.6697143813693138e-05,
+    "rel_diff": 1.80315274412516e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "delta_pcc_de",
+    "rerun": 0.47334686057498326,
+    "existing": 0.5704426128759557,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0970957523009724,
+    "rel_diff": 0.17021125369903972
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.56984554952128,
+    "existing": 0.5704426128759557,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0005970633546756865,
+    "rel_diff": 0.001046666818359728
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "mse",
+    "rerun": 0.005040248267730664,
+    "existing": 0.0050403139088836865,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 6.564115302264834e-08,
+    "rel_diff": 1.302322716586244e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "pcc",
+    "rerun": 0.9908634747904034,
+    "existing": 0.9908637948895789,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 3.200991754992444e-07,
+    "rel_diff": 3.230506323373295e-07
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "delta_pcc",
+    "rerun": 0.40015985568024914,
+    "existing": 0.40013157484141565,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 2.8280838833494304e-05,
+    "rel_diff": 7.067884818813128e-05
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.4841467830264528,
+    "existing": 0.40013157484141565,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.08401520818503716,
+    "rel_diff": 0.20996895388306946
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "signflip",
+    "rerun": 0.3652798165137615,
+    "existing": 0.36534403669724774,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 6.422018348622993e-05,
+    "rel_diff": 0.00017578002385583682
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "de_mse",
+    "rerun": 0.12305276251158788,
+    "existing": 0.12308064864845861,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 2.788613687072783e-05,
+    "rel_diff": 0.0002265680038003038
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "pcc_de",
+    "rerun": 0.9321138157791676,
+    "existing": 0.9321095867191669,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 4.229060000748852e-06,
+    "rel_diff": 4.5370845456426095e-06
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "delta_pcc_de",
+    "rerun": 0.4583648373944815,
+    "existing": 0.5588774568990307,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.1005126195045492,
+    "rel_diff": 0.1798473319397248
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.5593614296121602,
+    "existing": 0.5588774568990307,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0004839727131294991,
+    "rel_diff": 0.0008659728660641536
+   },
+   {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 218,
+    "existing": 218,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "mse",
+    "rerun": 0.011756885548508018,
+    "existing": 0.011753951747145226,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 2.933801362792199e-06,
+    "rel_diff": 0.00024960127673697097
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "pcc",
+    "rerun": 0.9763414211676403,
+    "existing": 0.9763485279862658,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 7.106818625479683e-06,
+    "rel_diff": 7.278977149827437e-06
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "delta_pcc",
+    "rerun": 0.576005797081718,
+    "existing": 0.5760680103465542,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 6.221326483624168e-05,
+    "rel_diff": 0.00010799638882710234
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6461364140754864,
+    "existing": 0.5760680103465542,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.0700684037289322,
+    "rel_diff": 0.12163217271304486
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "signflip",
+    "rerun": 0.3193378640776699,
+    "existing": 0.31936181229773464,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 2.3948220064740067e-05,
+    "rel_diff": 7.498773849145627e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "de_mse",
+    "rerun": 0.1225594830490923,
+    "existing": 0.12257060599113999,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 1.1122942047692153e-05,
+    "rel_diff": 9.074722244986024e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "pcc_de",
+    "rerun": 0.7207063260168826,
+    "existing": 0.7206869148257882,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.941119109438727e-05,
+    "rel_diff": 2.693429101467666e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5613214390838868,
+    "existing": 0.6582867322217446,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.09696529313785784,
+    "rel_diff": 0.1472994796820468
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6581848808067303,
+    "existing": 0.6582867322217446,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.00010185141501428685,
+    "rel_diff": 0.00015472196237425925
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "mse",
+    "rerun": 0.00964252281769007,
+    "existing": 0.009642563471314421,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 4.0653624350586726e-08,
+    "rel_diff": 4.216059813505697e-06
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "pcc",
+    "rerun": 0.9806048811770142,
+    "existing": 0.9806039752199113,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 9.059571028924296e-07,
+    "rel_diff": 9.238766370381669e-07
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "delta_pcc",
+    "rerun": 0.5413622477859797,
+    "existing": 0.5414111300095268,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 4.888222354704208e-05,
+    "rel_diff": 9.028669866129633e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6151086481296352,
+    "existing": 0.5414111300095268,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.07369751812010839,
+    "rel_diff": 0.13612117305163562
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "signflip",
+    "rerun": 0.32745177993527513,
+    "existing": 0.32742071197411005,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 3.10679611650877e-05,
+    "rel_diff": 9.488697577428859e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "de_mse",
+    "rerun": 0.11658469863721203,
+    "existing": 0.11657566180479831,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 9.036832413725215e-06,
+    "rel_diff": 7.751903162134358e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "pcc_de",
+    "rerun": 0.7723578348918959,
+    "existing": 0.7723760789671769,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.8244075280948735e-05,
+    "rel_diff": 2.3620715060653817e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5693433907886706,
+    "existing": 0.6495566348126129,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.08021324402394236,
+    "rel_diff": 0.12348922284056515
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6497256059203795,
+    "existing": 0.6495566348126129,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0001689711077665912,
+    "rel_diff": 0.00026013298719569964
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "mse",
+    "rerun": 0.011004151501594877,
+    "existing": 0.011003743604346989,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 4.078972478879783e-07,
+    "rel_diff": 3.706895239969423e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "pcc",
+    "rerun": 0.9778794136414631,
+    "existing": 0.9778791885054602,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 2.2513600295148706e-07,
+    "rel_diff": 2.3022885198689344e-07
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "delta_pcc",
+    "rerun": 0.538314202254368,
+    "existing": 0.5383020920510201,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 1.2110203347903692e-05,
+    "rel_diff": 2.2497039351568955e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6186574920945398,
+    "existing": 0.5383020920510201,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.08035540004351971,
+    "rel_diff": 0.14927565995025643
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "signflip",
+    "rerun": 0.32914368932038834,
+    "existing": 0.32915598705501614,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 1.2297734627797485e-05,
+    "rel_diff": 3.73614186326254e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "de_mse",
+    "rerun": 0.12301095422492196,
+    "existing": 0.12302337397243315,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 1.2419747511191459e-05,
+    "rel_diff": 0.00010095437241035555
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "pcc_de",
+    "rerun": 0.7344392444314336,
+    "existing": 0.7344251815836299,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.4062847803697487e-05,
+    "rel_diff": 1.9148101340117423e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5542008458826182,
+    "existing": 0.6693060244517685,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.11510517856915026,
+    "rel_diff": 0.17197690497920354
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6694620352694318,
+    "existing": 0.6693060244517685,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.00015601081766336566,
+    "rel_diff": 0.0002330934011704957
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "metric": "n_test_conditions_scored",
+    "rerun": 309,
+    "existing": 309,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "mse",
+    "rerun": 0.010290179580416796,
+    "existing": 0.01028863494942122,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 1.5446309955761267e-06,
+    "rel_diff": 0.00015012982802573035
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "pcc",
+    "rerun": 0.9793349609122162,
+    "existing": 0.9793380778210944,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 3.116908878220137e-06,
+    "rel_diff": 3.1826689360990355e-06
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "delta_pcc",
+    "rerun": 0.5611112422784532,
+    "existing": 0.5610561722697038,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 5.5070008749380506e-05,
+    "rel_diff": 9.815418040336244e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6316672963688794,
+    "existing": 0.5610561722697038,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.07061112409917558,
+    "rel_diff": 0.12585392976522197
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "signflip",
+    "rerun": 0.3209746753246753,
+    "existing": 0.3209954545454546,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 2.0779220779310048e-05,
+    "rel_diff": 6.473369166156714e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 308,
+    "existing": 308,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "de_mse",
+    "rerun": 0.12078970791991231,
+    "existing": 0.12079639705774894,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 6.689137836635162e-06,
+    "rel_diff": 5.537530919434042e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "pcc_de",
+    "rerun": 0.7137762689925201,
+    "existing": 0.7137887582977915,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.2489305271423667e-05,
+    "rel_diff": 1.7497200854224087e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5639974926795227,
+    "existing": 0.6503680810819511,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.0863705884024284,
+    "rel_diff": 0.13280262502849532
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6502124501755114,
+    "existing": 0.6503680810819511,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.00015563090643966326,
+    "rel_diff": 0.0002392966551814105
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "metric": "n_test_conditions_scored",
+    "rerun": 308,
+    "existing": 308,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "mse",
+    "rerun": 0.010380552631467218,
+    "existing": 0.010381566636890245,
+    "source": "sclambda_results.json:test/mse",
+    "abs_diff": 1.0140054230271811e-06,
+    "rel_diff": 9.767364199387562e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "pcc",
+    "rerun": 0.9792527233654471,
+    "existing": 0.9792506048406984,
+    "source": "sclambda_results.json:test/pseudo_bulked_pcc",
+    "abs_diff": 2.1185247487398584e-06,
+    "rel_diff": 2.1634142866671946e-06
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "delta_pcc",
+    "rerun": 0.5760615377098686,
+    "existing": 0.5760497447288607,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 1.1792981007840986e-05,
+    "rel_diff": 2.0472157336675484e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "delta_pcc_mean",
+    "rerun": 0.6452732166293965,
+    "existing": 0.5760497447288607,
+    "source": "sclambda_results.json:test/pseudo_bulked_delta_pcc",
+    "abs_diff": 0.0692234719005358,
+    "rel_diff": 0.12016926061327984
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "signflip",
+    "rerun": 0.3183064935064935,
+    "existing": 0.3182915584415585,
+    "source": "sclambda_results.json:test/signflip_percentage",
+    "abs_diff": 1.4935064934995523e-05,
+    "rel_diff": 4.6922592003764216e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 308,
+    "existing": 308,
+    "source": "sclambda_results.json:test/n_test_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "de_mse",
+    "rerun": 0.10979109601754175,
+    "existing": 0.10979783622296255,
+    "source": "sclambda_de_metrics.json:test/de_mse",
+    "abs_diff": 6.740205420796563e-06,
+    "rel_diff": 6.138741575115806e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "pcc_de",
+    "rerun": 0.7255758867956339,
+    "existing": 0.72559053508381,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_pcc_de",
+    "abs_diff": 1.4648288176100088e-05,
+    "rel_diff": 2.0188091585853065e-05
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "delta_pcc_de",
+    "rerun": 0.5806800086102194,
+    "existing": 0.6994211219677624,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 0.118741113357543,
+    "rel_diff": 0.16977055686204456
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "delta_pcc_mean_de",
+    "rerun": 0.6993275239270013,
+    "existing": 0.6994211219677624,
+    "source": "sclambda_de_metrics.json:test/pseudo_bulked_delta_pcc_de",
+    "abs_diff": 9.359804076114475e-05,
+    "rel_diff": 0.00013382215352292272
+   },
+   {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "metric": "n_test_conditions_scored",
+    "rerun": 308,
+    "existing": 308,
+    "source": "sclambda_de_metrics.json:test/n_de_scored_conditions",
+    "abs_diff": 0.0,
+    "rel_diff": 0.0
+   }
+  ]
+ }
+}

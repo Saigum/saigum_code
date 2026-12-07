@@ -1,0 +1,60 @@
+# config.yaml
+seed: 0
+
+model:
+  hidden_dim: 256
+  nhead: 4
+  z_size: 4
+  use_latent: false
+  use_graph: false
+  use_sinkhorn: false
+  use_gears: false
+  use_gene_ontology: false
+  latent_dim: 50
+  pert_embeddings_file: "/scratch/saigum/DistributedscNOT/hig2vec_human_1000dim.pth"
+  freeze_pert_embeddings: true
+  use_cheaper_potential: false
+  conditional_potential: false
+  use_hypernetwork: false
+  use_pcnet: true
+  use_budgeted_pcnet: true
+  pcnet_edge_budget: 32463
+  # external_pert_embeddings_path: null
+
+data:
+  h5ad_path: "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad"
+  grn_tsv_path: "/kaggle/input/adamsongrns/arbreto_networks/adamson_ctrl_network.tsv"
+  splits:
+    train: 0.8
+    val: 0.1
+    test: 0.2
+  ae_weights_path: "/kaggle/input/adamsonautoencoderrepresentations/autoencoder.pt"
+  go_root_path: "godata/adamson"
+  use_hvg: true
+
+training:
+  batch_size: 4
+  num_epochs: 20
+  num_steps: 50
+  t_iter: 5
+  gamma: 0.1
+  lr_transport: 0.0001
+  lr_potential: 0.0001
+  lambda_directionality: 0.2
+  use_sinkhorn: false
+  use_pseudobulk_mse: true
+  use_sinkhorn_pseudobulk: false
+  weight_decay: 0.0
+  ablate_potential_network: true
+  contrastive_pretraining: false
+  enforce_cycle_consistency: false
+  warmup_epochs: 0
+  validation_steps: 50
+  test_steps: 0
+  run_test: true
+  use_aido_potential: false
+  output_dir: "/scratch/saigum/DistributedscNOT/ot_runs/pcnet_no_potential_adamson"
+  foundation_emb_key: "X_aido_cell"
+  foundation_pretrain_epochs: 3
+  foundation_pretrain_batch_size: 256
+  foundation_pretrain_lr: 0.0005

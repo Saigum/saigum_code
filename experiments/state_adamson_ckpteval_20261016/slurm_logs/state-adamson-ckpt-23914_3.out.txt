@@ -1,0 +1,4 @@
+[2026-10-16T16:18:06+05:30] model=state task=3 dataset=adamson fold=3 host=gnode074 gpu=0
+[complete] adamson/fold_3/state (gpu 0)
+Tasks: 1; max_parallel: 1; failures: 0
+[2026-10-16T16:25:20+05:30] task=3 finished

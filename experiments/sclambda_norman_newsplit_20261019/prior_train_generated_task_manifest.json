@@ -1,0 +1,47 @@
+[
+  {
+    "dataset": "norman",
+    "fold": 0,
+    "data_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/single_gene_data/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/splits/norman/fold_0.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_0.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/runs/norman/fold_0"
+  },
+  {
+    "dataset": "norman",
+    "fold": 1,
+    "data_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/single_gene_data/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/splits/norman/fold_1.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_1.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/runs/norman/fold_1"
+  },
+  {
+    "dataset": "norman",
+    "fold": 2,
+    "data_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/single_gene_data/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/splits/norman/fold_2.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_2.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/runs/norman/fold_2"
+  },
+  {
+    "dataset": "norman",
+    "fold": 3,
+    "data_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/single_gene_data/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/splits/norman/fold_3.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_3.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/runs/norman/fold_3"
+  },
+  {
+    "dataset": "norman",
+    "fold": 4,
+    "data_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/single_gene_data/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/splits/norman/fold_4.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_4.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_single_gene_all_models_20260923/sclambda/runs/norman/fold_4"
+  }
+]

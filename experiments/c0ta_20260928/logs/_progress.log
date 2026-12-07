@@ -1,0 +1,75 @@
+=== 2026-09-28T18:08:47+05:30 START adamson
+=== 2026-09-28T18:32:21+05:30 DONE adamson rc=0
+=== 2026-09-28T18:32:21+05:30 START replogle_k562_essential
+=== 2026-09-28T20:19:52+05:30 DONE replogle_k562_essential rc=0
+=== 2026-09-28T20:19:52+05:30 START replogle_rpe1_essential
+=== 2026-09-28T20:24:51+05:30 [A] START adamson fold1
+=== 2026-09-28T20:46:41+05:30 [A] DONE adamson fold1 rc=0
+=== 2026-09-28T20:46:41+05:30 [A] START adamson fold2
+=== 2026-09-28T21:05:17+05:30 [A] DONE adamson fold2 rc=0
+=== 2026-09-28T21:05:17+05:30 [A] START adamson fold3
+=== 2026-09-28T21:28:58+05:30 [A] DONE adamson fold3 rc=0
+=== 2026-09-28T21:28:59+05:30 [A] START adamson fold4
+=== 2026-09-28T21:52:57+05:30 [A] DONE adamson fold4 rc=0
+=== 2026-09-28T21:52:57+05:30 [A] START replogle_k562_essential fold1
+=== 2026-09-28T22:21:08+05:30 [A] DONE replogle_k562_essential fold1 rc=0
+=== 2026-09-28T22:21:08+05:30 [A] START replogle_k562_essential fold2
+=== 2026-09-28T22:21:09+05:30 DONE replogle_rpe1_essential rc=0
+=== 2026-09-28T22:21:51+05:30 [B] START replogle_rpe1_essential fold1
+=== 2026-09-28T22:42:53+05:30 [A] DONE replogle_k562_essential fold2 rc=0
+=== 2026-09-28T22:42:53+05:30 [A] START replogle_k562_essential fold3
+=== 2026-09-28T22:42:53+05:30 [B] DONE replogle_rpe1_essential fold1 rc=0
+=== 2026-09-28T22:42:53+05:30 [B] START replogle_rpe1_essential fold2
+=== 2026-09-29T00:20:00+05:30 [A] DONE replogle_k562_essential fold3 rc=0
+=== 2026-09-29T00:20:00+05:30 [A] START replogle_k562_essential fold4
+=== 2026-09-29T02:28:56+05:30 [A] DONE replogle_k562_essential fold4 rc=0
+=== 2026-09-29T02:28:56+05:30 [A] QUEUE_DONE
+=== 2026-09-29T02:29:52+05:30 [A2] START replogle_k562_essential fold1
+=== 2026-09-29T03:57:21+05:30 [A2] DONE replogle_k562_essential fold1 rc=0
+=== 2026-09-29T03:57:21+05:30 [A2] START replogle_k562_essential fold2
+=== 2026-09-29T05:19:16+05:30 [A2] DONE replogle_k562_essential fold2 rc=0
+=== 2026-09-29T05:19:16+05:30 [A2] QUEUE_DONE
+=== 2026-09-29T05:19:52+05:30 [C] SKIP replogle_rpe1_essential fold2 (done)
+=== 2026-09-29T05:19:52+05:30 [C] START replogle_rpe1_essential fold3
+=== 2026-09-29T07:31:56+05:30 [C] DONE replogle_rpe1_essential fold3 rc=0
+=== 2026-09-29T07:31:56+05:30 [C] START replogle_rpe1_essential fold4
+=== 2026-09-29T10:53:53+05:30 [slurm 2722486] start on gnode071 gpu=0
+=== 2026-09-29T10:53:54+05:30 [slurm 2722486] TRAIN START replogle_rpe1_essential fold0
+=== 2026-10-01T12:52:01+05:30 [slurm 210] start on gnode071 gpu=0
+=== 2026-10-01T12:52:01+05:30 [slurm 210] TRAIN START replogle_rpe1_essential fold0
+=== 2026-10-01T16:02:23+05:30 [slurm 210] TRAIN DONE replogle_rpe1_essential fold0 rc=0 metrics_ok
+=== 2026-10-01T16:02:23+05:30 [slurm 210] TRAIN START replogle_rpe1_essential fold1
+=== 2026-10-01T19:16:00+05:30 [slurm 210] TRAIN DONE replogle_rpe1_essential fold1 rc=0 metrics_ok
+=== 2026-10-01T19:16:00+05:30 [slurm 210] TRAIN START replogle_rpe1_essential fold4
+=== 2026-10-01T21:48:46+05:30 [slurm 210] TRAIN DONE replogle_rpe1_essential fold4 rc=0 metrics_ok
+=== 2026-10-01T21:48:46+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold1
+=== 2026-10-01T22:02:22+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold1 rc=0
+=== 2026-10-01T22:02:22+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold2
+=== 2026-10-01T22:15:05+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold2 rc=0
+=== 2026-10-01T22:15:05+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold3
+=== 2026-10-01T22:27:19+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold3 rc=0
+=== 2026-10-01T22:27:19+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold4
+=== 2026-10-01T22:42:27+05:30 [slurm 210] RESCORE C0-TA replogle_k562_essential fold4 rc=0
+=== 2026-10-01T22:42:27+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold0
+=== 2026-10-01T23:33:30+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold0 rc=0
+=== 2026-10-01T23:33:30+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold1
+=== 2026-10-01T23:56:51+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold1 rc=0
+=== 2026-10-01T23:56:51+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold2
+=== 2026-10-02T00:14:47+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold2 rc=0
+=== 2026-10-02T00:14:47+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold3
+=== 2026-10-02T00:36:09+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold3 rc=0
+=== 2026-10-02T00:36:09+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold4
+=== 2026-10-02T00:54:32+05:30 [slurm 210] RESCORE C0-TA replogle_rpe1_essential fold4 rc=0
+=== 2026-10-02T00:54:32+05:30 [slurm 210] RESCORE C0 adamson fold4
+=== 2026-10-02T01:03:43+05:30 [slurm 210] RESCORE C0 adamson fold4 rc=0
+=== 2026-10-02T01:03:43+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold0
+=== 2026-10-02T01:55:49+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold0 rc=0
+=== 2026-10-02T01:55:49+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold1
+=== 2026-10-02T02:18:51+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold1 rc=0
+=== 2026-10-02T02:18:51+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold2
+=== 2026-10-02T02:37:39+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold2 rc=0
+=== 2026-10-02T02:37:39+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold3
+=== 2026-10-02T02:59:19+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold3 rc=0
+=== 2026-10-02T02:59:19+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold4
+=== 2026-10-02T03:17:40+05:30 [slurm 210] RESCORE C0 replogle_rpe1_essential fold4 rc=0
+=== 2026-10-02T03:17:43+05:30 [slurm 210] ALL DONE -> /home2/saigum/c0ta_results

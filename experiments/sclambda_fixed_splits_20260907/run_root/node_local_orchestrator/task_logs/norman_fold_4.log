@@ -1,0 +1,11 @@
+Starting training: /home2/saigum/envs/gts/bin/python /scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py --dataset norman --fold 4 --data-path /scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad --split-path /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_4.json --gene-embeddings /scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth --output-dir /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_4
+Warning: dropping 35445 cells from conditions absent from the fixed split (131 conditions), e.g. ['AHR+FEV', 'AHR+KLF1', 'BCL2L11+BAK1', 'BCL2L11+TGFBR2', 'BPGM+SAMD1', 'BPGM+ZBTB1', 'C3orf72+FOXL2', 'CBL+CNN1', 'CBL+PTPN12', 'CBL+PTPN9']
+Traceback (most recent call last):
+  File "/scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py", line 247, in <module>
+    raise SystemExit(main())
+  File "/scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py", line 175, in main
+    adata = prepare_adata(
+  File "/scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py", line 155, in prepare_adata
+    adata = adata.loc[~unassigned].copy()
+AttributeError: 'AnnData' object has no attribute 'loc'
+Training failed for norman fold 4; inference was not started.

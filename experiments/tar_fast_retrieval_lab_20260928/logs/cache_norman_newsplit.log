@@ -1,0 +1,84 @@
+Original shape: (91205, 5045)
+Shape after filtering: (90519, 4532)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7266, Perturbed: 33536
+norman 0 train 72 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7254, Perturbed: 4056
+norman 0 val 9 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7265, Perturbed: 9390
+norman 0 test 19 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/norman_fold0.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7268, Perturbed: 35858
+norman 1 train 71 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7255, Perturbed: 2539
+norman 1 val 9 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7253, Perturbed: 8594
+norman 1 test 20 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/norman_fold1.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7273, Perturbed: 32086
+norman 2 train 72 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7248, Perturbed: 4610
+norman 2 val 8 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7262, Perturbed: 10258
+norman 2 test 20 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/norman_fold2.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7274, Perturbed: 35308
+norman 3 train 72 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7254, Perturbed: 3180
+norman 3 val 7 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7259, Perturbed: 8505
+norman 3 test 21 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/norman_fold3.npz
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7264, Perturbed: 33439
+norman 4 train 71 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7241, Perturbed: 3395
+norman 4 val 9 conds; DE pad frac 0.0
+/home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/preprocessing/_qc.py:145: ImplicitModificationWarning: Trying to modify attribute `.obs` of view, initializing view as actual.
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7264, Perturbed: 10109
+norman 4 test 20 conds; DE pad frac 0.0
+wrote /scratch/saigum/DistributedscNOT/benchmark_runs/fast_retrieval_lab_20260928/cache/norman_fold4.npz

@@ -1,0 +1,218 @@
+{
+  "metrics": [
+    "test/de_mse",
+    "test/pseudo_bulked_pcc_de",
+    "test/pseudo_bulked_delta_pcc_de"
+  ],
+  "evaluation_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation",
+  "num_records": 15,
+  "num_recomputed_records": 15,
+  "records": [
+    {
+      "dataset": "adamson",
+      "fold": 0,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_0/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 18,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.22261686912841266,
+      "test/pseudo_bulked_pcc_de": 0.9380753392549008,
+      "test/pseudo_bulked_delta_pcc_de": 0.7387834473429374,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "adamson",
+      "fold": 1,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_1/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 17,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.06728718401042416,
+      "test/pseudo_bulked_pcc_de": 0.9812567893527541,
+      "test/pseudo_bulked_delta_pcc_de": 0.8746411197395062,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "adamson",
+      "fold": 2,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_2/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 17,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.1484634615070022,
+      "test/pseudo_bulked_pcc_de": 0.9424908441614201,
+      "test/pseudo_bulked_delta_pcc_de": 0.8721602403499663,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "adamson",
+      "fold": 3,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_3/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 17,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.13799703772768707,
+      "test/pseudo_bulked_pcc_de": 0.9628447286587783,
+      "test/pseudo_bulked_delta_pcc_de": 0.8868050141939919,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "adamson",
+      "fold": 4,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_4/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 17,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.10720443298273227,
+      "test/pseudo_bulked_pcc_de": 0.9665719390472046,
+      "test/pseudo_bulked_delta_pcc_de": 0.8616324097102241,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 0,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_0/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 219,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.13472041273787277,
+      "test/pseudo_bulked_pcc_de": 0.9237122006499642,
+      "test/pseudo_bulked_delta_pcc_de": 0.5686345521480083,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 1,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_1/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 219,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.13922660712144214,
+      "test/pseudo_bulked_pcc_de": 0.9238662919010547,
+      "test/pseudo_bulked_delta_pcc_de": 0.5530644566473306,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 2,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_2/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 218,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.13078570262520411,
+      "test/pseudo_bulked_pcc_de": 0.9244886944202402,
+      "test/pseudo_bulked_delta_pcc_de": 0.629636185458949,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 3,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_3/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 218,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.11509998313604144,
+      "test/pseudo_bulked_pcc_de": 0.925997193975607,
+      "test/pseudo_bulked_delta_pcc_de": 0.5704426128759557,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "fold": 4,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_4/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 218,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.12308064864845861,
+      "test/pseudo_bulked_pcc_de": 0.9321095867191669,
+      "test/pseudo_bulked_delta_pcc_de": 0.5588774568990307,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 0,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_0/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 309,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.12257060599113999,
+      "test/pseudo_bulked_pcc_de": 0.7206869148257882,
+      "test/pseudo_bulked_delta_pcc_de": 0.6582867322217446,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 1,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_1/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 309,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.11657566180479831,
+      "test/pseudo_bulked_pcc_de": 0.7723760789671769,
+      "test/pseudo_bulked_delta_pcc_de": 0.6495566348126129,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 2,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_2/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 309,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.12302337397243315,
+      "test/pseudo_bulked_pcc_de": 0.7344251815836299,
+      "test/pseudo_bulked_delta_pcc_de": 0.6693060244517685,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 3,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_3/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 308,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.12079639705774894,
+      "test/pseudo_bulked_pcc_de": 0.7137887582977915,
+      "test/pseudo_bulked_delta_pcc_de": 0.6503680810819511,
+      "de_metrics_status": "recomputed"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "fold": 4,
+      "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_4/sclambda_test_metrics.json",
+      "de_metrics_recomputed": true,
+      "test/n_de_scored_conditions": 308,
+      "test/de_gene_count": 20,
+      "test/de_mse": 0.10979783622296255,
+      "test/pseudo_bulked_pcc_de": 0.72559053508381,
+      "test/pseudo_bulked_delta_pcc_de": 0.6994211219677624,
+      "de_metrics_status": "recomputed"
+    }
+  ],
+  "dataset_summaries": [
+    {
+      "dataset": "adamson",
+      "num_folds": 5,
+      "num_recomputed_folds": 5,
+      "test/de_mse_mean": 0.13671379707125167,
+      "test/pseudo_bulked_pcc_de_mean": 0.9582479280950116,
+      "test/pseudo_bulked_delta_pcc_de_mean": 0.8468044462673252
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "num_folds": 5,
+      "num_recomputed_folds": 5,
+      "test/de_mse_mean": 0.12858267085380382,
+      "test/pseudo_bulked_pcc_de_mean": 0.9260347935332066,
+      "test/pseudo_bulked_delta_pcc_de_mean": 0.5761310528058549
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "num_folds": 5,
+      "num_recomputed_folds": 5,
+      "test/de_mse_mean": 0.11855277500981659,
+      "test/pseudo_bulked_pcc_de_mean": 0.7333734937516393,
+      "test/pseudo_bulked_delta_pcc_de_mean": 0.6653877189071679
+    }
+  ]
+}

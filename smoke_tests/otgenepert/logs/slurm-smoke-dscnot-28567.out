@@ -1,0 +1,19 @@
++ SC=/scratch/saigum_code
++ OUT=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out
++ export OMP_NUM_THREADS=4 MKL_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4
++ OMP_NUM_THREADS=4
++ MKL_NUM_THREADS=4
++ OPENBLAS_NUM_THREADS=4
+++ hostname
++ echo 'CUDA_VISIBLE_DEVICES=0 host=gnode074'
+CUDA_VISIBLE_DEVICES=0 host=gnode074
++ nvidia-smi -L
+GPU 0: NVIDIA GeForce RTX 2080 Ti (UUID: GPU-a6aa6943-3f9d-a513-8bde-a817d085ec64)
++ '[' '!' -f /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/infer/otgenepert/adamson/fold_0/deg_mean_based_v2.json ']'
++ rm -rf /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/main_train /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/infer
++ sed 's#^export CUDA_VISIBLE_DEVICES=0 #export CUDA_VISIBLE_DEVICES=0 #; s#OMP_NUM_THREADS=8 MKL_NUM_THREADS=8#OMP_NUM_THREADS=4 MKL_NUM_THREADS=4#' /scratch/saigum_code/smoke_tests/otgenepert/run.sh
++ bash /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/run_slurm.sh
++ '[' '!' -f /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/infer/c0ta/adamson/fold_0/deg_mean_based.json ']'
++ '[' '!' -f /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/entmax/train/fold_0/ot_gene_pert_metrics.json ']'
++ echo ALL_DONE
+ALL_DONE

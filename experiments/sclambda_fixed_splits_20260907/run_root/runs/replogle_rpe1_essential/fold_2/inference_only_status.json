@@ -1,0 +1,30 @@
+{
+  "started_at": "2026-09-08T17:27:33+0530",
+  "evaluator": "lowmem",
+  "command": [
+    "/home2/saigum/envs/gts/bin/python",
+    "/scratch/saigum/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py",
+    "--sclambda-root",
+    "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907",
+    "--dataset",
+    "replogle_rpe1_essential",
+    "--fold",
+    "2",
+    "--output-root",
+    "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation",
+    "--gpu-id",
+    "0",
+    "--prediction-batch-size",
+    "64",
+    "--prediction-control-cells",
+    "0",
+    "--deg-control-cells",
+    "1024",
+    "--distribution-sample-size",
+    "0"
+  ],
+  "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_2/model/ckpt.pth",
+  "status": "completed",
+  "returncode": 0,
+  "finished_at": "2026-09-08T23:03:03+0530"
+}

@@ -1,0 +1,52 @@
+{
+  "dataset": "adamson",
+  "fold": 1,
+  "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_retrieval_prior_ablations/od_rsr_canonical_fivefold/splits/adamson/fold_1.json",
+  "split_sha256": "23cbf527711f47d516dedcbaf249d1056667f598ed299c79561fd8cee9db0492",
+  "prediction_source": "/scratch/saigum/perturbation-model-reproducibility-20260807.zip!txpert/otgenepert_metrics_eval_20260711/predictions/adamson/fold_1/test_results.pkl",
+  "prediction_output_shape": [
+    8399,
+    5060
+  ],
+  "feature_space": {
+    "source_n_vars": 5060,
+    "evaluated_n_vars": 5060,
+    "prediction_n_vars": 5060,
+    "qc_filtered": false
+  },
+  "n_test_cells_including_control": 33168,
+  "n_control_cells": 24263,
+  "n_heldout_test_conditions": 17,
+  "n_test_conditions_present": 17,
+  "n_predicted_conditions": 16,
+  "n_matched_predicted_conditions": 16,
+  "n_conditions_with_de_mapping": 16,
+  "resolved_de_genes_per_predicted_condition": {
+    "ASCC3+ctrl": 20,
+    "CAD+ctrl": 20,
+    "DERL2+ctrl": 20,
+    "EIF2B3+ctrl": 20,
+    "GBF1+ctrl": 20,
+    "MRPL39+ctrl": 20,
+    "PPWD1+ctrl": 20,
+    "PTDSS1+ctrl": 20,
+    "SCYL1+ctrl": 20,
+    "SLC35B1+ctrl": 20,
+    "SLC39A7+ctrl": 20,
+    "SRP68+ctrl": 20,
+    "TARS+ctrl": 20,
+    "TMED10+ctrl": 20,
+    "TMED2+ctrl": 20,
+    "TTI1+ctrl": 20
+  },
+  "missing_predictions": [
+    "SRPR+ctrl"
+  ],
+  "unmatched_predictions": [],
+  "missing_test_conditions": [],
+  "cell_count_mismatches": [],
+  "pvalue_reference_size": 2048,
+  "pvalue_method": "deterministic_common_reference_sample",
+  "pcc_equals_pcc_de": false,
+  "delta_pcc_equals_delta_pcc_de": false
+}

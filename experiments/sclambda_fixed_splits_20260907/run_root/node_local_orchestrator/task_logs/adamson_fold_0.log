@@ -1,0 +1,59 @@
+Starting training: /home2/saigum/envs/gts/bin/python /scratch/saigum/scLAMBDA/scripts/run_sclambda_fixed_split.py --dataset adamson --fold 0 --data-path /scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad --split-path /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_0.json --gene-embeddings /scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth --output-dir /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0
+Warning: zero-filling 3 missing gene embeddings (dimension=1000), e.g. ['ATP5B', 'SLMO2', 'SRPR']
+Computing 1000-dimentisonal perturbation embeddings for 68603 cells...
+  0%|          | 0/87 [00:00<?, ?it/s]  7%|▋         | 6/87 [00:00<00:01, 58.86it/s] 17%|█▋        | 15/87 [00:00<00:01, 70.74it/s] 26%|██▋       | 23/87 [00:00<00:00, 71.90it/s] 36%|███▌      | 31/87 [00:00<00:00, 69.49it/s] 44%|████▎     | 38/87 [00:00<00:00, 60.96it/s] 53%|█████▎    | 46/87 [00:00<00:00, 66.14it/s] 63%|██████▎   | 55/87 [00:00<00:00, 68.86it/s] 72%|███████▏  | 63/87 [00:00<00:00, 69.94it/s] 82%|████████▏ | 71/87 [00:01<00:00, 72.53it/s] 91%|█████████ | 79/87 [00:01<00:00, 73.97it/s]100%|██████████| 87/87 [00:01<00:00, 46.98it/s]100%|██████████| 87/87 [00:01<00:00, 60.38it/s]
+Spliting data...
+  0%|          | 0/50 [00:00<?, ?it/s]  2%|▏         | 1/50 [00:36<30:12, 36.99s/it]  4%|▍         | 2/50 [01:07<26:32, 33.17s/it]  6%|▌         | 3/50 [01:37<24:58, 31.88s/it]  8%|▊         | 4/50 [02:08<23:57, 31.25s/it] 10%|█         | 5/50 [02:38<23:06, 30.81s/it] 12%|█▏        | 6/50 [03:07<22:18, 30.42s/it] 14%|█▍        | 7/50 [03:37<21:37, 30.17s/it] 16%|█▌        | 8/50 [04:07<21:02, 30.07s/it] 18%|█▊        | 9/50 [04:37<20:31, 30.03s/it]	Epoch 10 complete! 	 Loss:  186.53652954101562
+Validation correlation delta 0.87831
+ 20%|██        | 10/50 [05:10<20:37, 30.94s/it] 22%|██▏       | 11/50 [05:38<19:36, 30.15s/it] 24%|██▍       | 12/50 [06:08<19:06, 30.17s/it] 26%|██▌       | 13/50 [06:39<18:37, 30.20s/it] 28%|██▊       | 14/50 [07:09<18:12, 30.34s/it] 30%|███       | 15/50 [07:40<17:43, 30.38s/it] 32%|███▏      | 16/50 [08:10<17:13, 30.40s/it] 34%|███▍      | 17/50 [08:40<16:41, 30.34s/it] 36%|███▌      | 18/50 [09:11<16:11, 30.37s/it] 38%|███▊      | 19/50 [09:41<15:42, 30.39s/it]	Epoch 20 complete! 	 Loss:  216.4896697998047
+Validation correlation delta 0.86800
+ 40%|████      | 20/50 [10:15<15:41, 31.37s/it] 42%|████▏     | 21/50 [10:45<15:01, 31.08s/it] 44%|████▍     | 22/50 [11:15<14:21, 30.77s/it] 46%|████▌     | 23/50 [11:46<13:47, 30.67s/it] 48%|████▊     | 24/50 [12:16<13:15, 30.58s/it] 50%|█████     | 25/50 [12:47<12:43, 30.55s/it] 52%|█████▏    | 26/50 [13:17<12:13, 30.56s/it] 54%|█████▍    | 27/50 [13:48<11:42, 30.56s/it] 56%|█████▌    | 28/50 [14:18<11:12, 30.56s/it] 58%|█████▊    | 29/50 [14:49<10:41, 30.55s/it]	Epoch 30 complete! 	 Loss:  197.04257202148438
+Validation correlation delta 0.86202
+ 60%|██████    | 30/50 [15:22<10:27, 31.39s/it] 62%|██████▏   | 31/50 [15:53<09:51, 31.12s/it] 64%|██████▍   | 32/50 [16:23<09:14, 30.82s/it] 66%|██████▌   | 33/50 [16:53<08:42, 30.74s/it] 68%|██████▊   | 34/50 [17:24<08:10, 30.68s/it] 70%|███████   | 35/50 [17:54<07:39, 30.63s/it] 72%|███████▏  | 36/50 [18:25<07:08, 30.59s/it] 74%|███████▍  | 37/50 [18:55<06:37, 30.57s/it] 76%|███████▌  | 38/50 [19:26<06:06, 30.55s/it] 78%|███████▊  | 39/50 [19:56<05:35, 30.54s/it]	Epoch 40 complete! 	 Loss:  191.76881408691406
+Validation correlation delta 0.86171
+ 80%|████████  | 40/50 [20:30<05:15, 31.55s/it] 82%|████████▏ | 41/50 [21:01<04:40, 31.17s/it] 84%|████████▍ | 42/50 [21:30<04:06, 30.76s/it] 86%|████████▌ | 43/50 [22:01<03:34, 30.58s/it] 88%|████████▊ | 44/50 [22:31<03:03, 30.53s/it] 90%|█████████ | 45/50 [23:01<02:32, 30.50s/it] 92%|█████████▏| 46/50 [23:32<02:01, 30.48s/it] 94%|█████████▍| 47/50 [24:02<01:31, 30.46s/it] 96%|█████████▌| 48/50 [24:33<01:00, 30.45s/it] 98%|█████████▊| 49/50 [25:03<00:30, 30.38s/it]	Epoch 50 complete! 	 Loss:  202.5629119873047
+Validation correlation delta 0.87393
+100%|██████████| 50/50 [25:35<00:00, 30.92s/it]100%|██████████| 50/50 [25:35<00:00, 30.71s/it]
+Finish training.
+Finished scLAMBDA adamson fold 0: /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0/model/ckpt.pth
+Starting best-effort inference: /home2/saigum/envs/gts/bin/python /scratch/saigum/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test.py --sclambda-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907 --dataset adamson --fold 0 --output-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation --batch-size 256
+Computing 1000-dimentisonal perturbation embeddings for 68603 cells...
+  0%|          | 0/87 [00:00<?, ?it/s]  8%|▊         | 7/87 [00:00<00:01, 66.86it/s] 17%|█▋        | 15/87 [00:00<00:01, 70.34it/s] 26%|██▋       | 23/87 [00:00<00:00, 72.28it/s] 36%|███▌      | 31/87 [00:00<00:00, 67.34it/s] 44%|████▎     | 38/87 [00:00<00:00, 58.22it/s] 53%|█████▎    | 46/87 [00:00<00:00, 63.75it/s] 63%|██████▎   | 55/87 [00:00<00:00, 67.25it/s] 71%|███████▏  | 62/87 [00:00<00:00, 66.26it/s] 79%|███████▉  | 69/87 [00:01<00:00, 66.90it/s] 87%|████████▋ | 76/87 [00:01<00:00, 66.97it/s] 98%|█████████▊| 85/87 [00:01<00:00, 70.48it/s]100%|██████████| 87/87 [00:02<00:00, 33.63it/s]
+Spliting data...
+{
+  "dataset": "adamson",
+  "model": "sclambda",
+  "fold": 0,
+  "test/mse": 0.007027972502530449,
+  "test/de_mse": 0.0,
+  "test/avg_pvalue": 0.9915411971319137,
+  "test/pseudo_bulked_pcc": 0.9883341590563456,
+  "test/pseudo_bulked_pcc_de": 0.0,
+  "test/pseudo_bulked_delta_pcc": 0.6897547907299466,
+  "test/pseudo_bulked_delta_pcc_de": 0.0,
+  "test/signflip_percentage": 0.3172595451275508,
+  "test/singflip_percentage_de": 0.0,
+  "test/wass2_dist": 23.05973558791033,
+  "test/emd_dist": 22.792077207847356,
+  "test/sinkhorn_dist": 51880.16135293606,
+  "test/sliced_wasserstein_dist": 0.24599703152974448,
+  "test/mmd": 0.02092020772397518,
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.0,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 0.0,
+  "test/deg_predicted_count": 0.0,
+  "test/deg_scored_conditions": 0,
+  "test/n_test_conditions": 18,
+  "test/n_test_cells": 8530,
+  "test/n_control_cells": 24263,
+  "test/n_de_conditions": 86,
+  "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0/model/ckpt.pth",
+  "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+  "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_0.json",
+  "missing_embedding_count": 3
+}
+Inference completed for adamson fold 0.

@@ -1,0 +1,5 @@
+/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_0.yaml
+/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_1.yaml
+/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_2.yaml
+/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_3.yaml
+/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_4.yaml

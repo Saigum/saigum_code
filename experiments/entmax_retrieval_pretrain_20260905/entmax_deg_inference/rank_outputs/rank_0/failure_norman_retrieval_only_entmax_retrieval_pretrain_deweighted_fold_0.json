@@ -1,0 +1,12 @@
+{
+  "task": {
+    "dataset": "norman",
+    "variant": "retrieval_only_entmax_retrieval_pretrain_deweighted",
+    "fold": 0,
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/generated_configs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0.yaml",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+    "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_deweighted_all_folds/runs/norman/retrieval_only_entmax_retrieval_pretrain_deweighted/fold_0/ot_gene_pert_model.pth"
+  },
+  "error": "AcceleratorError('CUDA error: device-side assert triggered\\nCUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.\\nFor debugging consider passing CUDA_LAUNCH_BLOCKING=1\\nCompile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.\\n')",
+  "rank": 0
+}

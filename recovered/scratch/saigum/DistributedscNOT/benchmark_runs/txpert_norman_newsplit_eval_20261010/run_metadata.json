@@ -1,0 +1,14 @@
+{
+ "task": "TxPert Norman NEW split (norman/fold_k.json, ctrl+X naming, 105 single genes) - inference only, no training",
+ "date": "2026-10-10", "node": "gnode071", "cuda_visible_devices": "2",
+ "checkpoints": "/scratch/saigum/txpert_norman_newsplit_checkpoints/fold_k/last.ckpt (byte-identical to epoch=*.ckpt = ModelCheckpoint best_model_path, monitor val_pearson_delta max, all 5 folds)",
+ "txpert_code": "copy of /scratch/saigum/DistributedscNOT/TxPert (main.py, gspp, configs; identical to training code /scratch/saigum_2/source/DistributedscNOT/TxPert) in txpert_src/; data -> /scratch/saigum_2/source/DistributedscNOT/TxPert/data",
+ "predict_configs": "configs/fold_k.yaml = /scratch/saigum_2/prior_run_artifacts/txpert/norman_true_single_gene_20260923/generated_configs/norman/gat/fold_k.yaml with mode=predict",
+ "txpert_cache_h5ad": "/scratch/saigum_2/source/DistributedscNOT/TxPert/cache/distributed_fixed_splits/norman/de_adata_test.h5ad (ctrl + 105 singles, built from /scratch/saigum_2/inputs/norman_original.h5ad)",
+ "split_pkls": "txpert_src/cache/fixed_splits/norman/fold_k/splits/train_test_split.pkl built from /scratch/saigum/DistributedscNOT/norman/fold_k.json (equal to training-cache pkls)",
+ "scoring_primary": "score_with_orientation_fallback.py --de-key-preference exact -> runs/norman/txpert/fold_k/ot_gene_pert_metrics.json, summary_metrics.csv",
+ "scoring_sensitivity": "score_with_orientation_fallback.py --de-key-preference xctrl -> sensitivity_de_xctrl_pref/",
+ "deg_mean_primary": "deg_mean_scoring.py -> pred_means/fold_k.npz, deg_mean/fold_k/metrics.json, deg_mean/summary.json (truth from norman_xctrl_relabelled.h5ad, X+ctrl key wins)",
+ "deg_lowmem_secondary": "lowmem/fold_k/metrics.json",
+ "unpredictable_genes": "RHOXF2BB (fold1), KIAA1804 (fold2), IER5L (fold4) are not in TxPert gears_gene_set.csv and are filtered by the TxPert datamodule; they are unscored"
+}

@@ -1,0 +1,24 @@
+{
+  "dataset": "norman",
+  "fold": 4,
+  "data_path": "/scratch/saigum/runs/norman_single_gene_20261005/norman_single_gene_only.h5ad",
+  "split_path": "/scratch/saigum/runs/norman_single_gene_20261005/sclambda/splits/norman/fold_4.json",
+  "gene_embeddings": "/scratch/saigum/inputs/hig2vec_human_1000dim.pth",
+  "seed": 1,
+  "epochs": 50,
+  "batch_size": 64,
+  "latent_dim": 30,
+  "hidden_dim": 512,
+  "lambda_mi": 200.0,
+  "retrieval": false,
+  "retrieval_top_k": 5,
+  "retrieval_temperature": 0.1,
+  "multi_gene": true,
+  "n_cells": 55760,
+  "n_genes": 5045,
+  "split_cell_counts": {
+    "train": 41872,
+    "val": 3479,
+    "test": 10409
+  }
+}

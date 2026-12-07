@@ -1,0 +1,53 @@
+{
+  "dataset": "adamson",
+  "fold": 0,
+  "split_path": "/scratch/saigum_code/data/splits/adamson/fold_0.json",
+  "split_sha256": "e5a54a76764fe6f63059a74cc2ce9099a2116fdb70d94b675b0a3400cfea9ec3",
+  "prediction_source": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/txpert/eval_table/predictions/adamson/fold_0/test_results.pkl",
+  "prediction_output_shape": [
+    7353,
+    5060
+  ],
+  "feature_space": {
+    "source_n_vars": 5060,
+    "evaluated_n_vars": 5060,
+    "prediction_n_vars": 5060,
+    "qc_filtered": false
+  },
+  "n_test_cells_including_control": 32793,
+  "n_control_cells": 24263,
+  "n_heldout_test_conditions": 18,
+  "n_test_conditions_present": 18,
+  "n_predicted_conditions": 16,
+  "n_matched_predicted_conditions": 16,
+  "n_conditions_with_de_mapping": 16,
+  "resolved_de_genes_per_predicted_condition": {
+    "ARHGAP22+ctrl": 20,
+    "CARS+ctrl": 20,
+    "CCND3+ctrl": 20,
+    "DAD1+ctrl": 20,
+    "DDOST+ctrl": 20,
+    "EIF2S1+ctrl": 20,
+    "FECH+ctrl": 20,
+    "HARS+ctrl": 20,
+    "HSPA9+ctrl": 20,
+    "MRGBP+ctrl": 20,
+    "MTHFD1+ctrl": 20,
+    "OST4+ctrl": 20,
+    "SARS+ctrl": 20,
+    "SEC61B+ctrl": 20,
+    "SEC61G+ctrl": 20,
+    "ZNF326+ctrl": 20
+  },
+  "missing_predictions": [
+    "SLMO2+ctrl",
+    "TIMM23+ctrl"
+  ],
+  "unmatched_predictions": [],
+  "missing_test_conditions": [],
+  "cell_count_mismatches": [],
+  "pvalue_reference_size": 2048,
+  "pvalue_method": "deterministic_common_reference_sample",
+  "pcc_equals_pcc_de": false,
+  "delta_pcc_equals_delta_pcc_de": false
+}

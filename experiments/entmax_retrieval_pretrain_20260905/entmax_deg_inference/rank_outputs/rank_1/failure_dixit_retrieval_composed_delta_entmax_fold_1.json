@@ -1,0 +1,12 @@
+{
+  "task": {
+    "dataset": "dixit",
+    "variant": "retrieval_composed_delta_entmax",
+    "fold": 1,
+    "config_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/generated_configs/dixit/retrieval_composed_delta_entmax/fold_1.yaml",
+    "split_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/dixit/fold_1.json",
+    "checkpoint_path": "/scratch/saigum/DistributedscNOT/benchmark_runs/entmax_retrieval_five_datasets/entmax_composed_delta_v1/runs/dixit/retrieval_composed_delta_entmax/fold_1/ot_gene_pert_model.pth"
+  },
+  "error": "ValueError(\"No precomputed DE labels for test condition 'CEP55+ctrl' ('K562_CEP55+ctrl_1+1')\")",
+  "rank": 1
+}

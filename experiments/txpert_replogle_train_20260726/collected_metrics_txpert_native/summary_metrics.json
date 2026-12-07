@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "replogle_k562_essential",
+    "model": "gat",
+    "num_completed_folds": 5,
+    "test_pearson_delta_mean": 0.5435725569725036,
+    "test_pearson_delta_std": 0.012351045537963318,
+    "test_fast_retrieval_mean": 0.7589101552963257,
+    "test_fast_retrieval_std": 0.015437493612967887,
+    "val_pearson_delta_last_mean": 0.5290462434291839,
+    "val_pearson_delta_last_std": 0.036721972532920616,
+    "val_pearson_delta_best_mean": 0.5440370857715606,
+    "val_pearson_delta_best_std": 0.038403221290054655
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "num_completed_folds": 5,
+    "test_pearson_delta_mean": 0.6509434580802917,
+    "test_pearson_delta_std": 0.012888129177209077,
+    "test_fast_retrieval_mean": 0.5686655759811401,
+    "test_fast_retrieval_std": 0.01275778225552656,
+    "val_pearson_delta_last_mean": 0.6130303382873535,
+    "val_pearson_delta_last_std": 0.02230962630928316,
+    "val_pearson_delta_best_mean": 0.6385594606399536,
+    "val_pearson_delta_best_std": 0.012527884968978012
+  }
+]

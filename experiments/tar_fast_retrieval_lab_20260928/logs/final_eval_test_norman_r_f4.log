@@ -1,0 +1,42 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Original shape: (91205, 5045)
+Shape after filtering: (90519, 4532)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 7264, Perturbed: 10109
+Avg Wasserstein-2 Distance: 17.2806
+Avg Exact EMD (euclidean): 17.0531
+Avg Sinkhorn OT: 7441.9232
+Avg Sliced Wasserstein: 0.0566
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0024
+Average PseudoBulked MSE on DE genes: 0.2178
+Average Sign Flip % (All Genes): 44.00%
+Average Sign Flip % (DE Genes):  32.50%
+Avg PCC (Mean-based / GEARS): 0.9933
+Avg PCC (Sum-based / Trad):   0.9915
+Avg PCC (Mean-based / DE):    0.9190
+Avg PCC (Sum-based / DE):     0.8601
+Avg Delta PCC (Mean-based / GEARS): 0.5096
+Avg Delta PCC (Sum-based / Trad):   0.3699
+Avg Delta PCC (Mean-based / DE):    0.6315
+Avg Delta PCC (Sum-based / DE):     0.4745
+RESULT tar_base add test norman 4 {"test/mse": 0.00243, "test/de_mse": 0.21777, "test/pseudo_bulked_pcc": 0.99328, "test/pseudo_bulked_pcc_de": 0.91901, "test/pseudo_bulked_delta_pcc": 0.50961, "test/pseudo_bulked_delta_pcc_de": 0.63152, "test/signflip_percentage": 0.44, "test/singflip_percentage_de": 0.325, "test/wass2_dist": 17.28057, "test/emd_dist": 17.05312, "test/sinkhorn_dist": 7441.92315, "test/sliced_wasserstein_dist": 0.05664, "test/mmd": 0.0, "test/n_scored_conditions": 20, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 13.9486
+Avg Exact EMD (euclidean): 13.7255
+Avg Sinkhorn OT: 7179.0766
+Avg Sliced Wasserstein: 0.1558
+Avg MMD: 0.0041
+Average PseudoBulked MSE: 0.0023
+Average PseudoBulked MSE on DE genes: 0.2159
+Average Sign Flip % (All Genes): 44.27%
+Average Sign Flip % (DE Genes):  33.50%
+Avg PCC (Mean-based / GEARS): 0.9935
+Avg PCC (Sum-based / Trad):   0.9924
+Avg PCC (Mean-based / DE):    0.9191
+Avg PCC (Sum-based / DE):     0.8603
+Avg Delta PCC (Mean-based / GEARS): 0.5252
+Avg Delta PCC (Sum-based / Trad):   0.4071
+Avg Delta PCC (Mean-based / DE):    0.6314
+Avg Delta PCC (Sum-based / DE):     0.4976
+RESULT tar_base shrink0.3 test norman 4 {"test/mse": 0.00234, "test/de_mse": 0.21594, "test/pseudo_bulked_pcc": 0.99351, "test/pseudo_bulked_pcc_de": 0.91912, "test/pseudo_bulked_delta_pcc": 0.5252, "test/pseudo_bulked_delta_pcc_de": 0.63139, "test/signflip_percentage": 0.44266, "test/singflip_percentage_de": 0.335, "test/wass2_dist": 13.9486, "test/emd_dist": 13.72551, "test/sinkhorn_dist": 7179.07664, "test/sliced_wasserstein_dist": 0.15577, "test/mmd": 0.00408, "test/n_scored_conditions": 20, "test/n_missing_predictions": 0}

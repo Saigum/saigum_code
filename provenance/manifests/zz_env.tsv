@@ -1,0 +1,4 @@
+src_path	dest_relpath	kind	note
+/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/env/gts_pip_freeze.txt	env/gts_pip_freeze.txt	doc	uv pip freeze of /home2/saigum/envs/gts (2026-10-19)
+/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/env/python_version.txt	env/python_version.txt	doc	interpreter version
+/home2/saigum/envs/reqs.txt	env/reqs.txt	doc	~/envs/reqs.txt

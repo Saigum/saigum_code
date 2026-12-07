@@ -1,0 +1,924 @@
+Running inference only: /home2/saigum/envs/gts/bin/python /scratch/saigum/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py --sclambda-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907 --dataset replogle_k562_essential --fold 4 --output-root /scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation --gpu-id 0 --prediction-batch-size 64 --prediction-control-cells 0 --deg-control-cells 1024 --distribution-sample-size 0
+[lowmem] replogle_k562_essential fold 4: AHCTF1 (1/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([161, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([161, 5000]).
+[lowmem] replogle_k562_essential fold 4: ANAPC4 (2/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([59, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([59, 5000]).
+[lowmem] replogle_k562_essential fold 4: ARCN1 (3/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([214, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([214, 5000]).
+[lowmem] replogle_k562_essential fold 4: ARGLU1 (4/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([442, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([442, 5000]).
+[lowmem] replogle_k562_essential fold 4: ARIH1 (5/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([57, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([57, 5000]).
+[lowmem] replogle_k562_essential fold 4: ARPC4 (6/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([188, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([188, 5000]).
+[lowmem] replogle_k562_essential fold 4: ATP6AP1 (7/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([114, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([114, 5000]).
+[lowmem] replogle_k562_essential fold 4: ATP6V1B2 (8/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([406, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([406, 5000]).
+[lowmem] replogle_k562_essential fold 4: BCAS2 (9/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+[lowmem] replogle_k562_essential fold 4: BGLAP (10/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([236, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([236, 5000]).
+[lowmem] replogle_k562_essential fold 4: C7orf26 (11/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+[lowmem] replogle_k562_essential fold 4: CACTIN (12/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([55, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([55, 5000]).
+[lowmem] replogle_k562_essential fold 4: CCNK (13/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([211, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([211, 5000]).
+[lowmem] replogle_k562_essential fold 4: CCT6A (14/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([96, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([96, 5000]).
+[lowmem] replogle_k562_essential fold 4: CDC27 (15/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([245, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([245, 5000]).
+[lowmem] replogle_k562_essential fold 4: CDC73 (16/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+[lowmem] replogle_k562_essential fold 4: CDK9 (17/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([134, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([134, 5000]).
+[lowmem] replogle_k562_essential fold 4: CEBPZ (18/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([89, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([89, 5000]).
+[lowmem] replogle_k562_essential fold 4: CENPK (19/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([93, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([93, 5000]).
+[lowmem] replogle_k562_essential fold 4: CHAF1B (20/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([82, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([82, 5000]).
+[lowmem] replogle_k562_essential fold 4: CHCHD4 (21/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([132, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([132, 5000]).
+[lowmem] replogle_k562_essential fold 4: CHERP (22/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([54, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([54, 5000]).
+[lowmem] replogle_k562_essential fold 4: CHMP1A (23/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([71, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([71, 5000]).
+[lowmem] replogle_k562_essential fold 4: CMTR1 (24/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([138, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([138, 5000]).
+[lowmem] replogle_k562_essential fold 4: CNIH4 (25/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([65, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([65, 5000]).
+[lowmem] replogle_k562_essential fold 4: COG2 (26/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([332, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([332, 5000]).
+[lowmem] replogle_k562_essential fold 4: COPB1 (27/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([56, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([56, 5000]).
+[lowmem] replogle_k562_essential fold 4: COPS4 (28/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([253, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([253, 5000]).
+[lowmem] replogle_k562_essential fold 4: COPS6 (29/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([222, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([222, 5000]).
+[lowmem] replogle_k562_essential fold 4: COX17 (30/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+[lowmem] replogle_k562_essential fold 4: COX7C (31/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([154, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([154, 5000]).
+[lowmem] replogle_k562_essential fold 4: CPSF1 (32/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+[lowmem] replogle_k562_essential fold 4: CSTF3 (33/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([59, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([59, 5000]).
+[lowmem] replogle_k562_essential fold 4: CWF19L2 (34/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([187, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([187, 5000]).
+[lowmem] replogle_k562_essential fold 4: CXXC1 (35/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+[lowmem] replogle_k562_essential fold 4: DAD1 (36/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([72, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([72, 5000]).
+[lowmem] replogle_k562_essential fold 4: DAP3 (37/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([141, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([141, 5000]).
+[lowmem] replogle_k562_essential fold 4: DDX46 (38/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+[lowmem] replogle_k562_essential fold 4: DDX5 (39/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([134, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([134, 5000]).
+[lowmem] replogle_k562_essential fold 4: DDX56 (40/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([144, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([144, 5000]).
+[lowmem] replogle_k562_essential fold 4: DHODH (41/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([207, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([207, 5000]).
+[lowmem] replogle_k562_essential fold 4: DHX16 (42/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([305, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([305, 5000]).
+[lowmem] replogle_k562_essential fold 4: DHX36 (43/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([248, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([248, 5000]).
+[lowmem] replogle_k562_essential fold 4: DNMT1 (44/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([146, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([146, 5000]).
+[lowmem] replogle_k562_essential fold 4: DPH2 (45/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([161, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([161, 5000]).
+[lowmem] replogle_k562_essential fold 4: DRAP1 (46/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([184, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([184, 5000]).
+[lowmem] replogle_k562_essential fold 4: DUT (47/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([47, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([47, 5000]).
+[lowmem] replogle_k562_essential fold 4: DYNC1I2 (48/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([239, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([239, 5000]).
+[lowmem] replogle_k562_essential fold 4: EEF2 (49/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([192, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([192, 5000]).
+[lowmem] replogle_k562_essential fold 4: EIF2S3 (50/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+[lowmem] replogle_k562_essential fold 4: EIF3B (51/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([25, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([25, 5000]).
+[lowmem] replogle_k562_essential fold 4: ELP3 (52/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([117, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([117, 5000]).
+[lowmem] replogle_k562_essential fold 4: ERCC2 (53/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([116, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([116, 5000]).
+[lowmem] replogle_k562_essential fold 4: EXOSC3 (54/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([44, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([44, 5000]).
+[lowmem] replogle_k562_essential fold 4: EXOSC4 (55/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([89, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([89, 5000]).
+[lowmem] replogle_k562_essential fold 4: EXOSC7 (56/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+[lowmem] replogle_k562_essential fold 4: FAU (57/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([30, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([30, 5000]).
+[lowmem] replogle_k562_essential fold 4: FNTA (58/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([69, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([69, 5000]).
+[lowmem] replogle_k562_essential fold 4: FTSJ3 (59/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([153, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([153, 5000]).
+[lowmem] replogle_k562_essential fold 4: GAB2 (60/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([637, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([637, 5000]).
+[lowmem] replogle_k562_essential fold 4: GARS (61/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+[lowmem] replogle_k562_essential fold 4: GEMIN5 (62/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([128, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([128, 5000]).
+[lowmem] replogle_k562_essential fold 4: GINS4 (63/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([58, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([58, 5000]).
+[lowmem] replogle_k562_essential fold 4: GLE1 (64/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([54, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([54, 5000]).
+[lowmem] replogle_k562_essential fold 4: GNL3L (65/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([66, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([66, 5000]).
+[lowmem] replogle_k562_essential fold 4: GOLT1B (66/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([269, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([269, 5000]).
+[lowmem] replogle_k562_essential fold 4: GPN3 (67/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([250, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([250, 5000]).
+[lowmem] replogle_k562_essential fold 4: GTF2E1 (68/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([176, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([176, 5000]).
+[lowmem] replogle_k562_essential fold 4: GTF2F2 (69/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+[lowmem] replogle_k562_essential fold 4: HARS2 (70/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([62, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([62, 5000]).
+[lowmem] replogle_k562_essential fold 4: HMGCS1 (71/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([216, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([216, 5000]).
+[lowmem] replogle_k562_essential fold 4: HNRNPC (72/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([273, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([273, 5000]).
+[lowmem] replogle_k562_essential fold 4: HNRNPL (73/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([55, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([55, 5000]).
+[lowmem] replogle_k562_essential fold 4: HNRNPU (74/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([74, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([74, 5000]).
+[lowmem] replogle_k562_essential fold 4: HSPE1 (75/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([27, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([27, 5000]).
+[lowmem] replogle_k562_essential fold 4: INTS1 (76/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([183, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([183, 5000]).
+[lowmem] replogle_k562_essential fold 4: KCTD10 (77/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+[lowmem] replogle_k562_essential fold 4: KIN (78/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([144, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([144, 5000]).
+[lowmem] replogle_k562_essential fold 4: KPNB1 (79/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([218, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([218, 5000]).
+[lowmem] replogle_k562_essential fold 4: KRR1 (80/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([398, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([398, 5000]).
+[lowmem] replogle_k562_essential fold 4: LAS1L (81/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+[lowmem] replogle_k562_essential fold 4: LRPPRC (82/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([98, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([98, 5000]).
+[lowmem] replogle_k562_essential fold 4: LSM10 (83/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([122, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([122, 5000]).
+[lowmem] replogle_k562_essential fold 4: LSM4 (84/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([71, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([71, 5000]).
+[lowmem] replogle_k562_essential fold 4: LSM5 (85/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+[lowmem] replogle_k562_essential fold 4: MAT2A (86/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([45, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([45, 5000]).
+[lowmem] replogle_k562_essential fold 4: MED10 (87/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([454, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([454, 5000]).
+[lowmem] replogle_k562_essential fold 4: MED11 (88/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([227, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([227, 5000]).
+[lowmem] replogle_k562_essential fold 4: MED31 (89/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([35, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([35, 5000]).
+[lowmem] replogle_k562_essential fold 4: METTL14 (90/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+[lowmem] replogle_k562_essential fold 4: MNAT1 (91/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([79, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([79, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL14 (92/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([193, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([193, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL16 (93/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([73, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([73, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL19 (94/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([177, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([177, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL22 (95/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL4 (96/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([109, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([109, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL49 (97/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([36, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([36, 5000]).
+[lowmem] replogle_k562_essential fold 4: MRPL55 (98/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([153, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([153, 5000]).
+[lowmem] replogle_k562_essential fold 4: MTPAP (99/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+[lowmem] replogle_k562_essential fold 4: NCL (100/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+[lowmem] replogle_k562_essential fold 4: NDUFA6 (101/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([151, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([151, 5000]).
+[lowmem] replogle_k562_essential fold 4: NDUFAB1 (102/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([143, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([143, 5000]).
+[lowmem] replogle_k562_essential fold 4: NDUFB8 (103/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([174, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([174, 5000]).
+[lowmem] replogle_k562_essential fold 4: NIFK (104/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([203, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([203, 5000]).
+[lowmem] replogle_k562_essential fold 4: NLE1 (105/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([396, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([396, 5000]).
+[lowmem] replogle_k562_essential fold 4: NOLC1 (106/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([106, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([106, 5000]).
+[lowmem] replogle_k562_essential fold 4: NOP58 (107/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([39, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([39, 5000]).
+[lowmem] replogle_k562_essential fold 4: NPLOC4 (108/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUDC (109/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUDCD3 (110/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUF2 (111/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([404, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([404, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUFIP1 (112/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([57, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([57, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUP160 (113/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([234, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([234, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUP54 (114/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([266, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([266, 5000]).
+[lowmem] replogle_k562_essential fold 4: NUP85 (115/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+[lowmem] replogle_k562_essential fold 4: PAF1 (116/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([229, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([229, 5000]).
+[lowmem] replogle_k562_essential fold 4: PDAP1 (117/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([46, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([46, 5000]).
+[lowmem] replogle_k562_essential fold 4: PET117 (118/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([80, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([80, 5000]).
+[lowmem] replogle_k562_essential fold 4: PFN1 (119/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([232, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([232, 5000]).
+[lowmem] replogle_k562_essential fold 4: PGPEP1 (120/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([51, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([51, 5000]).
+[lowmem] replogle_k562_essential fold 4: PHAX (121/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([304, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([304, 5000]).
+[lowmem] replogle_k562_essential fold 4: PHF5A (122/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+[lowmem] replogle_k562_essential fold 4: PIAS4 (123/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([173, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([173, 5000]).
+[lowmem] replogle_k562_essential fold 4: PKM (124/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([64, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([64, 5000]).
+[lowmem] replogle_k562_essential fold 4: PNN (125/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([65, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([65, 5000]).
+[lowmem] replogle_k562_essential fold 4: PNO1 (126/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([114, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([114, 5000]).
+[lowmem] replogle_k562_essential fold 4: POLA2 (127/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([212, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([212, 5000]).
+[lowmem] replogle_k562_essential fold 4: POLD1 (128/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([197, 5000]).
+[lowmem] replogle_k562_essential fold 4: POLR2C (129/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+[lowmem] replogle_k562_essential fold 4: POLR3F (130/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([156, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([156, 5000]).
+[lowmem] replogle_k562_essential fold 4: POP5 (131/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([50, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([50, 5000]).
+[lowmem] replogle_k562_essential fold 4: PPAN (132/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+[lowmem] replogle_k562_essential fold 4: PRPF3 (133/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+[lowmem] replogle_k562_essential fold 4: PSMB1 (134/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+[lowmem] replogle_k562_essential fold 4: PSMB3 (135/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([26, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([26, 5000]).
+[lowmem] replogle_k562_essential fold 4: PSMD1 (136/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+[lowmem] replogle_k562_essential fold 4: PSMD4 (137/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([285, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([285, 5000]).
+[lowmem] replogle_k562_essential fold 4: PTCD1 (138/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([246, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([246, 5000]).
+[lowmem] replogle_k562_essential fold 4: PUF60 (139/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([52, 5000]).
+[lowmem] replogle_k562_essential fold 4: QARS (140/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([376, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([376, 5000]).
+[lowmem] replogle_k562_essential fold 4: RAE1 (141/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([51, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([51, 5000]).
+[lowmem] replogle_k562_essential fold 4: RBM17 (142/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([50, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([50, 5000]).
+[lowmem] replogle_k562_essential fold 4: RBM4 (143/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([128, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([128, 5000]).
+[lowmem] replogle_k562_essential fold 4: RINT1 (144/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([143, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([143, 5000]).
+[lowmem] replogle_k562_essential fold 4: RIOK1 (145/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([290, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([290, 5000]).
+[lowmem] replogle_k562_essential fold 4: RNF113A (146/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([170, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([170, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPA3 (147/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL10A (148/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([186, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([186, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL11 (149/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([286, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([286, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL18 (150/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([214, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([214, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL26 (151/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([188, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([188, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL31 (152/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([251, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([251, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL35 (153/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([35, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([35, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL35A (154/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL36 (155/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([184, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([184, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL37A (156/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([275, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([275, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPL9 (157/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([167, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([167, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPP38 (158/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([49, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([49, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPS12 (159/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([401, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([401, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPS15A (160/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([243, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([243, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPS2 (161/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([48, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPS24 (162/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([204, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([204, 5000]).
+[lowmem] replogle_k562_essential fold 4: RPSA (163/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([169, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([169, 5000]).
+[lowmem] replogle_k562_essential fold 4: RRP12 (164/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([191, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([191, 5000]).
+[lowmem] replogle_k562_essential fold 4: RSL1D1 (165/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([132, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([132, 5000]).
+[lowmem] replogle_k562_essential fold 4: RSL24D1 (166/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([137, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([137, 5000]).
+[lowmem] replogle_k562_essential fold 4: RUVBL1 (167/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([171, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([171, 5000]).
+[lowmem] replogle_k562_essential fold 4: SAMM50 (168/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([94, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([94, 5000]).
+[lowmem] replogle_k562_essential fold 4: SARS2 (169/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([150, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([150, 5000]).
+[lowmem] replogle_k562_essential fold 4: SART1 (170/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([247, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([247, 5000]).
+[lowmem] replogle_k562_essential fold 4: SCAF1 (171/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+[lowmem] replogle_k562_essential fold 4: SEC61G (172/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([84, 5000]).
+[lowmem] replogle_k562_essential fold 4: SERBP1 (173/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([87, 5000]).
+[lowmem] replogle_k562_essential fold 4: SF3A1 (174/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([165, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([165, 5000]).
+[lowmem] replogle_k562_essential fold 4: SF3B4 (175/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([163, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([163, 5000]).
+[lowmem] replogle_k562_essential fold 4: SFSWAP (176/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+[lowmem] replogle_k562_essential fold 4: SLC39A9 (177/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([724, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([724, 5000]).
+[lowmem] replogle_k562_essential fold 4: SLC7A5 (178/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([344, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([344, 5000]).
+[lowmem] replogle_k562_essential fold 4: SLC7A6OS (179/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([36, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([36, 5000]).
+[lowmem] replogle_k562_essential fold 4: SMC2 (180/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([108, 5000]).
+[lowmem] replogle_k562_essential fold 4: SMC4 (181/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([169, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([169, 5000]).
+[lowmem] replogle_k562_essential fold 4: SMG5 (182/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([82, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([82, 5000]).
+[lowmem] replogle_k562_essential fold 4: SNRPD1 (183/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([112, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([112, 5000]).
+[lowmem] replogle_k562_essential fold 4: SNRPE (184/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([129, 5000]).
+[lowmem] replogle_k562_essential fold 4: SNRPF (185/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+[lowmem] replogle_k562_essential fold 4: SNRPG (186/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([327, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([327, 5000]).
+[lowmem] replogle_k562_essential fold 4: SPC24 (187/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([95, 5000]).
+[lowmem] replogle_k562_essential fold 4: SPCS3 (188/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+[lowmem] replogle_k562_essential fold 4: SRFBP1 (189/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([73, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([73, 5000]).
+[lowmem] replogle_k562_essential fold 4: SRP54 (190/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([75, 5000]).
+[lowmem] replogle_k562_essential fold 4: SRSF7 (191/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([99, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([99, 5000]).
+[lowmem] replogle_k562_essential fold 4: SS18L2 (192/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([130, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([130, 5000]).
+[lowmem] replogle_k562_essential fold 4: SUPT6H (193/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([256, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([256, 5000]).
+[lowmem] replogle_k562_essential fold 4: TAF5 (194/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([34, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([34, 5000]).
+[lowmem] replogle_k562_essential fold 4: TBL3 (195/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([70, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([70, 5000]).
+[lowmem] replogle_k562_essential fold 4: TCERG1 (196/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([93, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([93, 5000]).
+[lowmem] replogle_k562_essential fold 4: TCOF1 (197/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([86, 5000]).
+[lowmem] replogle_k562_essential fold 4: TFDP1 (198/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+[lowmem] replogle_k562_essential fold 4: TFIP11 (199/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([58, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([58, 5000]).
+[lowmem] replogle_k562_essential fold 4: THAP1 (200/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+[lowmem] replogle_k562_essential fold 4: THAP11 (201/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([60, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([60, 5000]).
+[lowmem] replogle_k562_essential fold 4: THOC2 (202/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([172, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([172, 5000]).
+[lowmem] replogle_k562_essential fold 4: THOC6 (203/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([115, 5000]).
+[lowmem] replogle_k562_essential fold 4: TRA2B (204/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([139, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([139, 5000]).
+[lowmem] replogle_k562_essential fold 4: TRPM7 (205/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([123, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([123, 5000]).
+[lowmem] replogle_k562_essential fold 4: UBQLN4 (206/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([145, 5000]).
+[lowmem] replogle_k562_essential fold 4: UQCRQ (207/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([148, 5000]).
+[lowmem] replogle_k562_essential fold 4: USPL1 (208/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([96, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([96, 5000]).
+[lowmem] replogle_k562_essential fold 4: VPS29 (209/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([146, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([146, 5000]).
+[lowmem] replogle_k562_essential fold 4: VPS35 (210/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([40, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([40, 5000]).
+[lowmem] replogle_k562_essential fold 4: WDHD1 (211/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([175, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([175, 5000]).
+[lowmem] replogle_k562_essential fold 4: WDR33 (212/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([79, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([79, 5000]).
+[lowmem] replogle_k562_essential fold 4: WDR43 (213/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([47, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([47, 5000]).
+[lowmem] replogle_k562_essential fold 4: WDTC1 (214/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([107, 5000]).
+[lowmem] replogle_k562_essential fold 4: XAB2 (215/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+[lowmem] replogle_k562_essential fold 4: ZBTB17 (216/218)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/ot/lp/_network_simplex.py:574: UserWarning: numItermax reached before optimality. Try to increase numItermax.
+  check_result(result_code)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([158, 5000]).
+[lowmem] replogle_k562_essential fold 4: ZCRB1 (217/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([141, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([141, 5000]).
+[lowmem] replogle_k562_essential fold 4: ZNF335 (218/218)
+Current run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+Engine run is terminating due to exception: x and y must be in the same shape, got torch.Size([10691, 5000]) != torch.Size([140, 5000]).
+{
+  "dataset": "replogle_k562_essential",
+  "model": "sclambda",
+  "fold": 4,
+  "test/n_test_conditions": 218,
+  "test/n_test_cells": 32433,
+  "test/n_control_cells": 10691,
+  "test/prediction_control_cells": 10691,
+  "test/deg_control_cells": 1024,
+  "test/pvalue_skipped": true,
+  "test/distribution_metrics_approximate": false,
+  "test/distribution_sample_size": 0,
+  "test/distribution_only": false,
+  "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_4/model/ckpt.pth",
+  "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+  "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_4.json",
+  "missing_embedding_count": 7,
+  "test/mse": 0.0050403139088836865,
+  "test/de_mse": 0.0,
+  "test/pseudo_bulked_pcc": 0.9908637948895789,
+  "test/pseudo_bulked_pcc_de": 0.0,
+  "test/pseudo_bulked_delta_pcc": 0.40013157484141565,
+  "test/pseudo_bulked_delta_pcc_de": 0.0,
+  "test/signflip_percentage": 0.36534403669724774,
+  "test/singflip_percentage_de": 0.0,
+  "test/n_de_conditions": 1092,
+  "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+  "test/wass2_dist": 28.927762264362798,
+  "test/emd_dist": 28.62470081382775,
+  "test/sinkhorn_dist": 126203.7672335461,
+  "test/sliced_wasserstein_dist": 0.3176638378736076,
+  "test/deg_scored_conditions": 0
+}

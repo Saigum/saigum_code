@@ -1,0 +1,190 @@
+{
+ "checkpoint": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/main_train/fold_0/ot_gene_pert_model.pth",
+ "split": "/scratch/saigum_code/data/splits/adamson/fold_0.json",
+ "h5ad": "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+ "feature_space": {
+  "source_n_vars": 5060,
+  "evaluated_n_vars": 5060,
+  "prediction_n_vars": 5060,
+  "qc_filtered": false
+ },
+ "n_control_cells": 24263,
+ "scope": "native",
+ "n_test_conditions_split": 19,
+ "n_captured_test_conditions": 14,
+ "test/deg_overlap": 7.857142857142857,
+ "test/deg_accuracy": 0.9952004517221911,
+ "test/deg_precision": 0.39285714285714296,
+ "test/deg_recall": 0.39285714285714296,
+ "test/deg_f1": 0.39285714285714296,
+ "test/deg_jaccard": 0.24655541591025462,
+ "test/deg_true_count": 20.0,
+ "test/deg_predicted_count": 20.0,
+ "test/deg_scored_conditions": 14,
+ "test/deg_method": "mean-based: top-|truth| |pred mean - ctrl mean| vs top_non_dropout_de_20",
+ "n_conditions": 14,
+ "per_condition": {
+  "ARHGAP22+ctrl": {
+   "test/deg_overlap": 9.0,
+   "test/deg_accuracy": 0.9956521739130435,
+   "test/deg_precision": 0.45,
+   "test/deg_recall": 0.45,
+   "test/deg_f1": 0.45,
+   "test/deg_jaccard": 0.2903225806451613,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "CCND3+ctrl": {
+   "test/deg_overlap": 9.0,
+   "test/deg_accuracy": 0.9956521739130435,
+   "test/deg_precision": 0.45,
+   "test/deg_recall": 0.45,
+   "test/deg_f1": 0.45,
+   "test/deg_jaccard": 0.2903225806451613,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "DAD1+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "DDOST+ctrl": {
+   "test/deg_overlap": 10.0,
+   "test/deg_accuracy": 0.9960474308300395,
+   "test/deg_precision": 0.5,
+   "test/deg_recall": 0.5,
+   "test/deg_f1": 0.5,
+   "test/deg_jaccard": 0.3333333333333333,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "EIF2S1+ctrl": {
+   "test/deg_overlap": 7.0,
+   "test/deg_accuracy": 0.9948616600790514,
+   "test/deg_precision": 0.35,
+   "test/deg_recall": 0.35,
+   "test/deg_f1": 0.35,
+   "test/deg_jaccard": 0.21212121212121213,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "FECH+ctrl": {
+   "test/deg_overlap": 9.0,
+   "test/deg_accuracy": 0.9956521739130435,
+   "test/deg_precision": 0.45,
+   "test/deg_recall": 0.45,
+   "test/deg_f1": 0.45,
+   "test/deg_jaccard": 0.2903225806451613,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "HSPA9+ctrl": {
+   "test/deg_overlap": 7.0,
+   "test/deg_accuracy": 0.9948616600790514,
+   "test/deg_precision": 0.35,
+   "test/deg_recall": 0.35,
+   "test/deg_f1": 0.35,
+   "test/deg_jaccard": 0.21212121212121213,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "MRGBP+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "MTHFD1+ctrl": {
+   "test/deg_overlap": 7.0,
+   "test/deg_accuracy": 0.9948616600790514,
+   "test/deg_precision": 0.35,
+   "test/deg_recall": 0.35,
+   "test/deg_f1": 0.35,
+   "test/deg_jaccard": 0.21212121212121213,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "OST4+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "SEC61B+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "SEC61G+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "TIMM23+ctrl": {
+   "test/deg_overlap": 8.0,
+   "test/deg_accuracy": 0.9952569169960475,
+   "test/deg_precision": 0.4,
+   "test/deg_recall": 0.4,
+   "test/deg_f1": 0.4000000000000001,
+   "test/deg_jaccard": 0.25,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  },
+  "ZNF326+ctrl": {
+   "test/deg_overlap": 4.0,
+   "test/deg_accuracy": 0.9936758893280633,
+   "test/deg_precision": 0.2,
+   "test/deg_recall": 0.2,
+   "test/deg_f1": 0.20000000000000004,
+   "test/deg_jaccard": 0.1111111111111111,
+   "test/deg_true_count": 20.0,
+   "test/deg_predicted_count": 20.0
+  }
+ },
+ "repro_check": {
+  "test/mse": [
+   0.00681602066781904,
+   0.0068242955354175395
+  ],
+  "test/de_mse": [
+   0.20984018088451453,
+   0.21003676072827407
+  ],
+  "test/pseudo_bulked_pcc": [
+   0.9886777911867414,
+   0.9886782680238996
+  ],
+  "test/pseudo_bulked_delta_pcc_de": [
+   0.7116953347410474,
+   0.7112792474882943
+  ],
+  "test/wass2_dist": [
+   23.273722689154518,
+   23.27562230060311
+  ]
+ }
+}

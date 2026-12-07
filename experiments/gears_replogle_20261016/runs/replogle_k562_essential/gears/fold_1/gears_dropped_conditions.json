@@ -1,0 +1,12 @@
+{
+  "test": [
+    "SEM1+ctrl"
+  ],
+  "train": [
+    "C14orf178+ctrl",
+    "C7orf26+ctrl",
+    "FAU+ctrl",
+    "RPS10-NUDT3+ctrl"
+  ],
+  "val": []
+}

@@ -1,0 +1,165 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+[ OTGenePert ] build_model type=flexible_embs n_genes=5060 sources=1
+[ OTGenePert ] build_model_done flexible_embs
+Avg Wasserstein-2 Distance: 23.2737
+Avg Exact EMD (euclidean): 23.0041
+Avg Sinkhorn OT: 10431.5157
+Avg Sliced Wasserstein: 0.3038
+Avg MMD: 0.4898
+Average PseudoBulked MSE: 0.0068
+Average PseudoBulked MSE on DE genes: 0.2098
+Average Sign Flip % (All Genes): 37.38%
+Average Sign Flip % (DE Genes):  10.00%
+Avg PCC (Mean-based / GEARS): 0.9887
+Avg PCC (Sum-based / Trad):   0.9835
+Avg PCC (Mean-based / DE):    0.9457
+Avg PCC (Sum-based / DE):     0.8744
+Avg Delta PCC (Mean-based / GEARS): 0.6551
+Avg Delta PCC (Sum-based / Trad):   0.4490
+Avg Delta PCC (Mean-based / DE):    0.7117
+Avg Delta PCC (Sum-based / DE):     0.5010
+Done.
+DEG otgenepert adamson 0 {'test/deg_overlap': 7.8571, 'test/deg_accuracy': 0.9952, 'test/deg_precision': 0.3929, 'test/deg_recall': 0.3929, 'test/deg_f1': 0.3929, 'test/deg_jaccard': 0.2466, 'test/deg_true_count': 20.0, 'test/deg_predicted_count': 20.0} n 14 repro {'test/mse': [0.00681602066781904, 0.0068242955354175395], 'test/de_mse': [0.20984018088451453, 0.21003676072827407], 'test/pseudo_bulked_pcc': [0.9886777911867414, 0.9886782680238996], 'test/pseudo_bulked_delta_pcc_de': [0.7116953347410474, 0.7112792474882943], 'test/wass2_dist': [23.273722689154518, 23.27562230060311]}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpg995i0tu/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE deg_mean -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/__init__.py
+TRACE gears.data_utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/data_utils.py
+TRACE gears.gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/gears.py
+TRACE gears.inference -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/inference.py
+TRACE gears.model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/model.py
+TRACE gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/pertdata.py
+TRACE gears.utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/utils.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE rescore_c0_txpert_convention -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py
+TRACE torch.classes -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/_classes.py
+TRACE torch.ops -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE PIL -> /home2/saigum/envs/gts/lib/python3.10/site-packages/PIL/__init__.py
+TRACE _csparsetools -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/sparse/_csparsetools.cpython-310-x86_64-linux-gnu.so
+TRACE _cyutility -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_cyutility.cpython-310-x86_64-linux-gnu.so
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _loss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_loss/_loss.cpython-310-x86_64-linux-gnu.so
+TRACE _moduleTNC -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/optimize/_moduleTNC.cpython-310-x86_64-linux-gnu.so
+TRACE _ni_label -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/ndimage/_ni_label.cpython-310-x86_64-linux-gnu.so
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE accelerate -> /home2/saigum/envs/gts/lib/python3.10/site-packages/accelerate/__init__.py
+TRACE anndata -> /home2/saigum/envs/gts/lib/python3.10/site-packages/anndata/__init__.py
+TRACE annotated_types -> /home2/saigum/envs/gts/lib/python3.10/site-packages/annotated_types/__init__.py
+TRACE certifi -> /home2/saigum/envs/gts/lib/python3.10/site-packages/certifi/__init__.py
+TRACE charset_normalizer -> /home2/saigum/envs/gts/lib/python3.10/site-packages/charset_normalizer/__init__.py
+TRACE click -> /home2/saigum/envs/gts/lib/python3.10/site-packages/click/__init__.py
+TRACE cycler -> /home2/saigum/envs/gts/lib/python3.10/site-packages/cycler/__init__.py
+TRACE dateutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dateutil/__init__.py
+TRACE dcor -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dcor/__init__.py
+TRACE dill -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dill/__init__.py
+TRACE exceptiongroup -> /home2/saigum/envs/gts/lib/python3.10/site-packages/exceptiongroup/__init__.py
+TRACE filelock -> /home2/saigum/envs/gts/lib/python3.10/site-packages/filelock/__init__.py
+TRACE fsspec -> /home2/saigum/envs/gts/lib/python3.10/site-packages/fsspec/__init__.py
+TRACE geomloss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/geomloss/__init__.py
+TRACE git -> /home2/saigum/envs/gts/lib/python3.10/site-packages/git/__init__.py
+TRACE gitdb -> /home2/saigum/envs/gts/lib/python3.10/site-packages/gitdb/__init__.py
+TRACE h5py -> /home2/saigum/envs/gts/lib/python3.10/site-packages/h5py/__init__.py
+TRACE huggingface_hub -> /home2/saigum/envs/gts/lib/python3.10/site-packages/huggingface_hub/__init__.py
+TRACE idna -> /home2/saigum/envs/gts/lib/python3.10/site-packages/idna/__init__.py
+TRACE ignite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ignite/__init__.py
+TRACE ijson -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ijson/__init__.py
+TRACE jinja2 -> /home2/saigum/envs/gts/lib/python3.10/site-packages/jinja2/__init__.py
+TRACE joblib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/joblib/__init__.py
+TRACE kiwisolver -> /home2/saigum/envs/gts/lib/python3.10/site-packages/kiwisolver/__init__.py
+TRACE legacy_api_wrap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/legacy_api_wrap/__init__.py
+TRACE llvmlite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/llvmlite/__init__.py
+TRACE markupsafe -> /home2/saigum/envs/gts/lib/python3.10/site-packages/markupsafe/__init__.py
+TRACE matplotlib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/matplotlib/__init__.py
+TRACE mpmath -> /home2/saigum/envs/gts/lib/python3.10/site-packages/mpmath/__init__.py
+TRACE natsort -> /home2/saigum/envs/gts/lib/python3.10/site-packages/natsort/__init__.py
+TRACE ndex2 -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ndex2/__init__.py
+TRACE ndex2cx -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ndex2cx/__init__.py
+TRACE networkx -> /home2/saigum/envs/gts/lib/python3.10/site-packages/networkx/__init__.py
+TRACE numba -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numba/__init__.py
+TRACE numpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numpy/__init__.py
+TRACE ot -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ot/__init__.py
+TRACE packaging -> /home2/saigum/envs/gts/lib/python3.10/site-packages/packaging/__init__.py
+TRACE pandas -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pandas/__init__.py
+TRACE platformdirs -> /home2/saigum/envs/gts/lib/python3.10/site-packages/platformdirs/__init__.py
+TRACE psutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/psutil/__init__.py
+TRACE pyarrow -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyarrow/__init__.py
+TRACE pydantic -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pydantic/__init__.py
+TRACE pydantic_core -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pydantic_core/__init__.py
+TRACE pyg_lib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyg_lib/__init__.py
+TRACE pyparsing -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyparsing/__init__.py
+TRACE pytz -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pytz/__init__.py
+TRACE regex -> /home2/saigum/envs/gts/lib/python3.10/site-packages/regex/__init__.py
+TRACE requests -> /home2/saigum/envs/gts/lib/python3.10/site-packages/requests/__init__.py
+TRACE requests_toolbelt -> /home2/saigum/envs/gts/lib/python3.10/site-packages/requests_toolbelt/__init__.py
+TRACE safetensors -> /home2/saigum/envs/gts/lib/python3.10/site-packages/safetensors/__init__.py
+TRACE scanpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/__init__.py
+TRACE scipy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/__init__.py
+TRACE six -> /home2/saigum/envs/gts/lib/python3.10/site-packages/six.py
+TRACE sklearn -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/__init__.py
+TRACE smmap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/smmap/__init__.py
+TRACE socks -> /home2/saigum/envs/gts/lib/python3.10/site-packages/socks.py
+TRACE sympy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sympy/__init__.py
+TRACE threadpoolctl -> /home2/saigum/envs/gts/lib/python3.10/site-packages/threadpoolctl.py
+TRACE tokenizers -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tokenizers/__init__.py
+TRACE torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+TRACE torch_cluster -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_cluster/__init__.py
+TRACE torch_geometric -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_geometric/__init__.py
+TRACE torch_scatter -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_scatter/__init__.py
+TRACE torch_sparse -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_sparse/__init__.py
+TRACE torch_spline_conv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_spline_conv/__init__.py
+TRACE torchgen -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torchgen/__init__.py
+TRACE tqdm -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tqdm/__init__.py
+TRACE transformers -> /home2/saigum/envs/gts/lib/python3.10/site-packages/transformers/__init__.py
+TRACE triton -> /home2/saigum/envs/gts/lib/python3.10/site-packages/triton/__init__.py
+TRACE typing_extensions -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_extensions.py
+TRACE typing_inspection -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_inspection/__init__.py
+TRACE urllib3 -> /home2/saigum/envs/gts/lib/python3.10/site-packages/urllib3/__init__.py
+TRACE wandb -> /home2/saigum/envs/gts/lib/python3.10/site-packages/wandb/__init__.py
+TRACE wandb_gql -> /home2/saigum/envs/gts/lib/python3.10/site-packages/wandb/vendor/gql-0.2.0/wandb_gql/__init__.py
+TRACE wandb_graphql -> /home2/saigum/envs/gts/lib/python3.10/site-packages/wandb/vendor/graphql-core-1.1/wandb_graphql/__init__.py
+TRACE wandb_promise -> /home2/saigum/envs/gts/lib/python3.10/site-packages/wandb/vendor/promise-2.3.0/wandb_promise/__init__.py
+TRACE xxhash -> /home2/saigum/envs/gts/lib/python3.10/site-packages/xxhash/__init__.py
+TRACE yaml -> /home2/saigum/envs/gts/lib/python3.10/site-packages/yaml/__init__.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py --model otgenepert --dataset adamson --folds 0 --scope native --config_pattern /scratch/saigum_code/smoke_tests/otgenepert/fold_0_smoke_main.yaml --split_pattern /scratch/saigum_code/data/splits/adamson/fold_{fold}.json --ckpt_pattern /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/main_train/fold_{fold}/ot_gene_pert_model.pth --orig_metrics_pattern /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/main_train/fold_{fold}/ot_gene_pert_metrics.json --out /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/otgenepert/infer"
+	User time (seconds): 213.49
+	System time (seconds): 15.54
+	Percent of CPU this job got: 126%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:01.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12308832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 2935045
+	Voluntary context switches: 41557
+	Involuntary context switches: 1674
+	Swaps: 0
+	File system inputs: 648
+	File system outputs: 15032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

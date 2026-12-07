@@ -1,0 +1,10 @@
+[2026-07-30 22:28:37] Launching on GPU 0: /home2/saigum/envs/gts/bin/python /scratch/saigum/TxPert/main.py --config-path /scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat --config-name fold_0
+[2026-07-30 22:28:37] Launching on GPU 1: /home2/saigum/envs/gts/bin/python /scratch/saigum/TxPert/main.py --config-path /scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat --config-name fold_1
+[2026-07-31 01:57:21] Finished replogle_rpe1_essential:gat:fold1 rc=0
+[2026-07-31 01:57:21] Launching on GPU 1: /home2/saigum/envs/gts/bin/python /scratch/saigum/TxPert/main.py --config-path /scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat --config-name fold_2
+[2026-07-31 01:58:21] Finished replogle_rpe1_essential:gat:fold0 rc=0
+[2026-07-31 01:58:21] Launching on GPU 0: /home2/saigum/envs/gts/bin/python /scratch/saigum/TxPert/main.py --config-path /scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat --config-name fold_3
+[2026-07-31 05:24:04] Finished replogle_rpe1_essential:gat:fold2 rc=0
+[2026-07-31 05:24:04] Launching on GPU 1: /home2/saigum/envs/gts/bin/python /scratch/saigum/TxPert/main.py --config-path /scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat --config-name fold_4
+[2026-07-31 05:25:19] Finished replogle_rpe1_essential:gat:fold3 rc=0
+[2026-07-31 08:54:48] Finished replogle_rpe1_essential:gat:fold4 rc=0

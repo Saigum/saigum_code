@@ -1,0 +1,322 @@
+########## train.log
+Starting training: /scratch/saigum_code/smoke_tests/sclambda/python_epochs1.sh /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py --dataset adamson --fold 0 --data-path /scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad --split-path /scratch/saigum_code/data/splits/adamson/fold_0.json --gene-embeddings /scratch/saigum_code/data/gembeddings/hig2vec_human_1000dim.pth --output-dir /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0
+Warning: zero-filling 3 missing gene embeddings (dimension=1000), e.g. ['ATP5B', 'SLMO2', 'SRPR']
+Computing 1000-dimentisonal perturbation embeddings for 68603 cells...
+
+Spliting data...
+
+Finish training.
+Finished scLAMBDA adamson fold 0: /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0/model/ckpt.pth
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp9ugf_a1s/_remote_module_non_scriptable.py
+TRACE sclambda -> /scratch/saigum_code/src/scLAMBDA/sclambda/__init__.py
+TRACE sclambda.model -> /scratch/saigum_code/src/scLAMBDA/sclambda/model.py
+TRACE sclambda.networks -> /scratch/saigum_code/src/scLAMBDA/sclambda/networks.py
+TRACE sclambda.retrieval -> /scratch/saigum_code/src/scLAMBDA/sclambda/retrieval.py
+TRACE sclambda.utils -> /scratch/saigum_code/src/scLAMBDA/sclambda/utils.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_ops.py
+TRACE PIL -> /home2/saigum/envs/gts/lib/python3.10/site-packages/PIL/__init__.py
+TRACE _csparsetools -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/sparse/_csparsetools.cpython-310-x86_64-linux-gnu.so
+TRACE _cyutility -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_cyutility.cpython-310-x86_64-linux-gnu.so
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _loss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_loss/_loss.cpython-310-x86_64-linux-gnu.so
+TRACE _moduleTNC -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/optimize/_moduleTNC.cpython-310-x86_64-linux-gnu.so
+TRACE _ni_label -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/ndimage/_ni_label.cpython-310-x86_64-linux-gnu.so
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE anndata -> /home2/saigum/envs/gts/lib/python3.10/site-packages/anndata/__init__.py
+TRACE charset_normalizer -> /home2/saigum/envs/gts/lib/python3.10/site-packages/charset_normalizer/__init__.py
+TRACE cycler -> /home2/saigum/envs/gts/lib/python3.10/site-packages/cycler/__init__.py
+TRACE dateutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dateutil/__init__.py
+TRACE dill -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dill/__init__.py
+TRACE exceptiongroup -> /home2/saigum/envs/gts/lib/python3.10/site-packages/exceptiongroup/__init__.py
+TRACE h5py -> /home2/saigum/envs/gts/lib/python3.10/site-packages/h5py/__init__.py
+TRACE joblib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/joblib/__init__.py
+TRACE kiwisolver -> /home2/saigum/envs/gts/lib/python3.10/site-packages/kiwisolver/__init__.py
+TRACE legacy_api_wrap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/legacy_api_wrap/__init__.py
+TRACE llvmlite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/llvmlite/__init__.py
+TRACE matplotlib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/matplotlib/__init__.py
+TRACE mpmath -> /home2/saigum/envs/gts/lib/python3.10/site-packages/mpmath/__init__.py
+TRACE natsort -> /home2/saigum/envs/gts/lib/python3.10/site-packages/natsort/__init__.py
+TRACE numba -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numba/__init__.py
+TRACE numpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numpy/__init__.py
+TRACE packaging -> /home2/saigum/envs/gts/lib/python3.10/site-packages/packaging/__init__.py
+TRACE pandas -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pandas/__init__.py
+TRACE psutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/psutil/__init__.py
+TRACE pyarrow -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyarrow/__init__.py
+TRACE pynndescent -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pynndescent/__init__.py
+TRACE pyparsing -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyparsing/__init__.py
+TRACE pytz -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pytz/__init__.py
+TRACE scanpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/__init__.py
+TRACE scipy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/__init__.py
+TRACE six -> /home2/saigum/envs/gts/lib/python3.10/site-packages/six.py
+TRACE sklearn -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/__init__.py
+TRACE sympy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sympy/__init__.py
+TRACE threadpoolctl -> /home2/saigum/envs/gts/lib/python3.10/site-packages/threadpoolctl.py
+TRACE torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+TRACE torchgen -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torchgen/__init__.py
+TRACE tqdm -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tqdm/__init__.py
+TRACE triton -> /home2/saigum/envs/gts/lib/python3.10/site-packages/triton/__init__.py
+TRACE typing_extensions -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_extensions.py
+TRACE umap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/umap/__init__.py
+TRACE yaml -> /home2/saigum/envs/gts/lib/python3.10/site-packages/yaml/__init__.py
+TRACE __main__ -> /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE __main__ -> /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_train_eval_task.py
+
+real	1m37.329s
+user	1m12.438s
+sys	0m13.577s
+########## eval_lowmem.log
+[lowmem] adamson fold 0: ARHGAP22+ctrl (1/18)
+[lowmem] adamson fold 0: CARS+ctrl (2/18)
+[lowmem] adamson fold 0: CCND3+ctrl (3/18)
+[lowmem] adamson fold 0: DAD1+ctrl (4/18)
+[lowmem] adamson fold 0: DDOST+ctrl (5/18)
+[lowmem] adamson fold 0: EIF2S1+ctrl (6/18)
+[lowmem] adamson fold 0: FECH+ctrl (7/18)
+[lowmem] adamson fold 0: HARS+ctrl (8/18)
+[lowmem] adamson fold 0: HSPA9+ctrl (9/18)
+[lowmem] adamson fold 0: MRGBP+ctrl (10/18)
+[lowmem] adamson fold 0: MTHFD1+ctrl (11/18)
+[lowmem] adamson fold 0: OST4+ctrl (12/18)
+[lowmem] adamson fold 0: SARS+ctrl (13/18)
+[lowmem] adamson fold 0: SEC61B+ctrl (14/18)
+[lowmem] adamson fold 0: SEC61G+ctrl (15/18)
+[lowmem] adamson fold 0: SLMO2+ctrl (16/18)
+[lowmem] adamson fold 0: TIMM23+ctrl (17/18)
+[lowmem] adamson fold 0: ZNF326+ctrl (18/18)
+{
+  "dataset": "adamson",
+  "model": "sclambda",
+  "fold": 0,
+  "test/n_test_conditions": 18,
+  "test/n_test_cells": 8530,
+  "test/n_control_cells": 24263,
+  "test/prediction_control_cells": 24263,
+  "test/deg_control_cells": 1024,
+  "test/pvalue_skipped": true,
+  "test/distribution_metrics_approximate": false,
+  "test/distribution_sample_size": 0,
+  "test/distribution_equal_cell_counts": true,
+  "test/distribution_cells_per_condition_min": 272,
+  "test/distribution_cells_per_condition_mean": 473.8888888888889,
+  "test/distribution_cells_per_condition_max": 718,
+  "test/pvalue_reference_size": 0,
+  "test/distribution_only": false,
+  "checkpoint_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0/model/ckpt.pth",
+  "data_path": "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+  "split_path": "/scratch/saigum_code/data/splits/adamson/fold_0.json",
+  "missing_embedding_count": 3,
+  "test/mse": 0.01609963954736789,
+  "test/de_mse": 0.46177195923195946,
+  "test/pseudo_bulked_pcc": 0.9727597691699561,
+  "test/pseudo_bulked_pcc_de": 0.8647483403541713,
+  "test/pseudo_bulked_delta_pcc": 0.0027450710165828054,
+  "test/pseudo_bulked_delta_pcc_de": -0.14629829546192305,
+  "test/signflip_percentage": 0.500669740887132,
+  "test/singflip_percentage_de": 0.5583333333333333,
+  "test/n_de_conditions": 86,
+  "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+  "test/wass2_dist": 25.405726203933234,
+  "test/emd_dist": 25.139234969359883,
+  "test/sinkhorn_dist": 10912.17240162377,
+  "test/sliced_wasserstein_dist": 0.2762971835003959,
+  "test/mmd": 8.520382976308206e-05,
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992094861660079,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0,
+  "test/deg_scored_conditions": 18
+}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/src/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp6pz0c2gf/_remote_module_non_scriptable.py
+TRACE benchmark_runs.evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE run_sclambda_fixed_split -> /scratch/saigum_code/src/scLAMBDA/scripts/run_sclambda_fixed_split.py
+TRACE sclambda -> /scratch/saigum_code/src/scLAMBDA/sclambda/__init__.py
+TRACE sclambda.model -> /scratch/saigum_code/src/scLAMBDA/sclambda/model.py
+TRACE sclambda.networks -> /scratch/saigum_code/src/scLAMBDA/sclambda/networks.py
+TRACE sclambda.retrieval -> /scratch/saigum_code/src/scLAMBDA/sclambda/retrieval.py
+TRACE sclambda.utils -> /scratch/saigum_code/src/scLAMBDA/sclambda/utils.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_ops.py
+TRACE PIL -> /home2/saigum/envs/gts/lib/python3.10/site-packages/PIL/__init__.py
+TRACE _csparsetools -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/sparse/_csparsetools.cpython-310-x86_64-linux-gnu.so
+TRACE _cyutility -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_cyutility.cpython-310-x86_64-linux-gnu.so
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _loss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_loss/_loss.cpython-310-x86_64-linux-gnu.so
+TRACE _moduleTNC -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/optimize/_moduleTNC.cpython-310-x86_64-linux-gnu.so
+TRACE _ni_label -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/ndimage/_ni_label.cpython-310-x86_64-linux-gnu.so
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE anndata -> /home2/saigum/envs/gts/lib/python3.10/site-packages/anndata/__init__.py
+TRACE charset_normalizer -> /home2/saigum/envs/gts/lib/python3.10/site-packages/charset_normalizer/__init__.py
+TRACE cycler -> /home2/saigum/envs/gts/lib/python3.10/site-packages/cycler/__init__.py
+TRACE dateutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dateutil/__init__.py
+TRACE dill -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dill/__init__.py
+TRACE exceptiongroup -> /home2/saigum/envs/gts/lib/python3.10/site-packages/exceptiongroup/__init__.py
+TRACE geomloss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/geomloss/__init__.py
+TRACE h5py -> /home2/saigum/envs/gts/lib/python3.10/site-packages/h5py/__init__.py
+TRACE ignite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ignite/__init__.py
+TRACE joblib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/joblib/__init__.py
+TRACE kiwisolver -> /home2/saigum/envs/gts/lib/python3.10/site-packages/kiwisolver/__init__.py
+TRACE legacy_api_wrap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/legacy_api_wrap/__init__.py
+TRACE llvmlite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/llvmlite/__init__.py
+TRACE matplotlib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/matplotlib/__init__.py
+TRACE mpmath -> /home2/saigum/envs/gts/lib/python3.10/site-packages/mpmath/__init__.py
+TRACE natsort -> /home2/saigum/envs/gts/lib/python3.10/site-packages/natsort/__init__.py
+TRACE networkx -> /home2/saigum/envs/gts/lib/python3.10/site-packages/networkx/__init__.py
+TRACE numba -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numba/__init__.py
+TRACE numpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numpy/__init__.py
+TRACE ot -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ot/__init__.py
+TRACE packaging -> /home2/saigum/envs/gts/lib/python3.10/site-packages/packaging/__init__.py
+TRACE pandas -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pandas/__init__.py
+TRACE psutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/psutil/__init__.py
+TRACE pyarrow -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyarrow/__init__.py
+TRACE pynndescent -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pynndescent/__init__.py
+TRACE pyparsing -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyparsing/__init__.py
+TRACE pytz -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pytz/__init__.py
+TRACE scanpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/__init__.py
+TRACE scipy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/__init__.py
+TRACE six -> /home2/saigum/envs/gts/lib/python3.10/site-packages/six.py
+TRACE sklearn -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/__init__.py
+TRACE sympy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sympy/__init__.py
+TRACE threadpoolctl -> /home2/saigum/envs/gts/lib/python3.10/site-packages/threadpoolctl.py
+TRACE torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+TRACE torchgen -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torchgen/__init__.py
+TRACE tqdm -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tqdm/__init__.py
+TRACE triton -> /home2/saigum/envs/gts/lib/python3.10/site-packages/triton/__init__.py
+TRACE typing_extensions -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_extensions.py
+TRACE umap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/umap/__init__.py
+TRACE yaml -> /home2/saigum/envs/gts/lib/python3.10/site-packages/yaml/__init__.py
+TRACE __main__ -> /scratch/saigum_code/src/scLAMBDA/scripts/evaluate_sclambda_fixed_split_test_lowmem.py
+
+real	7m29.456s
+user	10m52.299s
+sys	0m17.755s
+########## infer_score.log
+infer_score: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/sclambda_inference_20261010/scripts/sclambda_infer_score.py SCLAMBDA_REPO-> /scratch/saigum_code/src/scLAMBDA_ada_ws DIST_REPO-> /scratch/saigum_code/src/DistributedscNOT_finish4_infer
+[adamson f0] 1/18 ARHGAP22 t=1s
+[adamson f0] 18/18 ZNF326 t=21s
+{
+  "dataset": "adamson",
+  "model": "sclambda",
+  "fold": 0,
+  "scope": "held-out test conditions, fixed split (canonical retrieval_otgenepert_task_benchmark split)",
+  "checkpoint_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/runs/adamson/fold_0/model/ckpt.pth",
+  "data_path": "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+  "split_path": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/run_root/splits/adamson/fold_0.json",
+  "split_equals_canonical": true,
+  "n_test_conditions_in_split": 18,
+  "n_test_conditions_scored": 18,
+  "n_control_cells_used_for_prediction": 24263,
+  "missing_embedding_count": 3,
+  "torch_seed": 0,
+  "de_set": "top-20 of uns['rank_genes_groups_cov_all'] (build_condition_to_de_idx n_genes=20)",
+  "deg_method": "mean-based: top-|truth| |pred mean - ctrl mean| (all controls) vs uns['top_non_dropout_de_20']",
+  "test/mse": 0.016099460009071562,
+  "test/mse_n": 18,
+  "test/de_mse": 0.46180976430575055,
+  "test/de_mse_n": 18,
+  "test/pcc": 0.9727606859536723,
+  "test/pcc_n": 18,
+  "test/pcc_de": 0.8647582961971477,
+  "test/pcc_de_n": 18,
+  "test/delta_pcc": 0.002573659005831984,
+  "test/delta_pcc_n": 18,
+  "test/delta_pcc_de": -0.1454871056891455,
+  "test/delta_pcc_de_n": 18,
+  "test/delta_pcc_mean": 0.0006114294975776903,
+  "test/delta_pcc_mean_n": 18,
+  "test/delta_pcc_mean_de": -0.018090334972636582,
+  "test/delta_pcc_mean_de_n": 18,
+  "test/signflip": 0.500296442687747,
+  "test/signflip_n": 18,
+  "test/signflip_de": 0.5611111111111111,
+  "test/signflip_de_n": 18,
+  "test/deg_overlap": 0.0,
+  "test/deg_accuracy": 0.992094861660079,
+  "test/deg_precision": 0.0,
+  "test/deg_recall": 0.0,
+  "test/deg_f1": 0.0,
+  "test/deg_jaccard": 0.0,
+  "test/deg_true_count": 20.0,
+  "test/deg_predicted_count": 20.0,
+  "test/deg_scored_conditions": 18
+}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/_common/trace_run.py
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/sclambda/infer_score_wrapper.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpst3loxie/_remote_module_non_scriptable.py
+TRACE benchmark_runs.evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE run_sclambda_fixed_split -> /scratch/saigum_code/src/scLAMBDA_ada_ws/scripts/run_sclambda_fixed_split.py
+TRACE sclambda -> /scratch/saigum_code/src/scLAMBDA_ada_ws/sclambda/__init__.py
+TRACE sclambda.model -> /scratch/saigum_code/src/scLAMBDA_ada_ws/sclambda/model.py
+TRACE sclambda.networks -> /scratch/saigum_code/src/scLAMBDA_ada_ws/sclambda/networks.py
+TRACE sclambda.retrieval -> /scratch/saigum_code/src/scLAMBDA_ada_ws/sclambda/retrieval.py
+TRACE sclambda.utils -> /scratch/saigum_code/src/scLAMBDA_ada_ws/sclambda/utils.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/sclambda/_ops.py
+TRACE PIL -> /home2/saigum/envs/gts/lib/python3.10/site-packages/PIL/__init__.py
+TRACE _csparsetools -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/sparse/_csparsetools.cpython-310-x86_64-linux-gnu.so
+TRACE _cyutility -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_cyutility.cpython-310-x86_64-linux-gnu.so
+TRACE _distutils_hack -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_distutils_hack/__init__.py
+TRACE _loss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/_loss/_loss.cpython-310-x86_64-linux-gnu.so
+TRACE _moduleTNC -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/optimize/_moduleTNC.cpython-310-x86_64-linux-gnu.so
+TRACE _ni_label -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/ndimage/_ni_label.cpython-310-x86_64-linux-gnu.so
+TRACE _virtualenv -> /home2/saigum/envs/gts/lib/python3.10/site-packages/_virtualenv.py
+TRACE anndata -> /home2/saigum/envs/gts/lib/python3.10/site-packages/anndata/__init__.py
+TRACE charset_normalizer -> /home2/saigum/envs/gts/lib/python3.10/site-packages/charset_normalizer/__init__.py
+TRACE cycler -> /home2/saigum/envs/gts/lib/python3.10/site-packages/cycler/__init__.py
+TRACE dateutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dateutil/__init__.py
+TRACE dill -> /home2/saigum/envs/gts/lib/python3.10/site-packages/dill/__init__.py
+TRACE exceptiongroup -> /home2/saigum/envs/gts/lib/python3.10/site-packages/exceptiongroup/__init__.py
+TRACE geomloss -> /home2/saigum/envs/gts/lib/python3.10/site-packages/geomloss/__init__.py
+TRACE h5py -> /home2/saigum/envs/gts/lib/python3.10/site-packages/h5py/__init__.py
+TRACE ignite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ignite/__init__.py
+TRACE joblib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/joblib/__init__.py
+TRACE kiwisolver -> /home2/saigum/envs/gts/lib/python3.10/site-packages/kiwisolver/__init__.py
+TRACE legacy_api_wrap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/legacy_api_wrap/__init__.py
+TRACE llvmlite -> /home2/saigum/envs/gts/lib/python3.10/site-packages/llvmlite/__init__.py
+TRACE matplotlib -> /home2/saigum/envs/gts/lib/python3.10/site-packages/matplotlib/__init__.py
+TRACE mpmath -> /home2/saigum/envs/gts/lib/python3.10/site-packages/mpmath/__init__.py
+TRACE natsort -> /home2/saigum/envs/gts/lib/python3.10/site-packages/natsort/__init__.py
+TRACE networkx -> /home2/saigum/envs/gts/lib/python3.10/site-packages/networkx/__init__.py
+TRACE numba -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numba/__init__.py
+TRACE numpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/numpy/__init__.py
+TRACE ot -> /home2/saigum/envs/gts/lib/python3.10/site-packages/ot/__init__.py
+TRACE packaging -> /home2/saigum/envs/gts/lib/python3.10/site-packages/packaging/__init__.py
+TRACE pandas -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pandas/__init__.py
+TRACE psutil -> /home2/saigum/envs/gts/lib/python3.10/site-packages/psutil/__init__.py
+TRACE pyarrow -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyarrow/__init__.py
+TRACE pynndescent -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pynndescent/__init__.py
+TRACE pyparsing -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pyparsing/__init__.py
+TRACE pytz -> /home2/saigum/envs/gts/lib/python3.10/site-packages/pytz/__init__.py
+TRACE scanpy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scanpy/__init__.py
+TRACE scipy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/scipy/__init__.py
+TRACE six -> /home2/saigum/envs/gts/lib/python3.10/site-packages/six.py
+TRACE sklearn -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sklearn/__init__.py
+TRACE sympy -> /home2/saigum/envs/gts/lib/python3.10/site-packages/sympy/__init__.py
+TRACE threadpoolctl -> /home2/saigum/envs/gts/lib/python3.10/site-packages/threadpoolctl.py
+TRACE torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+TRACE torchgen -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torchgen/__init__.py
+TRACE tqdm -> /home2/saigum/envs/gts/lib/python3.10/site-packages/tqdm/__init__.py
+TRACE triton -> /home2/saigum/envs/gts/lib/python3.10/site-packages/triton/__init__.py
+TRACE typing_extensions -> /home2/saigum/envs/gts/lib/python3.10/site-packages/typing_extensions.py
+TRACE umap -> /home2/saigum/envs/gts/lib/python3.10/site-packages/umap/__init__.py
+TRACE yaml -> /home2/saigum/envs/gts/lib/python3.10/site-packages/yaml/__init__.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/sclambda/infer_score_wrapper.py
+
+real	1m44.199s
+user	1m14.048s
+sys	0m8.609s

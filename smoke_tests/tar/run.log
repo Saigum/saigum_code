@@ -1,0 +1,477 @@
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/run.trace
++ export CUDA_VISIBLE_DEVICES=0 PYTHONDONTWRITEBYTECODE=1 WANDB_MODE=disabled WANDB_DISABLED=true OMP_NUM_THREADS=8 PYTHONUNBUFFERED=1
++ CUDA_VISIBLE_DEVICES=0
++ PYTHONDONTWRITEBYTECODE=1
++ WANDB_MODE=disabled
++ WANDB_DISABLED=true
++ OMP_NUM_THREADS=8
++ PYTHONUNBUFFERED=1
++ PY=/home2/saigum/envs/gts/bin/python
++ SC=/scratch/saigum_code
++ ME=/scratch/saigum_code/smoke_tests/tar
++ OUT=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar
++ D='/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py'
++ export HOME=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home
++ HOME=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home
++ export SHADOW_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing
++ SHADOW_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing
++ CACHE_MODE=existing
++ /scratch/saigum_code/smoke_tests/tar/make_shadow_tar.sh
++ cd /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py run_tar --dataset adamson --folds 0,1,2,3,4 --tag tar_base
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_mean adamson
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_extra --dataset adamson --folds 0
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_deg --dataset adamson --folds 0 --gen mean
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py final_eval --dataset adamson --folds 0 --tags tar_base --gens shrink0.3
++ export SHADOW_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild
++ SHADOW_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild
++ CACHE_MODE=rebuild
++ /scratch/saigum_code/smoke_tests/tar/make_shadow_tar.sh
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py build_cache --dataset adamson --folds 0
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py build_cache_all --dataset adamson --folds 0
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py run_tar --dataset adamson --folds 0 --tag tar_base
++ /home2/saigum/envs/gts/bin/python /scratch/saigum_code/smoke_tests/tar/compare_cache.py /scratch/saigum_code/data/tar_cache /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/cache /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/benchmark_runs/fast_retrieval_lab_20260928/preds/tar_base /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/preds/tar_base
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/A_run_tar.log
+[driver] lab.CACHE -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/benchmark_runs/fast_retrieval_lab_20260928/cache
+adamson 0 {"describe": {"theta": {"hig2vec": 0.008999999612569809, "llm": 0.08399999886751175, "string": 0.16300000250339508, "go": 0.5759999752044678, "coexp": 0.035999998450279236, "resp": 0.028999999165534973, "eoq": 0.10499999672174454}, "tau": 2.667311185927009, "gamma": 1.0424121618270874, "self_scale": 0.9760237336158752}, "val": {"mse": 0.0021, "de_mse": 0.0092, "dpcc": 0.8688, "dpcc_de": 0.9794, "pcc_de": 0.9959, "flip_de": 0.0, "flip": 0.2583}, "val_all": {"mse": 0.0021, "de_mse": 0.0091, "dpcc": 0.8718, "dpcc_de": 0.9795, "pcc_de": 0.9959, "flip_de": 0.0, "flip": 0.2513, "n": 6}, "test": {"mse": 0.005, "de_mse": 0.1234, "dpcc": 0.7552, "dpcc_de": 0.8381, "pcc_de": 0.9743, "flip_de": 0.0679, "flip": 0.2871}, "test_all": {"mse": 0.005, "de_mse": 0.1236, "dpcc": 0.7564, "dpcc_de": 0.8381, "pcc_de": 0.9742, "flip_de": 0.0679, "flip": 0.2854, "n": 14}}
+adamson 1 {"describe": {"theta": {"hig2vec": 0.012000000104308128, "llm": 0.3790000081062317, "string": 0.008999999612569809, "go": 0.23899999260902405, "coexp": 0.14100000262260437, "resp": 0.06599999964237213, "eoq": 0.15299999713897705}, "tau": 1.477311548549409, "gamma": 1.0687636137008667, "self_scale": 0.9300549030303955}, "val": {"mse": 0.0021, "de_mse": 0.0386, "dpcc": 0.8444, "dpcc_de": 0.9504, "pcc_de": 0.9896, "flip_de": 0.0167, "flip": 0.2521}, "val_all": {"mse": 0.0022, "de_mse": 0.0396, "dpcc": 0.8433, "dpcc_de": 0.9509, "pcc_de": 0.9894, "flip_de": 0.0167, "flip": 0.2488, "n": 6}, "test": {"mse": 0.0022, "de_mse": 0.0265, "dpcc": 0.8563, "dpcc_de": 0.9672, "pcc_de": 0.9927, "flip_de": 0.0533, "flip": 0.2412}, "test_all": {"mse": 0.0022, "de_mse": 0.0266, "dpcc": 0.8567, "dpcc_de": 0.9674, "pcc_de": 0.9927, "flip_de": 0.0533, "flip": 0.2392, "n": 15}}
+adamson 2 {"describe": {"theta": {"hig2vec": 0.0020000000949949026, "llm": 0.30000001192092896, "string": 0.00800000037997961, "go": 0.4390000104904175, "coexp": 0.013000000268220901, "resp": 0.012000000104308128, "eoq": 0.22699999809265137}, "tau": 1.6241056409720975, "gamma": 1.0145021677017212, "self_scale": 0.9289602637290955}, "val": {"mse": 0.0015, "de_mse": 0.0248, "dpcc": 0.8791, "dpcc_de": 0.9695, "pcc_de": 0.9925, "flip_de": 0.01, "flip": 0.2471}, "val_all": {"mse": 0.0015, "de_mse": 0.025, "dpcc": 0.8797, "dpcc_de": 0.9699, "pcc_de": 0.9925, "flip_de": 0.01, "flip": 0.2417, "n": 5}, "test": {"mse": 0.0021, "de_mse": 0.0419, "dpcc": 0.8898, "dpcc_de": 0.9754, "pcc_de": 0.9843, "flip_de": 0.0231, "flip": 0.2276}, "test_all": {"mse": 0.0021, "de_mse": 0.0418, "dpcc": 0.8903, "dpcc_de": 0.9755, "pcc_de": 0.9843, "flip_de": 0.0231, "flip": 0.2269, "n": 13}}
+adamson 3 {"describe": {"theta": {"hig2vec": 0.13300000131130219, "llm": 0.2680000066757202, "string": 0.007000000216066837, "go": 0.11299999803304672, "coexp": 0.20999999344348907, "resp": 0.22599999606609344, "eoq": 0.041999999433755875}, "tau": 0.9512518625917166, "gamma": 1.0546064376831055, "self_scale": 0.8809855580329895}, "val": {"mse": 0.0019, "de_mse": 0.0069, "dpcc": 0.9068, "dpcc_de": 0.9907, "pcc_de": 0.9984, "flip_de": 0.01, "flip": 0.2431}, "val_all": {"mse": 0.0018, "de_mse": 0.0069, "dpcc": 0.9092, "dpcc_de": 0.9907, "pcc_de": 0.9984, "flip_de": 0.01, "flip": 0.2389, "n": 5}, "test": {"mse": 0.0035, "de_mse": 0.1394, "dpcc": 0.799, "dpcc_de": 0.8512, "pcc_de": 0.9672, "flip_de": 0.1031, "flip": 0.2583}, "test_all": {"mse": 0.0035, "de_mse": 0.1408, "dpcc": 0.7985, "dpcc_de": 0.8511, "pcc_de": 0.9669, "flip_de": 0.1031, "flip": 0.2582, "n": 16}}
+adamson 4 {"describe": {"theta": {"hig2vec": 0.009999999776482582, "llm": 0.2540000081062317, "string": 0.014999999664723873, "go": 0.3479999899864197, "coexp": 0.16500000655651093, "resp": 0.08399999886751175, "eoq": 0.12399999797344208}, "tau": 2.1289650215079248, "gamma": 1.0914193391799927, "self_scale": 0.95348060131073}, "val": {"mse": 0.0021, "de_mse": 0.0612, "dpcc": 0.8822, "dpcc_de": 0.9597, "pcc_de": 0.9789, "flip_de": 0.0, "flip": 0.2401}, "val_all": {"mse": 0.0022, "de_mse": 0.062, "dpcc": 0.8824, "dpcc_de": 0.9597, "pcc_de": 0.9786, "flip_de": 0.0, "flip": 0.2377, "n": 5}, "test": {"mse": 0.0019, "de_mse": 0.0266, "dpcc": 0.8818, "dpcc_de": 0.9742, "pcc_de": 0.9921, "flip_de": 0.0118, "flip": 0.2415}, "test_all": {"mse": 0.0019, "de_mse": 0.0266, "dpcc": 0.8823, "dpcc_de": 0.9744, "pcc_de": 0.9922, "flip_de": 0.0118, "flip": 0.2396, "n": 17}}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpel2xovx0/_remote_module_non_scriptable.py
+TRACE lab -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/lab.py
+TRACE methods -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/methods.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE run_tar -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/run_tar.py
+TRACE tar -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/tar.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/_ops.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py run_tar --dataset adamson --folds 0,1,2,3,4 --tag tar_base"
+	User time (seconds): 77.88
+	System time (seconds): 5.26
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1956520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 31
+	Minor (reclaiming a frame) page faults: 490589
+	Voluntary context switches: 9389
+	Involuntary context switches: 4004
+	Swaps: 0
+	File system inputs: 127440
+	File system outputs: 8320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/A_tar_mean.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] final_eval: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] tar_extra_metrics: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py (2 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] tar_mean_metrics: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/scripts/tar_mean_metrics.py (3 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+adamson 0 {'test/mse': 0.00499, 'test/de_mse': 0.12363, 'test/pseudo_bulked_pcc': 0.99171, 'test/pseudo_bulked_pcc_de': 0.97421, 'test/pseudo_bulked_delta_pcc': 0.75638, 'test/pseudo_bulked_delta_pcc_de': 0.83805, 'test/signflip_percentage': 0.28545, 'test/singflip_percentage_de': 0.06786, 'n': 14}
+adamson 1 {'test/mse': 0.00218, 'test/de_mse': 0.02662, 'test/pseudo_bulked_pcc': 0.9962, 'test/pseudo_bulked_pcc_de': 0.99266, 'test/pseudo_bulked_delta_pcc': 0.85675, 'test/pseudo_bulked_delta_pcc_de': 0.96736, 'test/signflip_percentage': 0.23921, 'test/singflip_percentage_de': 0.05333, 'n': 15}
+adamson 2 {'test/mse': 0.00207, 'test/de_mse': 0.04181, 'test/pseudo_bulked_pcc': 0.99635, 'test/pseudo_bulked_pcc_de': 0.98431, 'test/pseudo_bulked_delta_pcc': 0.89034, 'test/pseudo_bulked_delta_pcc_de': 0.97552, 'test/signflip_percentage': 0.22688, 'test/singflip_percentage_de': 0.02308, 'n': 13}
+adamson 3 {'test/mse': 0.00353, 'test/de_mse': 0.14083, 'test/pseudo_bulked_pcc': 0.99415, 'test/pseudo_bulked_pcc_de': 0.96691, 'test/pseudo_bulked_delta_pcc': 0.79848, 'test/pseudo_bulked_delta_pcc_de': 0.85109, 'test/signflip_percentage': 0.25816, 'test/singflip_percentage_de': 0.10313, 'n': 16}
+adamson 4 {'test/mse': 0.00189, 'test/de_mse': 0.02661, 'test/pseudo_bulked_pcc': 0.99678, 'test/pseudo_bulked_pcc_de': 0.99215, 'test/pseudo_bulked_delta_pcc': 0.88227, 'test/pseudo_bulked_delta_pcc_de': 0.9744, 'test/signflip_percentage': 0.23956, 'test/singflip_percentage_de': 0.01176, 'n': 17}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpbluwhi7c/_remote_module_non_scriptable.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE final_eval -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE tar_extra_metrics -> /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_mean adamson"
+	User time (seconds): 50.77
+	System time (seconds): 10.62
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3929952
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 67
+	Minor (reclaiming a frame) page faults: 2543764
+	Voluntary context switches: 26028
+	Involuntary context switches: 783
+	Swaps: 0
+	File system inputs: 117048
+	File system outputs: 3264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/A_tar_extra.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] final_eval: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] tar_extra_metrics: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py (2 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+RESULT adamson 0 {"shrink0.3": {"test/mse": 0.00501, "test/de_mse": 0.12343, "test/pseudo_bulked_pcc": 0.99167, "test/pseudo_bulked_pcc_de": 0.97429, "test/pseudo_bulked_delta_pcc": 0.75458, "test/pseudo_bulked_delta_pcc_de": 0.83753, "test/signflip_percentage": 0.28566, "test/singflip_percentage_de": 0.06786, "test/wass2_dist": 23.28859, "test/emd_dist": 23.02692, "test/sinkhorn_dist": 9445.84294, "test/sliced_wasserstein_dist": 0.24326, "test/mmd": 3e-05, "test/deg_overlap": 11.07143, "test/deg_accuracy": 0.99647, "test/deg_precision": 0.55357, "test/deg_recall": 0.55357, "test/deg_f1": 0.55357, "test/deg_jaccard": 0.42105, "test/deg_true_count": 20.0, "test/deg_predicted_count": 20.0, "test/deg_scored_conditions": 14.0, "test/n_heldout_conditions": 18, "test/n_scored_conditions": 14, "feature_space": {"source_n_vars": 5060, "evaluated_n_vars": 5060, "prediction_n_vars": 5060, "qc_filtered": false}, "scope": "txpert_convention", "generator": "shrink0.3"}, "add": {"test/mse": 0.00519, "test/de_mse": 0.1233, "test/pseudo_bulked_pcc": 0.99137, "test/pseudo_bulked_pcc_de": 0.9744, "test/pseudo_bulked_delta_pcc": 0.74387, "test/pseudo_bulked_delta_pcc_de": 0.83579, "test/signflip_percentage": 0.29034, "test/singflip_percentage_de": 0.06786, "test/wass2_dist": 28.86886, "test/emd_dist": 28.52392, "test/sinkhorn_dist": 9323.49302, "test/sliced_wasserstein_dist": 0.0795, "test/mmd": 0.0, "test/deg_overlap": 7.92857, "test/deg_accuracy": 0.99523, "test/deg_precision": 0.39643, "test/deg_recall": 0.39643, "test/deg_f1": 0.39643, "test/deg_jaccard": 0.28956, "test/deg_true_count": 20.0, "test/deg_predicted_count": 20.0, "test/deg_scored_conditions": 14.0, "test/n_heldout_conditions": 18, "test/n_scored_conditions": 14, "feature_space": {"source_n_vars": 5060, "evaluated_n_vars": 5060, "prediction_n_vars": 5060, "qc_filtered": false}, "scope": "txpert_convention", "generator": "add"}}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp36h2k8q5/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE final_eval -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE tar_extra_metrics -> /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_extra --dataset adamson --folds 0"
+	User time (seconds): 730.92
+	System time (seconds): 44.15
+	Percent of CPU this job got: 113%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:20.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7326744
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 63
+	Minor (reclaiming a frame) page faults: 6318647
+	Voluntary context switches: 81628
+	Involuntary context switches: 14749
+	Swaps: 0
+	File system inputs: 488
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/A_tar_deg.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] final_eval: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] tar_extra_metrics: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py (2 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] tar_deg_mean: /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/scripts/tar_deg_mean.py (2 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+TARDEG adamson 0 {'test/deg_overlap': 8.0, 'test/deg_accuracy': 0.9953, 'test/deg_precision': 0.4, 'test/deg_recall': 0.4, 'test/deg_f1': 0.4, 'test/deg_jaccard': 0.2631, 'test/deg_true_count': 20.0, 'test/deg_predicted_count': 20.0} n 14
+[driver] deg_mean lowmem evaluator loaded from /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home/ada_ws/scLAMBDA/scripts/evaluate_prediction_artifact_lowmem.py
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpn1pxv80h/_remote_module_non_scriptable.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE deg_mean -> /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE final_eval -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE tar_deg_mean -> /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/missing_metrics_inference_20261010/scripts/tar_deg_mean.py
+TRACE tar_extra_metrics -> /scratch/saigum_code/recovered/scratch/saigum/DistributedscNOT/benchmark_runs/tar_missing_metrics_20261010/tar_extra_metrics.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py tar_deg --dataset adamson --folds 0 --gen mean"
+	User time (seconds): 41.71
+	System time (seconds): 3.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2775656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 1031853
+	Voluntary context switches: 13675
+	Involuntary context switches: 597
+	Swaps: 0
+	File system inputs: 56
+	File system outputs: 488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/A_final_eval.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+[repo_rewrite] final_eval: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing)
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Avg Wasserstein-2 Distance: 23.2547
+Avg Exact EMD (euclidean): 22.9978
+Avg Sinkhorn OT: 9472.8010
+Avg Sliced Wasserstein: 0.2446
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0050
+Average PseudoBulked MSE on DE genes: 0.1244
+Average Sign Flip % (All Genes): 28.72%
+Average Sign Flip % (DE Genes):  6.43%
+Avg PCC (Mean-based / GEARS): 0.9917
+Avg PCC (Sum-based / Trad):   0.9926
+Avg PCC (Mean-based / DE):    0.9740
+Avg PCC (Sum-based / DE):     0.9646
+Avg Delta PCC (Mean-based / GEARS): 0.7536
+Avg Delta PCC (Sum-based / Trad):   0.7265
+Avg Delta PCC (Mean-based / DE):    0.8377
+Avg Delta PCC (Sum-based / DE):     0.8686
+RESULT tar_base shrink0.3 test adamson 0 {"test/mse": 0.00501, "test/de_mse": 0.12444, "test/pseudo_bulked_pcc": 0.99166, "test/pseudo_bulked_pcc_de": 0.97404, "test/pseudo_bulked_delta_pcc": 0.75356, "test/pseudo_bulked_delta_pcc_de": 0.83769, "test/signflip_percentage": 0.28718, "test/singflip_percentage_de": 0.06429, "test/wass2_dist": 23.25471, "test/emd_dist": 22.99785, "test/sinkhorn_dist": 9472.80099, "test/sliced_wasserstein_dist": 0.24463, "test/mmd": 3e-05, "test/n_scored_conditions": 14, "test/n_missing_predictions": 0}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpzita6kvx/_remote_module_non_scriptable.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE final_eval -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/final_eval.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py final_eval --dataset adamson --folds 0 --tags tar_base --gens shrink0.3"
+	User time (seconds): 317.32
+	System time (seconds): 11.96
+	Percent of CPU this job got: 148%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:42.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 6829532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 3102795
+	Voluntary context switches: 78901
+	Involuntary context switches: 3840
+	Swaps: 0
+	File system inputs: 728
+	File system outputs: 544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/B_build_cache.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild)
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+adamson 0 train 55 conds; DE pad frac 0.0
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+adamson 0 val 6 conds; DE pad frac 0.0
+  adata.obs[obs_metrics.columns] = obs_metrics
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+adamson 0 test 14 conds; DE pad frac 0.0
+wrote /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/cache/adamson_fold0.npz
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpre4t53qy/_remote_module_non_scriptable.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py build_cache --dataset adamson --folds 0"
+	User time (seconds): 40.20
+	System time (seconds): 16.40
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 8481260
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 2490521
+	Voluntary context switches: 25586
+	Involuntary context switches: 693
+	Swaps: 0
+	File system inputs: 40
+	File system outputs: 29840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/B_build_cache_all.log
+[repo_rewrite] build_cache: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild)
+[repo_rewrite] build_cache_all: /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache_all.py (1 literal(s) -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild)
+adamson 0 val 6
+adamson 0 test 14
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp786q6sws/_remote_module_non_scriptable.py
+TRACE build_cache -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache.py
+TRACE build_cache_all -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/build_cache_all.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py build_cache_all --dataset adamson --folds 0"
+	User time (seconds): 11.29
+	System time (seconds): 2.83
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3013404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 674173
+	Voluntary context switches: 12052
+	Involuntary context switches: 452
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/B_run_tar.log
+[driver] lab.CACHE -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/cache
+adamson 0 {"describe": {"theta": {"hig2vec": 0.008999999612569809, "llm": 0.08399999886751175, "string": 0.16300000250339508, "go": 0.5759999752044678, "coexp": 0.035999998450279236, "resp": 0.028999999165534973, "eoq": 0.10499999672174454}, "tau": 2.667311185927009, "gamma": 1.0424121618270874, "self_scale": 0.9760237336158752}, "val": {"mse": 0.0021, "de_mse": 0.0092, "dpcc": 0.8688, "dpcc_de": 0.9794, "pcc_de": 0.9959, "flip_de": 0.0, "flip": 0.2583}, "val_all": {"mse": 0.0021, "de_mse": 0.0091, "dpcc": 0.8718, "dpcc_de": 0.9795, "pcc_de": 0.9959, "flip_de": 0.0, "flip": 0.2513, "n": 6}, "test": {"mse": 0.005, "de_mse": 0.1234, "dpcc": 0.7552, "dpcc_de": 0.8381, "pcc_de": 0.9743, "flip_de": 0.0679, "flip": 0.2871}, "test_all": {"mse": 0.005, "de_mse": 0.1236, "dpcc": 0.7564, "dpcc_de": 0.8381, "pcc_de": 0.9742, "flip_de": 0.0679, "flip": 0.2854, "n": 14}}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp88vm_agl/_remote_module_non_scriptable.py
+TRACE lab -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/lab.py
+TRACE methods -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/methods.py
+TRACE repo_rewrite -> /scratch/saigum_code/smoke_tests/_common/repo_rewrite.py
+TRACE run_tar -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/run_tar.py
+TRACE tar -> /scratch/saigum_code/experiments/tar_fast_retrieval_lab_20260928/tar.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/_ops.py
+TRACE __main__ -> /scratch/saigum_code/smoke_tests/tar/tar_driver.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /scratch/saigum_code/smoke_tests/tar/tar_driver.py run_tar --dataset adamson --folds 0 --tag tar_base"
+	User time (seconds): 19.60
+	System time (seconds): 1.69
+	Percent of CPU this job got: 111%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1589500
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 13
+	Minor (reclaiming a frame) page faults: 329352
+	Voluntary context switches: 4946
+	Involuntary context switches: 239
+	Swaps: 0
+	File system inputs: 2160
+	File system outputs: 1752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/B_compare.log
+== /scratch/saigum_code/data/tar_cache/adamson_fold0.npz vs /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/cache/adamson_fold0.npz
+  keys only in old: [] only in new: []
+  bank_conds: equal=True
+  bank_deltas: max|diff|=0
+  ctrl_sub: max|diff|=0
+  emb_go: max|diff|=0
+  emb_hig2vec: max|diff|=0
+  emb_llm: max|diff|=0
+  emb_string: max|diff|=0
+  genes: equal=True
+  pert_genes: equal=True
+  test_conds: equal=True
+  test_ctrl_mean: max|diff|=0
+  test_de: equal=True
+  test_means: max|diff|=0
+  test_ncell: equal=True
+  tr_ctrl_mean: max|diff|=0
+  train_conds: equal=True
+  train_ctrl_mean: max|diff|=0
+  train_de: equal=True
+  train_means: max|diff|=0
+  train_ncell: equal=True
+  val_conds: equal=True
+  val_ctrl_mean: max|diff|=0
+  val_de: equal=True
+  val_means: max|diff|=0
+  val_ncell: equal=True
+== /scratch/saigum_code/data/tar_cache/adamson_fold0_all.npz vs /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/cache/adamson_fold0_all.npz
+  keys only in old: [] only in new: []
+  ctrl_mean: max|diff|=0
+  genes: equal=True
+  test_conds: equal=True
+  test_de: equal=True
+  test_means: max|diff|=0
+  val_conds: equal=True
+  val_de: equal=True
+  val_means: max|diff|=0
+== /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_existing/benchmark_runs/fast_retrieval_lab_20260928/preds/tar_base/adamson_fold0.npz vs /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/tar/REPO_rebuild/benchmark_runs/fast_retrieval_lab_20260928/preds/tar_base/adamson_fold0.npz
+  keys only in old: [] only in new: []
+  test_all_conds: equal=True
+  test_all_delta: max|diff|=0
+  test_all_per_de_mse: max|diff|=0
+  test_all_per_dpcc: max|diff|=0
+  test_all_per_dpcc_de: max|diff|=0
+  test_all_per_flip: max|diff|=0
+  test_all_per_flip_de: max|diff|=0
+  test_all_per_mse: max|diff|=0
+  test_all_per_pcc_de: max|diff|=0
+  test_conds: equal=True
+  test_delta: max|diff|=0
+  val_all_conds: equal=True
+  val_all_delta: max|diff|=0
+  val_all_per_de_mse: max|diff|=0
+  val_all_per_dpcc: max|diff|=0
+  val_all_per_dpcc_de: max|diff|=0
+  val_all_per_flip: max|diff|=0
+  val_all_per_flip_de: max|diff|=0
+  val_all_per_mse: max|diff|=0
+  val_all_per_pcc_de: max|diff|=0
+  val_conds: equal=True
+  val_delta: max|diff|=0

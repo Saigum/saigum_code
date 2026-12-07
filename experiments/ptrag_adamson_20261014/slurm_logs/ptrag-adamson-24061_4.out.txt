@@ -1,0 +1,4 @@
+[2026-10-16T18:49:02+05:30] model=ptrag task=4 dataset=adamson fold=4 host=gnode074 gpu=0
+[complete] adamson/fold_4/ptrag (gpu 0)
+Tasks: 1; max_parallel: 1; failures: 0
+[2026-10-16T19:49:59+05:30] task=4 finished

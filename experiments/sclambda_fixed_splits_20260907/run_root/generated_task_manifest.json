@@ -1,0 +1,182 @@
+[
+  {
+    "dataset": "adamson",
+    "fold": 0,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_0.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_0.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0"
+  },
+  {
+    "dataset": "adamson",
+    "fold": 1,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_1.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_1.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_1"
+  },
+  {
+    "dataset": "adamson",
+    "fold": 2,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_2.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_2.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_2"
+  },
+  {
+    "dataset": "adamson",
+    "fold": 3,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_3.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_3.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_3"
+  },
+  {
+    "dataset": "adamson",
+    "fold": 4,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_4.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/adamson/fold_4.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_4"
+  },
+  {
+    "dataset": "norman",
+    "fold": 0,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_0.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_0.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_0"
+  },
+  {
+    "dataset": "norman",
+    "fold": 1,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_1.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_1.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_1"
+  },
+  {
+    "dataset": "norman",
+    "fold": 2,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_2.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_2.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_2"
+  },
+  {
+    "dataset": "norman",
+    "fold": 3,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_3.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_3.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_3"
+  },
+  {
+    "dataset": "norman",
+    "fold": 4,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/norman/fold_4.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/norman/fold_4.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/norman/fold_4"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 0,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_0.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_0.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_0"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 1,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_1.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_1.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_1"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 2,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_2.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_2.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_2"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 3,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_3.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_3.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_3"
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "fold": 4,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_4.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_rpe1_essential/fold_4.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_4"
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "fold": 0,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_0.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_0.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_0"
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "fold": 1,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_1.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_1.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_1"
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "fold": 2,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_2.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_2.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_2"
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "fold": 3,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_3.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_3.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_3"
+  },
+  {
+    "dataset": "replogle_k562_essential",
+    "fold": 4,
+    "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+    "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_4.json",
+    "split_source": "/scratch/saigum/DistributedscNOT/benchmark_runs/retrieval_otgenepert_task_benchmark/splits/replogle_k562_essential/fold_4.json",
+    "gene_embeddings": "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+    "run_output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_4"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "started_at": 1791985648.224179,
+  "tasks": {
+    "replogle_k562_essential/fold_2/ptrag": {
+      "dataset": "replogle_k562_essential",
+      "fold": 2,
+      "model": "ptrag",
+      "run_dir": "/scratch/saigum_2/runs/ptrag_replogle_20261014/results/runs/replogle_k562_essential/fold_2/ptrag",
+      "toml_config": "/scratch/saigum_2/runs/ptrag_replogle_20261014/setup/configs/replogle_k562_essential/fold_2.toml",
+      "gpu_id": "0",
+      "train_started_at": 1791985648.2257812,
+      "train_returncode": 0,
+      "train_finished_at": 1791989403.6581001,
+      "predict_started_at": 1791989403.6582386,
+      "predict_returncode": 0,
+      "predict_finished_at": 1791989507.4489436,
+      "metrics_started_at": 1791989507.4491248,
+      "metrics_returncode": 0,
+      "metrics_finished_at": 1791989894.1811004,
+      "status": "complete"
+    }
+  },
+  "finished_at": 1791989894.1960618,
+  "failures": 0
+}

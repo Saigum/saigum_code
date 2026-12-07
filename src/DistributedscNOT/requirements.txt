@@ -1,0 +1,14 @@
+# Third-party imports detected in the Python source files.
+# Versions are intentionally unpinned; install a PyTorch build compatible with
+# the cluster CUDA/toolchain before installing torch-geometric.
+anndata
+networkx
+numpy
+pandas
+scanpy
+scikit-learn
+scipy
+torch
+torch-geometric
+tqdm
+transformers

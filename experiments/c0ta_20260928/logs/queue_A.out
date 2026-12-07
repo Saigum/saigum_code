@@ -1,0 +1,2 @@
+./run_queue.sh: line 9: 1319904 Killed                  python -u main.py --config_path $R/configs/${ds}__c0_target_aligned__fold_${k}.yaml > $R/logs/${ds}_fold${k}.log 2>&1
+./run_queue.sh: line 9: 1326647 Killed                  python -u main.py --config_path $R/configs/${ds}__c0_target_aligned__fold_${k}.yaml > $R/logs/${ds}_fold${k}.log 2>&1

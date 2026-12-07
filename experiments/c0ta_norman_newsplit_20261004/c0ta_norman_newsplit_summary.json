@@ -1,0 +1,71 @@
+{
+  "folds": [
+    {
+      "test/mse": 0.0046627377466249625,
+      "test/de_mse": 0.2127617542374585,
+      "test/pseudo_bulked_delta_pcc": 0.5189742144001158,
+      "test/pseudo_bulked_delta_pcc_de": 0.6196755358066998,
+      "test/pseudo_bulked_pcc_de": 0.9510012425874409,
+      "test/singflip_percentage_de": 0.2947368445365052,
+      "test/signflip_percentage": 0.545024856140739,
+      "test/wass2_dist": 13.859278310835027,
+      "test/sinkhorn_dist": 9121.47203349972
+    },
+    {
+      "test/mse": 0.007848073556669988,
+      "test/de_mse": 0.9538189732455067,
+      "test/pseudo_bulked_delta_pcc": 0.4137985826004297,
+      "test/pseudo_bulked_delta_pcc_de": 0.4965571941807866,
+      "test/pseudo_bulked_pcc_de": 0.8012712121009826,
+      "test/singflip_percentage_de": 0.34250000976026057,
+      "test/signflip_percentage": 0.5600286886096001,
+      "test/wass2_dist": 13.822521810487888,
+      "test/sinkhorn_dist": 9324.165612109227
+    },
+    {
+      "test/mse": 0.003923402368673124,
+      "test/de_mse": 0.2547852788702585,
+      "test/pseudo_bulked_delta_pcc": 0.47143988460302355,
+      "test/pseudo_bulked_delta_pcc_de": 0.595021540671587,
+      "test/pseudo_bulked_pcc_de": 0.894736236333847,
+      "test/singflip_percentage_de": 0.2950000075623393,
+      "test/signflip_percentage": 0.5496138587594033,
+      "test/wass2_dist": 14.296958201708051,
+      "test/sinkhorn_dist": 9335.783975837783
+    },
+    {
+      "test/mse": 0.34912285851203795,
+      "test/de_mse": 59.70071682724215,
+      "test/pseudo_bulked_delta_pcc": 0.48943667929796947,
+      "test/pseudo_bulked_delta_pcc_de": 0.669908921633448,
+      "test/pseudo_bulked_pcc_de": 0.9061922260693142,
+      "test/singflip_percentage_de": 0.264285717691694,
+      "test/signflip_percentage": 0.5455911500113351,
+      "test/wass2_dist": 24.174474141668917,
+      "test/sinkhorn_dist": 9308.961428111648
+    },
+    {
+      "test/mse": 0.004620268702274189,
+      "test/de_mse": 0.585608011810109,
+      "test/pseudo_bulked_delta_pcc": 0.4352308392524719,
+      "test/pseudo_bulked_delta_pcc_de": 0.4621771115809679,
+      "test/pseudo_bulked_pcc_de": 0.8806699097156525,
+      "test/singflip_percentage_de": 0.3625000070780516,
+      "test/signflip_percentage": 0.5425970897078514,
+      "test/wass2_dist": 13.785132197473596,
+      "test/sinkhorn_dist": 9185.819512266058
+    }
+  ],
+  "mean": {
+    "test/mse": 0.07403546817725604,
+    "test/de_mse": 12.341538169081096,
+    "test/pseudo_bulked_delta_pcc": 0.4657760400308021,
+    "test/pseudo_bulked_delta_pcc_de": 0.5686680607746979,
+    "test/pseudo_bulked_pcc_de": 0.8867741653614475,
+    "test/singflip_percentage_de": 0.31180451732577014,
+    "test/signflip_percentage": 0.5485711286457857,
+    "test/wass2_dist": 15.987672932434696,
+    "test/sinkhorn_dist": 9255.240512364888
+  },
+  "scope": "native main.py; relabelled norman h5ad; norman/fold_k.json splits"
+}

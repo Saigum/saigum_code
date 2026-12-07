@@ -1,0 +1,28 @@
+[
+  {
+    "dataset": "replogle_k562_essential",
+    "model": "gat",
+    "n_folds": 5,
+    "w2_all_mean_mean": 29.544469475605347,
+    "w2_all_mean_std": 0.14425596945819147,
+    "w2_de_mean_mean": 2.4468738626281303,
+    "w2_de_mean_std": 0.019812811810108886,
+    "pseudobulk_delta_pearson_all_mean_mean": 0.5435725456013893,
+    "pseudobulk_delta_pearson_all_mean_std": 0.012351041067050707,
+    "pseudobulk_delta_pearson_de_mean_mean": 0.6418494006596325,
+    "pseudobulk_delta_pearson_de_mean_std": 0.01740919423987562
+  },
+  {
+    "dataset": "replogle_rpe1_essential",
+    "model": "gat",
+    "n_folds": 5,
+    "w2_all_mean_mean": 29.020535753295587,
+    "w2_all_mean_std": 0.06236193965329415,
+    "w2_de_mean_mean": 1.764493164892529,
+    "w2_de_mean_std": 0.06633318175015811,
+    "pseudobulk_delta_pearson_all_mean_mean": 0.6509434597932957,
+    "pseudobulk_delta_pearson_all_mean_std": 0.012888148252860651,
+    "pseudobulk_delta_pearson_de_mean_mean": 0.6815742930729628,
+    "pseudobulk_delta_pearson_de_mean_std": 0.026400195002265644
+  }
+]

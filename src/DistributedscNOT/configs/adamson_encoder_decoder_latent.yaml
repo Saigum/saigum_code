@@ -1,0 +1,50 @@
+seed: 0
+
+model:
+  hidden_dim: 256
+  nhead: 4
+  z_size: 4
+  use_latent: false
+  use_graph: false
+  latent_dim: 50
+  use_cheaper_potential: false
+  conditional_potential: false
+  use_film_potential: false
+  use_hypernetwork: false
+  use_pcnet: false
+
+data:
+  h5ad_path: "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad"
+  grn_tsv_path: ""
+  splits:
+    train: 0.8
+    val: 0.1
+    test: 0.2
+  go_root_path: "godata/adamson"
+  use_hvg: false
+
+training:
+  batch_size: 6
+  num_epochs: 15
+  num_steps: 50
+  t_iter: 5
+  f_iter: 2
+  gamma: 0.1
+  lr_transport: 0.0001
+  lr_potential: 0.00005
+  lambda_directionality: 0.15
+  critic_drift: 0.01
+  lambda_var_matching: 0.25
+  lambda_cov_matching: 0.05
+  use_sinkhorn: true
+  use_pseudobulk_mse: false
+  weight_decay: 0.0
+  ablate_potential_network: false
+  contrastive_pretraining: false
+  enforce_cycle_consistency: false
+  warmup_epochs: 2
+  validation_steps: 50
+  test_steps: 0
+  run_test: true
+  use_aido_potential: false
+  output_dir: "/scratch/saigum/ot_runs/adamson_encoder_decoder_latent"

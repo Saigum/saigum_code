@@ -1,0 +1,143 @@
+{
+  "package": "/scratch/saigum/kaggle_dataset_reproducibility",
+  "description": "Non-scLAMBDA checkpoints, saved inference artifacts, benchmark model artifacts, and result provenance.",
+  "moved_bundles": [
+    {
+      "source": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/txpert/regular_replogle_fixed_splits_20260726",
+      "files": 100,
+      "bytes": 13507123048,
+      "compatibility_symlink": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726"
+    },
+    {
+      "source": "/scratch/saigum/TxPert/runs/retrieval_train_inference_metrics_20260804",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/txpert/retrieval_train_inference_metrics_20260804",
+      "files": 182,
+      "bytes": 47582136115,
+      "compatibility_symlink": "/scratch/saigum/TxPert/runs/retrieval_train_inference_metrics_20260804"
+    },
+    {
+      "source": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_otgenepert_metrics_eval_20260711",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/txpert/otgenepert_metrics_eval_20260711",
+      "files": 16,
+      "bytes": 6986666952,
+      "compatibility_symlink": "/scratch/saigum/DistributedscNOT/benchmark_runs/txpert_otgenepert_metrics_eval_20260711"
+    },
+    {
+      "source": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_reruns",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/other_models/fivefold_reruns",
+      "files": 105,
+      "bytes": 1665920195,
+      "compatibility_symlink": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_reruns"
+    },
+    {
+      "source": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_retrieval_prior_ablations",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/other_models/fivefold_retrieval_prior_ablations",
+      "files": 351,
+      "bytes": 6039319281,
+      "compatibility_symlink": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_retrieval_prior_ablations"
+    },
+    {
+      "source": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_multigene_retrieval_seen_context",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/other_models/norman_multigene_retrieval_seen_context",
+      "files": 125,
+      "bytes": 245719006,
+      "compatibility_symlink": "/scratch/saigum/DistributedscNOT/benchmark_runs/norman_multigene_retrieval_seen_context"
+    },
+    {
+      "source": "/scratch/saigum/classic_ml_delta_prediction_outputs",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/other_models/classic_ml_delta_prediction_outputs",
+      "files": 12,
+      "bytes": 3485977,
+      "compatibility_symlink": "/scratch/saigum/classic_ml_delta_prediction_outputs"
+    }
+  ],
+  "copied_provenance": [
+    {
+      "source": "/scratch/saigum/final_resultset/fold_metrics.csv",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/fold_metrics.csv",
+      "files": 1,
+      "bytes": 240852
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/fold_metrics.json",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/fold_metrics.json",
+      "files": 1,
+      "bytes": 893758
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/summary_metrics.csv",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/summary_metrics.csv",
+      "files": 1,
+      "bytes": 53389
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/summary_metrics.json",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/summary_metrics.json",
+      "files": 1,
+      "bytes": 230244
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/metric_schema.json",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/metric_schema.json",
+      "files": 1,
+      "bytes": 5288
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/fusion_manifest.json",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/fusion_manifest.json",
+      "files": 1,
+      "bytes": 9089
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/txpert_consolidation_audit.json",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/txpert_consolidation_audit.json",
+      "files": 1,
+      "bytes": 2480
+    },
+    {
+      "source": "/scratch/saigum/final_resultset/README.md",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/final_resultset/README.md",
+      "files": 1,
+      "bytes": 2815
+    },
+    {
+      "source": "/scratch/saigum/retrieval_family_results_three_datasets_with_txpert_and_ablations",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/retrieval_family_results_three_datasets_with_txpert_and_ablations",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "source": "/scratch/saigum/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/retrieval_family_results_three_datasets_with_txpert_and_metric_pretrain",
+      "files": 0,
+      "bytes": 0
+    },
+    {
+      "source": "/scratch/saigum/retrieval_gears_otgenepert",
+      "package_path": "/scratch/saigum/kaggle_dataset_reproducibility/provenance/retrieval_gears_otgenepert",
+      "files": 17,
+      "bytes": 1884684
+    }
+  ],
+  "redundant_candidates_left_in_place": [
+    {
+      "path": "/scratch/saigum/TxPert/runs/txpert_otgenepert_metrics_eval_replogle",
+      "reason": "Older Replogle TxPert metric-evaluation bundle; superseded by the completed fixed-split native bundle."
+    },
+    {
+      "path": "/scratch/saigum/TxPert/runs/txpert_otgenepert_metrics_eval_smoke",
+      "reason": "Smoke-test-only TxPert artifact bundle."
+    },
+    {
+      "path": "/scratch/saigum/TxPert/cache/retrieval_train_inference_metrics_20260804",
+      "reason": "Large cached h5ad/split data; not needed when saved inference artifacts are packaged. Left in place."
+    },
+    {
+      "path": "/scratch/saigum/metrics/retrieval_train_inference_metrics_20260804",
+      "reason": "Mixed orchestration/status logs, including scLAMBDA-related entries; left in place."
+    }
+  ],
+  "sc_lambda_policy": "No path below /scratch/saigum/scLAMBDA was moved or copied by this packaging operation.",
+  "compatibility_policy": "Moved source bundles have absolute symlinks at their original paths so existing tables/scripts continue to resolve them."
+}

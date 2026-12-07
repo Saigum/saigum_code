@@ -1,0 +1,89 @@
+seed: 0
+
+model:
+  hidden_dim: 256
+  nhead: 4
+  z_size: 4
+  use_latent: false
+  use_graph: false
+  latent_dim: 50
+  use_cheaper_potential: false
+  conditional_potential: false
+  use_hypernetwork: false
+  use_pcnet: false
+  use_moe_decoder: false
+  use_ot_gene_pert_model: true
+  ot_gene_pert_root: "./ot-gene-pert"
+  ot_gene_pert_dataset_name: "dixit"
+  ot_gene_pert_ablation: null
+  ot_gene_pert_model_type: "retrieval_only_delta"
+  ot_gene_pert_use_go: true
+  ot_gene_pert_use_string: true
+  ot_gene_pert_filter_single_gene_only: false
+  ot_gene_pert_use_hig2vec: true
+  ot_gene_pert_hig2vec_path: "/scratch/saigum/DistributedscNOT/hig2vec_human_1000dim.pth"
+  ot_gene_pert_use_pcnet_rw: false
+  ot_gene_pert_hidden_dim: 160
+  ot_gene_pert_latent_dim: 96
+  ot_gene_pert_noise_dim: 0
+  ot_gene_pert_low_rank: 96
+  ot_gene_pert_lora_rank: 16
+  ot_gene_pert_dropout: 0.03
+  ot_gene_pert_retrieval_topk: 8
+  ot_gene_pert_retrieval_temperature: 0.15
+
+data:
+  h5ad_path: "/scratch/saigum/DistributedscNOT/datasets/dixit/dixit/perturb_processed_embeddings.h5ad"
+  grn_tsv_path: null
+  splits: {train: 0.8, val: 0.1, test: 0.2}
+  ae_weights_path: null
+  go_root_path: "/scratch/saigum/DistributedscNOT/godata/dixit"
+  use_hvg: false
+
+training:
+  batch_size: 64
+  num_epochs: 50
+  num_steps: 50
+  t_iter: 5
+  f_iter: 3
+  gamma: 0.1
+  lr_transport: 0.001
+  lr_potential: 0.001
+  lambda_directionality: 0.2
+  use_sinkhorn: false
+  use_pseudobulk_mse: false
+  use_sinkhorn_pseudobulk: false
+  weight_decay: 0.00001
+  ablate_potential_network: false
+  contrastive_pretraining: false
+  enforce_cycle_consistency: false
+  warmup_epochs: 0
+  validation_steps: 50
+  test_steps: 0
+  run_test: true
+  use_aido_potential: false
+  output_dir: "/scratch/saigum/DistributedscNOT/ot_runs/ot_gene_pert_dixit_retrieval_only_metric_pretrain_finetune"
+  foundation_emb_key: "X_aido_cell"
+  foundation_pretrain_epochs: 3
+  foundation_pretrain_batch_size: 256
+  foundation_pretrain_lr: 0.0005
+  moe_aux_loss_weight: 0.01
+  wandb_run_name: "DixitOTGenePertRetrievalOnlyMetricPretrainFinetune"
+  ot_gene_pert_n_critic_steps: 5
+  ot_gene_pert_pretrain_epochs: 10
+  ot_gene_pert_early_stop_patience: 20
+  ot_gene_pert_pretrain_lr: 0.001
+  ot_gene_pert_recon_coeff: 0.01
+  ot_gene_pert_use_sinkhorn_loss: true
+  ot_gene_pert_only_sinkhorn_val: false
+  ot_gene_pert_separate_deg_loss: true
+  ot_gene_pert_de_genes_coeff: 1.0
+  ot_gene_pert_mean_mse_coeff: 0.15
+  ot_gene_pert_pointwise_coeff: 0.01
+  ot_gene_pert_delta_cosine_coeff: 0.10
+  ot_gene_pert_delta_cosine_de_coeff: 0.18
+  ot_gene_pert_retrieved_prior_coeff: 0.20
+  ot_gene_pert_de_gate_supervision_coeff: 0.0
+  ot_gene_pert_metric_pretrain_epochs: 20
+  ot_gene_pert_metric_pretrain_lr: 0.001
+  ot_gene_pert_freeze_metric_after_pretrain: false

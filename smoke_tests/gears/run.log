@@ -1,0 +1,127 @@
+== prep (launcher STAGE=prep heredoc, SRC swapped)
+prep: cell_graphs.pkl exists, skipping (as the launcher prep stage is run once)
+== split pickle (launcher STAGE=train heredoc, SRC swapped)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+== train (1 epoch instead of the default 20)
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/train_gears_fold.py: /scratch/saigum/source/DistributedscNOT -> /scratch/saigum_code/src/DistributedscNOT_saigum_source (1x)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Done!
+Creating dataloaders....
+Done!
+Found local copy...
+Start Training...
+Epoch 1 Step 1 Train Loss: 0.5093
+Epoch 1 Step 51 Train Loss: 0.6703
+Epoch 1 Step 101 Train Loss: 0.4773
+Epoch 1 Step 151 Train Loss: 0.5875
+Epoch 1 Step 201 Train Loss: 0.5885
+Epoch 1 Step 251 Train Loss: 0.6358
+Epoch 1 Step 301 Train Loss: 0.5569
+Epoch 1 Step 351 Train Loss: 0.4828
+Epoch 1 Step 401 Train Loss: 0.5156
+Epoch 1 Step 451 Train Loss: 0.6694
+Epoch 1 Step 501 Train Loss: 0.5644
+Epoch 1 Step 551 Train Loss: 0.5952
+Epoch 1 Step 601 Train Loss: 0.5242
+Epoch 1 Step 651 Train Loss: 0.6558
+Epoch 1 Step 701 Train Loss: 0.5818
+Epoch 1 Step 751 Train Loss: 0.4754
+Epoch 1 Step 801 Train Loss: 0.6016
+Epoch 1 Step 851 Train Loss: 0.5336
+Epoch 1 Step 901 Train Loss: 0.5013
+Epoch 1 Step 951 Train Loss: 0.5138
+Epoch 1 Step 1001 Train Loss: 0.5776
+Epoch 1 Step 1051 Train Loss: 0.4871
+Epoch 1 Step 1101 Train Loss: 0.6430
+Epoch 1 Step 1151 Train Loss: 0.5475
+Epoch 1 Step 1201 Train Loss: 0.5431
+Epoch 1 Step 1251 Train Loss: 0.5318
+Epoch 1 Step 1301 Train Loss: 0.5551
+Epoch 1 Step 1351 Train Loss: 0.5416
+Epoch 1 Step 1401 Train Loss: 0.5310
+Epoch 1 Step 1451 Train Loss: 0.4948
+Epoch 1 Step 1501 Train Loss: 0.4930
+Epoch 1 Step 1551 Train Loss: 0.5758
+Epoch 1 Step 1601 Train Loss: 0.5285
+Epoch 1 Step 1651 Train Loss: 0.5512
+Epoch 1 Step 1701 Train Loss: 0.5412
+Epoch 1: Train Overall MSE: 0.0041 Validation Overall MSE: 0.0032. 
+Train Top 20 DE MSE: 0.0982 Validation Top 20 DE MSE: 0.0905. 
+Done!
+Start Testing...
+Best performing model: Test Top 20 DE MSE: 0.2755
+Done!
+[module] gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/__init__.py
+[module] gears.gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/gears.py
+[module] gears.inference -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/inference.py
+[module] gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/pertdata.py
+[module] run_gears_fixed_split_benchmark -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py
+[module] benchmark_runs.otgenepert_benchmark_common -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/otgenepert_benchmark_common.py
+[module] evaluate_saved_txpert_checkpoints -> not loaded
+[module] deg_mean -> not loaded
+[module] torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+[module] torch_geometric -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_geometric/__init__.py
+== score
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/score_gears_fold.py: /scratch/saigum/source/DistributedscNOT -> /scratch/saigum_code/src/DistributedscNOT_saigum_source (1x)
+[pathmap] /scratch/saigum_code/experiments/gears_replogle_20261016/scripts/score_gears_fold.py: /scratch/finish/4_otgenepert_deg_replogle/code/DistributedscNOT_original -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer (1x)
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Found local copy...
+Found local copy...
+These perturbations are not in the GO graph and their perturbation can thus not be predicted
+['SRPR+ctrl' 'SLMO2+ctrl' 'TIMM23+ctrl' 'AMIGO3+ctrl' 'KCTD16+ctrl']
+Local copy of pyg dataset is detected. Loading...
+Done!
+Creating dataloaders....
+Done!
+{
+ "fold": 0,
+ "test/mse": 0.007516295198001899,
+ "test/de_mse": 0.2754583687055856,
+ "test/pseudo_bulked_pcc": 0.9872058071196079,
+ "test/pseudo_bulked_pcc_de": 0.9251692928373814,
+ "test/pseudo_bulked_delta_pcc": 0.634647399187088,
+ "test/pseudo_bulked_delta_pcc_de": 0.7349495701491833,
+ "test/signflip_percentage": 0.3087944630533457,
+ "test/singflip_percentage_de": 0.10000000288709998,
+ "test/wass2_dist": 29.575596282041346,
+ "test/emd_dist": 29.24965459711823,
+ "test/sinkhorn_dist": 9342.215769688659,
+ "test/sliced_wasserstein_dist": 0.0981854759156704,
+ "test/mmd": 0.006097361489082687,
+ "test/n_heldout_conditions": 18,
+ "test/n_predicted_conditions": 16,
+ "test/n_scored_conditions": 16,
+ "test/n_test_cells_predicted": 7353,
+ "test/deg_overlap": 8.0,
+ "test/deg_accuracy": 0.9952569169960475,
+ "test/deg_precision": 0.4,
+ "test/deg_recall": 0.4,
+ "test/deg_f1": 0.4,
+ "test/deg_jaccard": 0.2567600808303305,
+ "test/deg_true_count": 20.0,
+ "test/deg_predicted_count": 20.0,
+ "test/deg_scored_conditions": 16
+}
+[module] gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/__init__.py
+[module] gears.gears -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/gears.py
+[module] gears.inference -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/inference.py
+[module] gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/gears/pertdata.py
+[module] run_gears_fixed_split_benchmark -> not loaded
+[module] benchmark_runs.otgenepert_benchmark_common -> not loaded
+[module] evaluate_saved_txpert_checkpoints -> not loaded
+[module] deg_mean -> not loaded
+[module] torch -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch/__init__.py
+[module] torch_geometric -> /home2/saigum/envs/gts/lib/python3.10/site-packages/torch_geometric/__init__.py
+== done
+
+real	8m12.366s
+user	9m14.516s
+sys	0m21.486s

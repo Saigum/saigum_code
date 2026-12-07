@@ -1,0 +1,32 @@
+{
+ "_note": "GENERATED 2026-10-19 from the runner argparse defaults (no overrides were passed by the launcher) + the per-fold paths the launcher used. GEARS has no config file of its own.",
+ "model": "gears",
+ "dataset": "norman",
+ "fold": 1,
+ "hyperparameters": {
+  "batch_size": 32,
+  "test_batch_size": 128,
+  "epochs": 20,
+  "lr": 0.001,
+  "weight_decay": 0.0005,
+  "hidden_size": 64,
+  "num_go_gnn_layers": 1,
+  "num_gene_gnn_layers": 1,
+  "decoder_hidden_size": 16,
+  "num_similar_genes_go_graph": 20,
+  "num_similar_genes_co_express_graph": 20,
+  "coexpress_threshold": 0.4,
+  "uncertainty": false,
+  "uncertainty_reg": 1.0,
+  "direction_lambda": 0.1
+ },
+ "runner": "/scratch/saigum_code/src/DistributedscNOT_saigum_source/benchmark_runs/run_gears_fixed_split_benchmark.py",
+ "runner_sha256": "2a5a9d367b10aec9b9091d899002983110b93bb60e88ab34bef5f4461e835858",
+ "launcher": "/scratch/saigum_code/experiments/gears_norman_20261006/run_norman_remaining_2gpu_gnode074.sbatch",
+ "split_pickle": "/scratch/saigum/runs/norman_single_gene_20261005/gears/splits/norman/fold_1.pkl",
+ "split_pickle_copy": "experiments/gears_norman_20261006/splits/norman/fold_1.pkl",
+ "run_output_dir": "/scratch/saigum/runs/norman_single_gene_20261005/gears/runs/norman/gears/fold_1",
+ "gears_resource_dir": "/scratch/saigum/inputs/gears_data (copy: data/gears_data)",
+ "notes": "run_gears_fixed_split_benchmark.py orchestrator (job 10080), --max-parallel 2 --n-folds 5; DEG later rescored on gnode071",
+ "runner_original": "/scratch/saigum/source/DistributedscNOT/benchmark_runs/run_gears_fixed_split_benchmark.py"
+}

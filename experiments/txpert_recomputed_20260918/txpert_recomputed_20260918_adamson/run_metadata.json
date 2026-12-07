@@ -1,0 +1,22 @@
+{
+  "datasets": ["adamson"],
+  "folds": [0, 1, 2, 3, 4],
+  "completed_fold_count": 5,
+  "gpu_id": 1,
+  "cuda_visible_devices": "1",
+  "prediction_archive": "/scratch/saigum/perturbation-model-reproducibility-20260807.zip",
+  "split_root": "/scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_retrieval_prior_ablations/od_rsr_canonical_fivefold/splits",
+  "evaluator": "/scratch/saigum/DistributedscNOT/benchmark_runs/evaluate_saved_txpert_checkpoints.py",
+  "evaluator_sha256": "d44cb813a0978ec9742a67e7f17f8f60401fae33347f18c364b9372ec011f092",
+  "python": "3.10.12",
+  "torch": "2.8.0+cu128",
+  "cuda_runtime": "12.8",
+  "anndata": "0.11.4",
+  "numpy": "2.2.6",
+  "pot": "0.9.6.post1",
+  "pvalue_method": "deterministic_common_reference_sample",
+  "pvalue_reference_size": 2048,
+  "final_resultset_overwritten": false,
+  "prediction_mode": "saved_txpert_predictions_from_archive",
+  "command": "CUDA_VISIBLE_DEVICES=1 /home2/saigum/envs/gts/bin/python benchmark_runs/evaluate_saved_txpert_checkpoints.py --txpert-root /scratch/saigum/DistributedscNOT/TxPert --distributedscnot-root /scratch/saigum/DistributedscNOT --datasets adamson --folds 0 1 2 3 4 --skip-predict --split-root /scratch/saigum/DistributedscNOT/benchmark_runs/fivefold_retrieval_prior_ablations/od_rsr_canonical_fivefold/splits --prediction-archive /scratch/saigum/perturbation-model-reproducibility-20260807.zip --output-root /scratch/saigum/DistributedscNOT/benchmark_runs/txpert_recomputed_20260918_adamson"
+}

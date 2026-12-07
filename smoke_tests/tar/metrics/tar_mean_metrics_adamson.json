@@ -1,0 +1,57 @@
+{
+ "adamson_fold0": {
+  "test/mse": 0.004987758627976291,
+  "test/de_mse": 0.12363230368022673,
+  "test/pseudo_bulked_pcc": 0.9917080061776298,
+  "test/pseudo_bulked_pcc_de": 0.9742059537342617,
+  "test/pseudo_bulked_delta_pcc": 0.7563767028706414,
+  "test/pseudo_bulked_delta_pcc_de": 0.8380544909409114,
+  "test/signflip_percentage": 0.2854460690702711,
+  "test/singflip_percentage_de": 0.06785714386829308,
+  "n": 14
+ },
+ "adamson_fold1": {
+  "test/mse": 0.002178908186033368,
+  "test/de_mse": 0.026615454947265485,
+  "test/pseudo_bulked_pcc": 0.996200688680013,
+  "test/pseudo_bulked_pcc_de": 0.992662787437439,
+  "test/pseudo_bulked_delta_pcc": 0.8567498326301575,
+  "test/pseudo_bulked_delta_pcc_de": 0.9673551281293233,
+  "test/signflip_percentage": 0.23920948406060535,
+  "test/singflip_percentage_de": 0.05333333387970925,
+  "n": 15
+ },
+ "adamson_fold2": {
+  "test/mse": 0.002073118720615569,
+  "test/de_mse": 0.04180853473595702,
+  "test/pseudo_bulked_pcc": 0.9963477070514972,
+  "test/pseudo_bulked_pcc_de": 0.9843067710216229,
+  "test/pseudo_bulked_delta_pcc": 0.8903438036258404,
+  "test/pseudo_bulked_delta_pcc_de": 0.9755150171426626,
+  "test/signflip_percentage": 0.2268774681366407,
+  "test/singflip_percentage_de": 0.02307692399391761,
+  "n": 13
+ },
+ "adamson_fold3": {
+  "test/mse": 0.003533788360073231,
+  "test/de_mse": 0.1408302487434412,
+  "test/pseudo_bulked_pcc": 0.9941508769989014,
+  "test/pseudo_bulked_pcc_de": 0.9669088311493397,
+  "test/pseudo_bulked_delta_pcc": 0.7984828888438642,
+  "test/pseudo_bulked_delta_pcc_de": 0.8510883660055697,
+  "test/signflip_percentage": 0.25816452130675316,
+  "test/singflip_percentage_de": 0.10312500363215804,
+  "n": 16
+ },
+ "adamson_fold4": {
+  "test/mse": 0.0018892138511599863,
+  "test/de_mse": 0.02661333342685419,
+  "test/pseudo_bulked_pcc": 0.9967801220276776,
+  "test/pseudo_bulked_pcc_de": 0.9921500612707699,
+  "test/pseudo_bulked_delta_pcc": 0.8822666056015912,
+  "test/pseudo_bulked_delta_pcc_de": 0.9744002819061279,
+  "test/signflip_percentage": 0.2395605620215921,
+  "test/singflip_percentage_de": 0.011764706276795444,
+  "n": 17
+ }
+}

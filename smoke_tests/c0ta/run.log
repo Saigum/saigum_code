@@ -1,0 +1,346 @@
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/run.trace
++ export CUDA_VISIBLE_DEVICES=0 PYTHONDONTWRITEBYTECODE=1 WANDB_MODE=disabled WANDB_DISABLED=true OMP_NUM_THREADS=8 PYTHONUNBUFFERED=1
++ CUDA_VISIBLE_DEVICES=0
++ PYTHONDONTWRITEBYTECODE=1
++ WANDB_MODE=disabled
++ WANDB_DISABLED=true
++ OMP_NUM_THREADS=8
++ PYTHONUNBUFFERED=1
++ PY=/home2/saigum/envs/gts/bin/python
++ SC=/scratch/saigum_code
++ T=/scratch/saigum_code/smoke_tests/_common/trace_run.py
++ ME=/scratch/saigum_code/smoke_tests/c0ta
++ OUT=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta
++ mkdir -p /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta
++ cd /scratch/saigum_code/src/DistributedscNOT
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py main.py --config_path /scratch/saigum_code/smoke_tests/c0ta/adamson__c0_target_aligned__fold_0.yaml
++ SH=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO
++ rm -rf /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO
++ mkdir -p /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928 /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/missing_metrics_inference_20261010
++ F4=/scratch/saigum_code/src/DistributedscNOT_finish4_infer
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs
++ '[' benchmark_runs = benchmark_runs ']'
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets
++ '[' datasets = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
++ '[' datasets.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
++ '[' finnish_model.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/gembeddings
++ '[' gembeddings = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/gembeddings /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
++ '[' main.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
++ '[' models.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
++ '[' od_rsr.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/ot-gene-pert
++ '[' ot-gene-pert = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/ot-gene-pert /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/*
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
++ '[' utils.py = benchmark_runs ']'
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/diagnose_relation_retrieval.py
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/diagnose_relation_retrieval.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/fast_retrieval_lab_20260928
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/__pycache__
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/__pycache__ /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ for e in $F4/benchmark_runs/*
++ case $(basename $e) in
+++ basename /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/retrieval_otgenepert_task_benchmark
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/retrieval_otgenepert_task_benchmark /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/
++ ln -s /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/missing_metrics_inference_20261010/scripts
++ export DSCNOT_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO
++ DSCNOT_REPO=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO
++ cd /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py --dataset adamson --folds 0 --alias c0_target_aligned --config_pattern '/scratch/saigum_code/smoke_tests/c0ta/{ds}__c0_target_aligned__fold_{fold}.yaml'
++ export HOME=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home
++ HOME=/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/home
++ cd /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta
++ /usr/bin/time -v /home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py --model c0ta --dataset adamson --folds 0 --scope txpert --config_pattern '/scratch/saigum_code/smoke_tests/c0ta/adamson__c0_target_aligned__fold_{fold}.yaml' --orig_metrics_pattern '/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/c0_rescore/c0_target_aligned/adamson/fold_{fold}/txpert_convention_metrics.json' --out /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/infer
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/train.log
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+[ OTGenePert ] target_aligned_bank rows=55/55 median_rho=-0.870
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[ OTGenePert ] target_self_knockdown enabled
+[ OTGenePert ] trainer_init
+[ OTGenePert ] model_on_device=cuda:0
+[ OTGenePert ] source_tensors=4
+[ OTGenePert ] pretrain_params=2165744
+
+[ OTGenePert Pretrain ]:   0%|          | 0/1 [00:00<?, ?it/s, loss=1004.575]
+[ OTGenePert Pretrain ]: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s, loss=1004.575]
+[ OTGenePert Pretrain ]: 100%|██████████| 1/1 [00:00<00:00,  2.39it/s, loss=1004.575]
+
+[ OTGenePert RetrievalPretrain ]:   0%|          | 0/1 [00:03<?, ?it/s, loss=0.2178, cos=0.1461, mag=0.1256]
+[ OTGenePert RetrievalPretrain ]: 100%|██████████| 1/1 [00:03<00:00,  3.03s/it, loss=0.2178, cos=0.1461, mag=0.1256]
+[ OTGenePert RetrievalPretrain ]: 100%|██████████| 1/1 [00:03<00:00,  3.03s/it, loss=0.2178, cos=0.1461, mag=0.1256]
+[ OTGenePert ] retrieval_pretrain loss_initial=0.2178 loss_final=0.2178 cos_final=0.1461 mag_final=0.1256
+[ OTGenePert ] retrieval_metric_frozen=true
+
+[ OTGenePert Train ]:   0%|          | 0/1 [00:00<?, ?it/s][ OTGenePert ][ retrieval_debug ] pert=TMED10+ctrl self_match_would_have_occurred=True excluded_count=1 support_size=9 max_weight=0.4656960368156433 entropy=1.5152413845062256 effective_neighbors=3.3988983631134033 response_disagreement=0.07538020610809326 signed_mode=entmax negative_ratio=None positive_support=None negative_support=None alpha=1.5 top_conditions=['TMED2+ctrl', 'STT3A+ctrl', 'COPB1+ctrl', 'GBF1+ctrl', 'TTI2+ctrl', 'YIPF5+ctrl', 'SCYL1+ctrl', 'GMPPB+ctrl'] top_indices=[52, 12, 43, 25, 20, 6, 36, 17] attn_weights=[0.4656960368156433, 0.22314520180225372, 0.13920357823371887, 0.0744197741150856, 0.031819988042116165, 0.030620692297816277, 0.02329161763191223, 0.01173942256718874]
+
+[ OTGenePert Train ]:   0%|          | 0/1 [00:05<?, ?it/s, train=279.093, val=259.038]
+[ OTGenePert Train ]: 100%|██████████| 1/1 [00:05<00:00,  5.07s/it, train=279.093, val=259.038]
+[ OTGenePert Train ]: 100%|██████████| 1/1 [00:05<00:00,  5.07s/it, train=279.093, val=259.038]
+Avg Wasserstein-2 Distance: 23.2964
+Avg Exact EMD (euclidean): 23.0362
+Avg Sinkhorn OT: 10060.3607
+Avg Sliced Wasserstein: 0.3050
+Avg MMD: 0.3886
+Average PseudoBulked MSE: 0.0067
+Average PseudoBulked MSE on DE genes: 0.1695
+Average Sign Flip % (All Genes): 35.05%
+Average Sign Flip % (DE Genes):  9.64%
+Avg PCC (Mean-based / GEARS): 0.9889
+Avg PCC (Sum-based / Trad):   0.9880
+Avg PCC (Mean-based / DE):    0.9605
+Avg PCC (Sum-based / DE):     0.9493
+Avg Delta PCC (Mean-based / GEARS): 0.6477
+Avg Delta PCC (Sum-based / Trad):   0.5538
+Avg Delta PCC (Mean-based / DE):    0.7561
+Avg Delta PCC (Sum-based / DE):     0.8188
+Done.
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT/main.py
+TRACE _remote_module_non_scriptable -> /tmp/tmpk_f830fz/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT/datasets.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT/finnish_model.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT/od_rsr.py
+TRACE torch.classes -> /scratch/saigum_code/src/DistributedscNOT/_classes.py
+TRACE torch.ops -> /scratch/saigum_code/src/DistributedscNOT/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT/utils.py
+TRACE __main__ -> /scratch/saigum_code/src/DistributedscNOT/main.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py main.py --config_path /scratch/saigum_code/smoke_tests/c0ta/adamson__c0_target_aligned__fold_0.yaml"
+	User time (seconds): 9245.22
+	System time (seconds): 94.73
+	Percent of CPU this job got: 1071%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 14:31.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14055084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 110
+	Minor (reclaiming a frame) page faults: 22426718
+	Voluntary context switches: 134338
+	Involuntary context switches: 51487
+	Swaps: 0
+	File system inputs: 528416
+	File system outputs: 115752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/rescore.log
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+[ OTGenePert ] target_aligned_bank rows=55/55 median_rho=-0.870
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[ OTGenePert ] target_self_knockdown enabled
+Avg Wasserstein-2 Distance: 23.2956
+Avg Exact EMD (euclidean): 23.0355
+Avg Sinkhorn OT: 10070.3324
+Avg Sliced Wasserstein: 0.3056
+Avg MMD: 0.3972
+Average PseudoBulked MSE: 0.0067
+Average PseudoBulked MSE on DE genes: 0.1687
+Average Sign Flip % (All Genes): 35.08%
+Average Sign Flip % (DE Genes):  9.64%
+Avg PCC (Mean-based / GEARS): 0.9889
+Avg PCC (Sum-based / Trad):   0.9879
+Avg PCC (Mean-based / DE):    0.9606
+Avg PCC (Sum-based / DE):     0.9493
+Avg Delta PCC (Mean-based / GEARS): 0.6482
+Avg Delta PCC (Sum-based / Trad):   0.5525
+Avg Delta PCC (Mean-based / DE):    0.7567
+Avg Delta PCC (Sum-based / DE):     0.8190
+Done.
+NATIVE_REPRO (rerun, recorded) adamson 0 {'test/mse': (0.0067, 0.0067), 'test/de_mse': (0.1687, 0.1695), 'test/pseudo_bulked_delta_pcc': (0.6482, 0.6477), 'test/pseudo_bulked_delta_pcc_de': (0.7567, 0.7561)}
+TXPERT_CONV adamson 0 {"test/mse": 0.00669, "test/de_mse": 0.16916, "test/pseudo_bulked_pcc": 0.98889, "test/pseudo_bulked_pcc_de": 0.96044, "test/pseudo_bulked_delta_pcc": 0.64966, "test/pseudo_bulked_delta_pcc_de": 0.75667, "test/signflip_percentage": 0.34979, "test/singflip_percentage_de": 0.09286, "test/wass2_dist": 23.33786, "test/emd_dist": 23.07101, "test/sinkhorn_dist": 10049.02449, "test/sliced_wasserstein_dist": 0.30579, "test/mmd": 0.39721, "test/n_heldout_conditions": 18, "test/n_scored_conditions": 14}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py
+TRACE _remote_module_non_scriptable -> /tmp/tmprckewypi/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/__init__.py
+TRACE gears.data_utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/data_utils.py
+TRACE gears.gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/gears.py
+TRACE gears.inference -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/inference.py
+TRACE gears.model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/model.py
+TRACE gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/pertdata.py
+TRACE gears.utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/utils.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py --dataset adamson --folds 0 --alias c0_target_aligned --config_pattern /scratch/saigum_code/smoke_tests/c0ta/{ds}__c0_target_aligned__fold_{fold}.yaml"
+	User time (seconds): 505.86
+	System time (seconds): 30.03
+	Percent of CPU this job got: 138%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:25.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 13943172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 45
+	Minor (reclaiming a frame) page faults: 6774242
+	Voluntary context switches: 98490
+	Involuntary context switches: 5256
+	Swaps: 0
+	File system inputs: 115488
+	File system outputs: 111888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+########## /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/ckpt_infer.log
+Device: cuda
+Original shape: (68603, 5060)
+Shape after filtering: (68599, 5060)
+USE_EMBEDDINGS = False
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24193, Perturbed: 32289
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 24140, Perturbed: 8475
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 23955, Perturbed: 3407
+[ OTGenePert ] target_aligned_bank rows=55/55 median_rho=-0.870
+[ OTGenePert ] build_model type=retrieval_composed_delta_entmax n_genes=5060 sources=4
+[ OTGenePert ] build_model_done retrieval_composed_delta_entmax alpha=1.5 learn_alpha=False
+[ OTGenePert ] target_self_knockdown enabled
+Avg Wasserstein-2 Distance: 23.2956
+Avg Exact EMD (euclidean): 23.0355
+Avg Sinkhorn OT: 10070.3324
+Avg Sliced Wasserstein: 0.3056
+Avg MMD: 0.3972
+Average PseudoBulked MSE: 0.0067
+Average PseudoBulked MSE on DE genes: 0.1687
+Average Sign Flip % (All Genes): 35.08%
+Average Sign Flip % (DE Genes):  9.64%
+Avg PCC (Mean-based / GEARS): 0.9889
+Avg PCC (Sum-based / Trad):   0.9879
+Avg PCC (Mean-based / DE):    0.9606
+Avg PCC (Sum-based / DE):     0.9493
+Avg Delta PCC (Mean-based / GEARS): 0.6482
+Avg Delta PCC (Sum-based / Trad):   0.5525
+Avg Delta PCC (Mean-based / DE):    0.7567
+Avg Delta PCC (Sum-based / DE):     0.8190
+Done.
+DEG c0ta adamson 0 {'test/deg_overlap': 6.8571, 'test/deg_accuracy': 0.9948, 'test/deg_precision': 0.3429, 'test/deg_recall': 0.3429, 'test/deg_f1': 0.3429, 'test/deg_jaccard': 0.217, 'test/deg_true_count': 20.0, 'test/deg_predicted_count': 20.0} n 14 repro {'test/mse': [0.006694442787972678, 0.006694442787972678], 'test/de_mse': [0.16916405398764514, 0.16916405398764514], 'test/pseudo_bulked_pcc': [0.9888887320246015, 0.9888887320246015], 'test/pseudo_bulked_delta_pcc_de': [0.7566674117531095, 0.7566674117531095], 'test/wass2_dist': [23.337863693273782, 23.337863693273782]}
+=== TRACE_IMPORTS (module -> realpath) ===
+TRACE __mp_main__ -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py
+TRACE _remote_module_non_scriptable -> /tmp/tmp_ezbne8o/_remote_module_non_scriptable.py
+TRACE benchmark_runs.entmax_deg_metrics -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/entmax_deg_metrics.py
+TRACE datasets -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/datasets.py
+TRACE deg_mean -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/missing_metrics_inference_20261010/scripts/deg_mean.py
+TRACE evaluate_saved_txpert_checkpoints -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/evaluate_saved_txpert_checkpoints.py
+TRACE finnish_model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/finnish_model.py
+TRACE gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/__init__.py
+TRACE gears.data_utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/data_utils.py
+TRACE gears.gears -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/gears.py
+TRACE gears.inference -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/inference.py
+TRACE gears.model -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/model.py
+TRACE gears.pertdata -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/pertdata.py
+TRACE gears.utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/gears/utils.py
+TRACE main -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/main.py
+TRACE models -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/models.py
+TRACE od_rsr -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/od_rsr.py
+TRACE rescore_c0_txpert_convention -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/benchmark_runs/fast_retrieval_lab_20260928/rescore_c0_txpert_convention.py
+TRACE torch.classes -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/_classes.py
+TRACE torch.ops -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/_ops.py
+TRACE utils -> /scratch/saigum_code/src/DistributedscNOT_finish4_infer/utils.py
+TRACE __main__ -> /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py
+	Command being timed: "/home2/saigum/envs/gts/bin/python -u /scratch/saigum_code/smoke_tests/_common/trace_run.py /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/missing_metrics_inference_20261010/scripts/ckpt_infer.py --model c0ta --dataset adamson --folds 0 --scope txpert --config_pattern /scratch/saigum_code/smoke_tests/c0ta/adamson__c0_target_aligned__fold_{fold}.yaml --orig_metrics_pattern /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/REPO/benchmark_runs/fast_retrieval_lab_20260928/c0_rescore/c0_target_aligned/adamson/fold_{fold}/txpert_convention_metrics.json --out /tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/c0ta/infer"
+	User time (seconds): 418.96
+	System time (seconds): 26.46
+	Percent of CPU this job got: 152%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:52.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 14171908
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 5679514
+	Voluntary context switches: 83386
+	Involuntary context switches: 3993
+	Swaps: 0
+	File system inputs: 728
+	File system outputs: 110176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,1106 @@
+{
+  "report_type": "sclambda_current_training_inference_results",
+  "generated_on": "2026-09-09",
+  "model": "sclambda",
+  "folds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "primary_run_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907",
+  "datasets": {
+    "adamson": {
+      "status": "training_and_inference_complete",
+      "training_completed_folds": 5,
+      "inference_completed_folds": 5,
+      "metrics_available_folds": 5,
+      "aggregate_mean_metrics": {
+        "test/mse": 0.0043025083064552085,
+        "test/de_mse": 0.0,
+        "test/pseudo_bulked_pcc": 0.9926979250076194,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.7313581627619972,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/wass2_dist": 22.01188220882157,
+        "test/emd_dist": 21.712836820946965
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_0.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "original_train_eval_run",
+            "retry_orchestrator_status": null,
+            "log_path": null
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_0/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "adamson",
+            "model": "sclambda",
+            "fold": 0,
+            "test/mse": 0.007027972502530449,
+            "test/de_mse": 0.0,
+            "test/avg_pvalue": 0.9915411971319137,
+            "test/pseudo_bulked_pcc": 0.9883341590563456,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.6897547907299466,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.3172595451275508,
+            "test/singflip_percentage_de": 0.0,
+            "test/wass2_dist": 23.05973558791033,
+            "test/emd_dist": 22.792077207847356,
+            "test/sinkhorn_dist": 51880.16135293606,
+            "test/sliced_wasserstein_dist": 0.24599703152974448,
+            "test/mmd": 0.02092020772397518,
+            "test/deg_overlap": 0.0,
+            "test/deg_accuracy": 0.0,
+            "test/deg_precision": 0.0,
+            "test/deg_recall": 0.0,
+            "test/deg_f1": 0.0,
+            "test/deg_jaccard": 0.0,
+            "test/deg_true_count": 0.0,
+            "test/deg_predicted_count": 0.0,
+            "test/deg_scored_conditions": 0,
+            "test/n_test_conditions": 18,
+            "test/n_test_cells": 8530,
+            "test/n_control_cells": 24263,
+            "test/n_de_conditions": 86,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_0/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_0.json",
+            "missing_embedding_count": 3
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_1.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_1.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_1/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "adamson",
+            "model": "sclambda",
+            "fold": 1,
+            "test/n_test_conditions": 17,
+            "test/n_test_cells": 8905,
+            "test/n_control_cells": 24263,
+            "test/prediction_control_cells": 24263,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_1/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_1.json",
+            "missing_embedding_count": 3,
+            "test/mse": 0.0029850832412621994,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9948173721283186,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.7261345373829959,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.29444315275517324,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 86,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 21.866593895749787,
+            "test/emd_dist": 21.615094365891554,
+            "test/sinkhorn_dist": 48266.927841563265,
+            "test/sliced_wasserstein_dist": 0.22779703490874348,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 2,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_2.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_2.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_2/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "adamson",
+            "model": "sclambda",
+            "fold": 2,
+            "test/n_test_conditions": 17,
+            "test/n_test_cells": 8453,
+            "test/n_control_cells": 24263,
+            "test/prediction_control_cells": 24263,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_2/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_2.json",
+            "missing_embedding_count": 3,
+            "test/mse": 0.004808224953354939,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.99157026060146,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.6720330043127246,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.28813066728667747,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 86,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 21.768347113475308,
+            "test/emd_dist": 21.366868354206414,
+            "test/sinkhorn_dist": 50236.09307400643,
+            "test/sliced_wasserstein_dist": 0.23594549648901997,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 3,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_3.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/adamson_fold_3.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_3/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "adamson",
+            "model": "sclambda",
+            "fold": 3,
+            "test/n_test_conditions": 17,
+            "test/n_test_cells": 9374,
+            "test/n_control_cells": 24263,
+            "test/prediction_control_cells": 24263,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_3/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_3.json",
+            "missing_embedding_count": 3,
+            "test/mse": 0.003717137685538653,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.993791428416777,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.7625784465221931,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.26999534991862356,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 86,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 21.62140710684872,
+            "test/emd_dist": 21.327391682644496,
+            "test/sinkhorn_dist": 45472.67502902599,
+            "test/sliced_wasserstein_dist": 0.22514510592993567,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 4,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/adamson_fold_4.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "original_train_eval_run",
+            "retry_orchestrator_status": null,
+            "log_path": null
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/adamson/fold_4/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "adamson",
+            "model": "sclambda",
+            "fold": 4,
+            "test/mse": 0.0029741231495897997,
+            "test/de_mse": 0.0,
+            "test/avg_pvalue": 0.9948422490365573,
+            "test/pseudo_bulked_pcc": 0.9949764048351961,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.8062900348621256,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.28411996539901285,
+            "test/singflip_percentage_de": 0.0,
+            "test/wass2_dist": 21.74332734012371,
+            "test/emd_dist": 21.46275249414501,
+            "test/sinkhorn_dist": 47632.25583951804,
+            "test/sliced_wasserstein_dist": 0.22223664907848134,
+            "test/mmd": 0.015560116618871689,
+            "test/deg_overlap": 0.0,
+            "test/deg_accuracy": 0.0,
+            "test/deg_precision": 0.0,
+            "test/deg_recall": 0.0,
+            "test/deg_f1": 0.0,
+            "test/deg_jaccard": 0.0,
+            "test/deg_true_count": 0.0,
+            "test/deg_predicted_count": 0.0,
+            "test/deg_scored_conditions": 0,
+            "test/n_test_conditions": 17,
+            "test/n_test_cells": 9078,
+            "test/n_control_cells": 24263,
+            "test/n_de_conditions": 86,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/adamson/fold_4/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/adamson/fold_4.json",
+            "missing_embedding_count": 3
+          }
+        }
+      ]
+    },
+    "replogle_k562_essential": {
+      "status": "training_and_inference_complete",
+      "training_completed_folds": 5,
+      "inference_completed_folds": 5,
+      "metrics_available_folds": 5,
+      "aggregate_mean_metrics": {
+        "test/mse": 0.0056780464816136335,
+        "test/de_mse": 0.0,
+        "test/pseudo_bulked_pcc": 0.9897030683440188,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.40619856535690557,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/wass2_dist": 29.067041296942097,
+        "test/emd_dist": 28.762629575201952
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_0.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_0.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_0/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_k562_essential",
+            "model": "sclambda",
+            "fold": 0,
+            "test/n_test_conditions": 219,
+            "test/n_test_cells": 30611,
+            "test/n_control_cells": 10691,
+            "test/prediction_control_cells": 10691,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_0/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_0.json",
+            "missing_embedding_count": 7,
+            "test/mse": 0.005883259976231684,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9893369339115614,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.40832032580914573,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.3658365296803653,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1092,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 29.029871298237204,
+            "test/emd_dist": 28.723991493762966,
+            "test/sinkhorn_dist": 129396.90259590143,
+            "test/sliced_wasserstein_dist": 0.31961752399462,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_1.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_1.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_1/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_k562_essential",
+            "model": "sclambda",
+            "fold": 1,
+            "test/n_test_conditions": 219,
+            "test/n_test_cells": 30545,
+            "test/n_control_cells": 10691,
+            "test/prediction_control_cells": 10691,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_1/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_1.json",
+            "missing_embedding_count": 7,
+            "test/mse": 0.005567097437321357,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9898748018343925,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.40031210092986985,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.367110502283105,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1092,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 29.18434957644967,
+            "test/emd_dist": 28.870089295719144,
+            "test/sinkhorn_dist": 128974.79566830867,
+            "test/sliced_wasserstein_dist": 0.32231688989351875,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 2,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_2.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_2.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_2/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_k562_essential",
+            "model": "sclambda",
+            "fold": 2,
+            "test/n_test_conditions": 218,
+            "test/n_test_cells": 29884,
+            "test/n_control_cells": 10691,
+            "test/prediction_control_cells": 10691,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_2/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_2.json",
+            "missing_embedding_count": 7,
+            "test/mse": 0.006458468961373501,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9882815488724948,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.4199611628663643,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.36356146788990823,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1092,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 29.286554170453375,
+            "test/emd_dist": 28.9812720679436,
+            "test/sinkhorn_dist": 129685.94864888342,
+            "test/sliced_wasserstein_dist": 0.3227655227304599,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 3,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_3.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_3.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_3/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_k562_essential",
+            "model": "sclambda",
+            "fold": 3,
+            "test/n_test_conditions": 218,
+            "test/n_test_cells": 28587,
+            "test/n_control_cells": 10691,
+            "test/prediction_control_cells": 10691,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_3/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_3.json",
+            "missing_embedding_count": 7,
+            "test/mse": 0.005441092124257937,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9901582622120666,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.40226766233773237,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.36646605504587154,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1092,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.906669175207437,
+            "test/emd_dist": 28.6130942047563,
+            "test/sinkhorn_dist": 131822.86024074705,
+            "test/sliced_wasserstein_dist": 0.31955779637765447,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 4,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_k562_essential_fold_4.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_k562_essential_fold_4.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_k562_essential/fold_4/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_k562_essential",
+            "model": "sclambda",
+            "fold": 4,
+            "test/n_test_conditions": 218,
+            "test/n_test_cells": 32433,
+            "test/n_control_cells": 10691,
+            "test/prediction_control_cells": 10691,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_k562_essential/fold_4/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_k562_essential/replogle_k562_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_k562_essential/fold_4.json",
+            "missing_embedding_count": 7,
+            "test/mse": 0.0050403139088836865,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9908637948895789,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.40013157484141565,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.36534403669724774,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1092,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.927762264362798,
+            "test/emd_dist": 28.62470081382775,
+            "test/sinkhorn_dist": 126203.7672335461,
+            "test/sliced_wasserstein_dist": 0.3176638378736076,
+            "test/deg_scored_conditions": 0
+          }
+        }
+      ]
+    },
+    "replogle_rpe1_essential": {
+      "status": "training_and_inference_complete",
+      "training_completed_folds": 5,
+      "inference_completed_folds": 5,
+      "metrics_available_folds": 5,
+      "aggregate_mean_metrics": {
+        "test/mse": 0.010614092081823621,
+        "test/de_mse": 0.0,
+        "test/pseudo_bulked_pcc": 0.978684074874686,
+        "test/pseudo_bulked_pcc_de": 0.0,
+        "test/pseudo_bulked_delta_pcc": 0.5585774298811331,
+        "test/pseudo_bulked_delta_pcc_de": 0.0,
+        "test/wass2_dist": 28.24316789531614,
+        "test/emd_dist": 27.93838479840597
+      },
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_0.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_0.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_0/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_rpe1_essential",
+            "model": "sclambda",
+            "fold": 0,
+            "test/n_test_conditions": 309,
+            "test/n_test_cells": 29506,
+            "test/n_control_cells": 11485,
+            "test/prediction_control_cells": 11485,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_0/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_0.json",
+            "missing_embedding_count": 15,
+            "test/mse": 0.011753951747145226,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9763485279862658,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.5760680103465542,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.31936181229773464,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1543,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.37452560996248,
+            "test/emd_dist": 28.062090688313358,
+            "test/sinkhorn_dist": 119975.0816398277,
+            "test/sliced_wasserstein_dist": 0.2923957320671637,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_1.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_1.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_1/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_rpe1_essential",
+            "model": "sclambda",
+            "fold": 1,
+            "test/n_test_conditions": 309,
+            "test/n_test_cells": 31650,
+            "test/n_control_cells": 11485,
+            "test/prediction_control_cells": 11485,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_1/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_1.json",
+            "missing_embedding_count": 15,
+            "test/mse": 0.009642563471314421,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9806039752199113,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.5414111300095268,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.32742071197411005,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1543,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.066531321684703,
+            "test/emd_dist": 27.772238251248478,
+            "test/sinkhorn_dist": 112672.48692693988,
+            "test/sliced_wasserstein_dist": 0.28670221297100523,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 2,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_2.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_2.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_2/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_rpe1_essential",
+            "model": "sclambda",
+            "fold": 2,
+            "test/n_test_conditions": 309,
+            "test/n_test_cells": 30699,
+            "test/n_control_cells": 11485,
+            "test/prediction_control_cells": 11485,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_2/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_2.json",
+            "missing_embedding_count": 15,
+            "test/mse": 0.011003743604346989,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9778791885054602,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.5383020920510201,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.32915598705501614,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1543,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.28807966271679,
+            "test/emd_dist": 27.98326631463085,
+            "test/sinkhorn_dist": 115922.03793250506,
+            "test/sliced_wasserstein_dist": 0.28848194535881955,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 3,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_3.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_3.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_3/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_rpe1_essential",
+            "model": "sclambda",
+            "fold": 3,
+            "test/n_test_conditions": 308,
+            "test/n_test_cells": 30956,
+            "test/n_control_cells": 11485,
+            "test/prediction_control_cells": 11485,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_3/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_3.json",
+            "missing_embedding_count": 15,
+            "test/mse": 0.01028863494942122,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9793380778210944,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.5610561722697038,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.3209954545454546,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1543,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.314358259396034,
+            "test/emd_dist": 28.002204395743696,
+            "test/sinkhorn_dist": 116606.56995420807,
+            "test/sliced_wasserstein_dist": 0.2899627654583423,
+            "test/deg_scored_conditions": 0
+          }
+        },
+        {
+          "fold": 4,
+          "training": {
+            "status": "completed",
+            "checkpoint_present": true,
+            "original_orchestrator_status": "completed_inference_failed",
+            "returncode": 0,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/node_local_orchestrator/task_logs/replogle_rpe1_essential_fold_4.log"
+          },
+          "inference": {
+            "status": "completed",
+            "metrics_present": true,
+            "source": "inference_only_retry",
+            "retry_orchestrator_status": "completed",
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/inference_only_orchestrator/task_logs/replogle_rpe1_essential_fold_4.log"
+          },
+          "metrics_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/evaluation/runs/replogle_rpe1_essential/fold_4/sclambda_test_metrics.json",
+          "metrics": {
+            "dataset": "replogle_rpe1_essential",
+            "model": "sclambda",
+            "fold": 4,
+            "test/n_test_conditions": 308,
+            "test/n_test_cells": 28437,
+            "test/n_control_cells": 11485,
+            "test/prediction_control_cells": 11485,
+            "test/deg_control_cells": 1024,
+            "test/pvalue_skipped": true,
+            "test/distribution_metrics_approximate": false,
+            "test/distribution_sample_size": 0,
+            "test/distribution_only": false,
+            "checkpoint_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/runs/replogle_rpe1_essential/fold_4/model/ckpt.pth",
+            "data_path": "/scratch/saigum/DistributedscNOT/datasets/replogle_rpe1_essential/replogle_rpe1_essential/perturb_processed_embeddings.h5ad",
+            "split_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_fixed_splits_20260907/splits/replogle_rpe1_essential/fold_4.json",
+            "missing_embedding_count": 15,
+            "test/mse": 0.010381566636890245,
+            "test/de_mse": 0.0,
+            "test/pseudo_bulked_pcc": 0.9792506048406984,
+            "test/pseudo_bulked_pcc_de": 0.0,
+            "test/pseudo_bulked_delta_pcc": 0.5760497447288607,
+            "test/pseudo_bulked_delta_pcc_de": 0.0,
+            "test/signflip_percentage": 0.3182915584415585,
+            "test/singflip_percentage_de": 0.0,
+            "test/n_de_conditions": 1543,
+            "test/deg_method": "top absolute predicted mean effect; p-values skipped",
+            "test/wass2_dist": 28.1723446228207,
+            "test/emd_dist": 27.87212434209347,
+            "test/sinkhorn_dist": 118051.87949201626,
+            "test/sliced_wasserstein_dist": 0.28865891075753547,
+            "test/deg_scored_conditions": 0
+          }
+        }
+      ]
+    },
+    "norman": {
+      "status": "training_failed_inference_not_started",
+      "training_completed_folds": 0,
+      "inference_completed_folds": 0,
+      "metrics_available_folds": 0,
+      "current_run_root": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907",
+      "failure": "ModuleNotFoundError: No module named 'sclambda'",
+      "folds": [
+        {
+          "fold": 0,
+          "training": {
+            "status": "failed",
+            "orchestrator_status": "failed",
+            "returncode": 1,
+            "error": "ModuleNotFoundError: No module named 'sclambda'",
+            "checkpoint_present": false,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_0.log",
+            "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0/train_inference_status.json"
+          },
+          "inference": {
+            "status": "not_started",
+            "reason": "training_failed",
+            "metrics_present": false
+          },
+          "metrics_path": null,
+          "metrics": null,
+          "status_payload": {
+            "dataset": "norman",
+            "fold": 0,
+            "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0",
+            "training": {
+              "status": "failed",
+              "command": [
+                "/home2/saigum/envs/gts/bin/python",
+                "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+                "--dataset",
+                "norman",
+                "--fold",
+                "0",
+                "--data-path",
+                "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+                "--split-path",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_0.json",
+                "--gene-embeddings",
+                "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+                "--output-dir",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_0"
+              ],
+              "started_at": "2026-09-09T02:55:27+0530",
+              "returncode": 1,
+              "finished_at": "2026-09-09T02:55:28+0530"
+            },
+            "inference": {
+              "status": "not_started",
+              "reason": "training_failed"
+            }
+          }
+        },
+        {
+          "fold": 1,
+          "training": {
+            "status": "failed",
+            "orchestrator_status": "failed",
+            "returncode": 1,
+            "error": "ModuleNotFoundError: No module named 'sclambda'",
+            "checkpoint_present": false,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_1.log",
+            "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1/train_inference_status.json"
+          },
+          "inference": {
+            "status": "not_started",
+            "reason": "training_failed",
+            "metrics_present": false
+          },
+          "metrics_path": null,
+          "metrics": null,
+          "status_payload": {
+            "dataset": "norman",
+            "fold": 1,
+            "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1",
+            "training": {
+              "status": "failed",
+              "command": [
+                "/home2/saigum/envs/gts/bin/python",
+                "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+                "--dataset",
+                "norman",
+                "--fold",
+                "1",
+                "--data-path",
+                "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+                "--split-path",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_1.json",
+                "--gene-embeddings",
+                "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+                "--output-dir",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_1"
+              ],
+              "started_at": "2026-09-09T02:55:27+0530",
+              "returncode": 1,
+              "finished_at": "2026-09-09T02:55:28+0530"
+            },
+            "inference": {
+              "status": "not_started",
+              "reason": "training_failed"
+            }
+          }
+        },
+        {
+          "fold": 2,
+          "training": {
+            "status": "failed",
+            "orchestrator_status": "failed",
+            "returncode": 1,
+            "error": "ModuleNotFoundError: No module named 'sclambda'",
+            "checkpoint_present": false,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_2.log",
+            "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2/train_inference_status.json"
+          },
+          "inference": {
+            "status": "not_started",
+            "reason": "training_failed",
+            "metrics_present": false
+          },
+          "metrics_path": null,
+          "metrics": null,
+          "status_payload": {
+            "dataset": "norman",
+            "fold": 2,
+            "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2",
+            "training": {
+              "status": "failed",
+              "command": [
+                "/home2/saigum/envs/gts/bin/python",
+                "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+                "--dataset",
+                "norman",
+                "--fold",
+                "2",
+                "--data-path",
+                "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+                "--split-path",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_2.json",
+                "--gene-embeddings",
+                "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+                "--output-dir",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_2"
+              ],
+              "started_at": "2026-09-09T02:55:27+0530",
+              "returncode": 1,
+              "finished_at": "2026-09-09T02:55:28+0530"
+            },
+            "inference": {
+              "status": "not_started",
+              "reason": "training_failed"
+            }
+          }
+        },
+        {
+          "fold": 3,
+          "training": {
+            "status": "failed",
+            "orchestrator_status": "failed",
+            "returncode": 1,
+            "error": "ModuleNotFoundError: No module named 'sclambda'",
+            "checkpoint_present": false,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_3.log",
+            "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3/train_inference_status.json"
+          },
+          "inference": {
+            "status": "not_started",
+            "reason": "training_failed",
+            "metrics_present": false
+          },
+          "metrics_path": null,
+          "metrics": null,
+          "status_payload": {
+            "dataset": "norman",
+            "fold": 3,
+            "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3",
+            "training": {
+              "status": "failed",
+              "command": [
+                "/home2/saigum/envs/gts/bin/python",
+                "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+                "--dataset",
+                "norman",
+                "--fold",
+                "3",
+                "--data-path",
+                "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+                "--split-path",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_3.json",
+                "--gene-embeddings",
+                "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+                "--output-dir",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_3"
+              ],
+              "started_at": "2026-09-09T02:55:42+0530",
+              "returncode": 1,
+              "finished_at": "2026-09-09T02:55:43+0530"
+            },
+            "inference": {
+              "status": "not_started",
+              "reason": "training_failed"
+            }
+          }
+        },
+        {
+          "fold": 4,
+          "training": {
+            "status": "failed",
+            "orchestrator_status": "failed",
+            "returncode": 1,
+            "error": "ModuleNotFoundError: No module named 'sclambda'",
+            "checkpoint_present": false,
+            "log_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/node_local_orchestrator/task_logs/norman_fold_4.log",
+            "status_path": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4/train_inference_status.json"
+          },
+          "inference": {
+            "status": "not_started",
+            "reason": "training_failed",
+            "metrics_present": false
+          },
+          "metrics_path": null,
+          "metrics": null,
+          "status_payload": {
+            "dataset": "norman",
+            "fold": 4,
+            "output_dir": "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4",
+            "training": {
+              "status": "failed",
+              "command": [
+                "/home2/saigum/envs/gts/bin/python",
+                "/scratch/saigum/scLAMBDA/scripts/norman_fixed/run_norman_fixed_split.py",
+                "--dataset",
+                "norman",
+                "--fold",
+                "4",
+                "--data-path",
+                "/scratch/saigum/DistributedscNOT/datasets/norman/norman/perturb_processed_embeddings.h5ad",
+                "--split-path",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/splits/norman/fold_4.json",
+                "--gene-embeddings",
+                "/scratch/saigum/DistributedscNOT/gembeddings/hig2vec_human_1000dim.pth",
+                "--output-dir",
+                "/scratch/saigum/scLAMBDA/runs/fivefold_fixed_splits/sclambda_norman_fixed_20260907/runs/norman/fold_4"
+              ],
+              "started_at": "2026-09-09T02:55:42+0530",
+              "returncode": 1,
+              "finished_at": "2026-09-09T02:55:43+0530"
+            },
+            "inference": {
+              "status": "not_started",
+              "reason": "training_failed"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Adamson and both Replogle datasets have checkpoint and metric artifacts for all five folds.",
+    "Adamson folds 1-3 and all Replogle folds completed through the inference-only retry; Adamson folds 0 and 4 completed in the original run.",
+    "Norman failed before training in every fold because the copied Norman runner could not import the sclambda package; inference was not started.",
+    "This report reflects filesystem artifacts and orchestrator logs as of 2026-09-09; no jobs were launched while generating it."
+  ]
+}

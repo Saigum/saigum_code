@@ -1,0 +1,50 @@
+{
+  "canonical_splits": "/scratch/saigum_code/data/splits",
+  "full_gene_settings": {
+    "embed_key": null,
+    "output_space": "all",
+    "pert_col": "condition",
+    "batch_col": "cell_type",
+    "cell_type_key": "cell_type",
+    "control_pert": "ctrl"
+  },
+  "tasks": [
+    {
+      "dataset": "adamson",
+      "fold": 0,
+      "cell_type": "K562(?)",
+      "source_h5ad": "/scratch/saigum_code/data/datasets/adamson/adamson/perturb_processed_embeddings.h5ad",
+      "canonical_split": "/scratch/saigum_code/data/splits/adamson/fold_0.json",
+      "toml_config": "/tmp/claude-3339/-scratch-finish/1da5abee-48cd-4da7-85e2-9e34c0c34ea6/scratchpad/smoke_out/setup/configs/adamson/fold_0.toml",
+      "val_conditions": [
+        "GNPNAT1+ctrl",
+        "IDH3A+ctrl",
+        "MANF+ctrl",
+        "MARS+ctrl",
+        "MRPL39+ctrl",
+        "SLC35B1+ctrl",
+        "SPCS2+ctrl"
+      ],
+      "test_conditions": [
+        "ARHGAP22+ctrl",
+        "CARS+ctrl",
+        "CCND3+ctrl",
+        "DAD1+ctrl",
+        "DDOST+ctrl",
+        "EIF2S1+ctrl",
+        "FECH+ctrl",
+        "HARS+ctrl",
+        "HSPA9+ctrl",
+        "MRGBP+ctrl",
+        "MTHFD1+ctrl",
+        "OST4+ctrl",
+        "SARS+ctrl",
+        "SEC61B+ctrl",
+        "SEC61G+ctrl",
+        "SLMO2+ctrl",
+        "TIMM23+ctrl",
+        "ZNF326+ctrl"
+      ]
+    }
+  ]
+}

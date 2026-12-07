@@ -1,0 +1,42 @@
+[
+  {
+    "dataset": "norman",
+    "model": "otgenepert",
+    "fold": 0,
+    "split_json_path": "/scratch/saigum_2/source/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_0.json",
+    "config_path": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_0.yaml",
+    "output_dir": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/runs/norman/otgenepert/fold_0"
+  },
+  {
+    "dataset": "norman",
+    "model": "otgenepert",
+    "fold": 1,
+    "split_json_path": "/scratch/saigum_2/source/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_1.json",
+    "config_path": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_1.yaml",
+    "output_dir": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/runs/norman/otgenepert/fold_1"
+  },
+  {
+    "dataset": "norman",
+    "model": "otgenepert",
+    "fold": 2,
+    "split_json_path": "/scratch/saigum_2/source/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_2.json",
+    "config_path": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_2.yaml",
+    "output_dir": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/runs/norman/otgenepert/fold_2"
+  },
+  {
+    "dataset": "norman",
+    "model": "otgenepert",
+    "fold": 3,
+    "split_json_path": "/scratch/saigum_2/source/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_3.json",
+    "config_path": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_3.yaml",
+    "output_dir": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/runs/norman/otgenepert/fold_3"
+  },
+  {
+    "dataset": "norman",
+    "model": "otgenepert",
+    "fold": 4,
+    "split_json_path": "/scratch/saigum_2/source/DistributedscNOT/benchmark_runs/norman_true_single_gene_fivefold_20260923/splits/norman/fold_4.json",
+    "config_path": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/generated_configs/norman/otgenepert/fold_4.yaml",
+    "output_dir": "/scratch/saigum_2/runs/norman_single_gene_20261005/otgenepert/runs/norman/otgenepert/fold_4"
+  }
+]

@@ -1,0 +1,335 @@
+--- rebuilt/finnish_model__run_20260911T1136Z.py	2026-10-21 15:43:33.415824350 +0530
++++ /scratch/saigum_code/src/DistributedscNOT_saigum_source/finnish_model.py	2026-10-19 15:13:38.051747884 +0530
+@@ -31,6 +31,7 @@
+     SourcewiseLowRankResidualModel,
+     SourceAttentionHyperLoRAModel,
+ )
++from od_rsr import RetrievalComposedODRSRModel, build_od_rsr_oracle_cache
+ 
+ 
+ def condition_to_primary_pert(condition: str) -> str:
+@@ -946,6 +947,11 @@
+     graph_mix_layers: int = 2,
+     graph_mix_topk: int = 8,
+     graph_mix_temperature: float = 0.2,
++    od_rsr_candidate_topk_per_source: int = 16,
++    od_rsr_candidate_pool_size: int = 64,
++    od_rsr_max_selected: int = 8,
++    od_rsr_key_dim: int = 128,
++    od_rsr_response_dim: int = 64,
+ ) -> torch.nn.Module:
+     print(f"[ OTGenePert ] build_model type={model_type} n_genes={n_genes} sources={len(artifacts.gene_embs_list)}", flush=True)
+     external_model = artifacts.modules["model"]
+@@ -1148,6 +1154,35 @@
+             flush=True,
+         )
+         return model
++    if model_type == "retrieval_composed_od_rsr":
++        pert_input_dims = [int(embedding.shape[1]) for embedding in artifacts.gene_embs_list]
++        model = RetrievalComposedODRSRModel(
++            n_genes=n_genes,
++            pert_input_dims=pert_input_dims,
++            hidden_dim=hidden_dim,
++            latent_dim=latent_dim,
++            noise_dim=noise_dim,
++            low_rank=low_rank,
++            lora_rank=lora_rank,
++            dropout=dropout,
++            retrieval_temperature=retrieval_temperature,
++            retrieval_alpha=retrieval_alpha,
++            learn_retrieval_alpha=learn_retrieval_alpha,
++            retrieval_alpha_min=retrieval_alpha_min,
++            retrieval_alpha_max=retrieval_alpha_max,
++            entmax_bisection_iterations=entmax_bisection_iterations,
++            candidate_topk_per_source=od_rsr_candidate_topk_per_source,
++            candidate_pool_size=od_rsr_candidate_pool_size,
++            max_selected=od_rsr_max_selected,
++            key_dim=od_rsr_key_dim,
++            response_dim=od_rsr_response_dim,
++        )
++        print(
++            "[ OTGenePert ] build_model_done retrieval_composed_od_rsr "
++            f"pool={od_rsr_candidate_pool_size} max_selected={od_rsr_max_selected}",
++            flush=True,
++        )
++        return model
+     if model_type == "source_attention_hyper_lora":
+         pert_input_dims = [int(embedding.shape[1]) for embedding in artifacts.gene_embs_list]
+         model = SourceAttentionHyperLoRAModel(
+@@ -1204,6 +1239,146 @@
+     return generator
+ 
+ 
++def _load_or_build_od_rsr_oracle(
++    *,
++    model: torch.nn.Module,
++    artifacts: OTGenePertArtifacts,
++    gene_embs: list[torch.Tensor],
++    global_ctrl_mean: torch.Tensor,
++    device: torch.device,
++    cache_path: Optional[str],
++    candidate_topk_per_source: int,
++    candidate_pool_size: int,
++    max_selected: int,
++    lambda_k: float,
++    huber_weight: float,
++    correlation_weight: float,
++    magnitude_weight: float,
++    fit_iterations: int,
++) -> dict[str, Any]:
++    if cache_path:
++        path = Path(cache_path).expanduser().resolve()
++        if path.is_file():
++            cached = torch.load(path, map_location="cpu")
++            expected_settings = {
++                "candidate_topk_per_source": int(candidate_topk_per_source),
++                "candidate_pool_size": int(candidate_pool_size),
++                "max_selected": int(max_selected),
++                "lambda_k": float(lambda_k),
++                "huber_weight": float(huber_weight),
++                "correlation_weight": float(correlation_weight),
++                "magnitude_weight": float(magnitude_weight),
++                "fit_iterations": int(fit_iterations),
++            }
++            cached_settings = cached.get("settings", {}) if isinstance(cached, dict) else {}
++            settings_match = all(
++                cached_settings.get(key) == value
++                for key, value in expected_settings.items()
++            )
++            if (
++                isinstance(cached, dict)
++                and cached.get("schema_version") == 1
++                and settings_match
++            ):
++                print(f"[ OTGenePert ] od_rsr_oracle_cache=reuse path={path}", flush=True)
++                return cached
++            print(f"[ OTGenePert ] od_rsr_oracle_cache=stale_or_incompatible path={path}", flush=True)
++    if (
++        artifacts.bank_gene_pert_idx is None
++        or artifacts.bank_deltas is None
++        or not artifacts.bank_condition_names
++    ):
++        return {"schema_version": 1, "records": {}, "settings": {}}
++    print("[ OTGenePert ] od_rsr_oracle_cache=build", flush=True)
++    cache = build_od_rsr_oracle_cache(
++        model,
++        gene_embs=gene_embs,
++        bank_gene_pert_idx=artifacts.bank_gene_pert_idx.to(device),
++        bank_deltas=artifacts.bank_deltas.to(device),
++        bank_condition_names=artifacts.bank_condition_names,
++        bank_primary_pert_names=artifacts.bank_primary_pert_names,
++        control_x=global_ctrl_mean.unsqueeze(0).to(device),
++        build_valid_mask=_build_bank_valid_mask,
++        candidate_topk_per_source=candidate_topk_per_source,
++        candidate_pool_size=candidate_pool_size,
++        max_selected=max_selected,
++        lambda_k=lambda_k,
++        huber_weight=huber_weight,
++        correlation_weight=correlation_weight,
++        magnitude_weight=magnitude_weight,
++        fit_iterations=fit_iterations,
++    )
++    if cache_path:
++        path.parent.mkdir(parents=True, exist_ok=True)
++        torch.save(cache, path)
++        print(f"[ OTGenePert ] od_rsr_oracle_cache=write path={path}", flush=True)
++    return cache
++
++
++def _pretrain_od_rsr_selector(
++    *,
++    model: torch.nn.Module,
++    cache: dict[str, Any],
++    gene_embs: list[torch.Tensor],
++    bank_gene_pert_idx: torch.Tensor,
++    bank_deltas: torch.Tensor,
++    bank_condition_names: list[str],
++    global_ctrl_mean: torch.Tensor,
++    device: torch.device,
++    epochs: int,
++    lr: float,
++    temperature: float,
++) -> dict[str, float]:
++    records = cache.get("records", {})
++    if epochs <= 0 or not records:
++        return {}
++    params = list(model.od_rsr_parameters())
++    if hasattr(model, "metric_learning_parameters"):
++        params.extend(model.metric_learning_parameters())
++    unique_params = list({id(parameter): parameter for parameter in params}.values())
++    optimizer = torch.optim.Adam(unique_params, lr=lr)
++    history: dict[str, list[float]] = defaultdict(list)
++    for epoch in range(epochs):
++        model.train()
++        order = list(records)
++        random.shuffle(order)
++        totals = defaultdict(float)
++        for condition in order:
++            record = records[condition]
++            bank_index = int(record["query_bank_index"])
++            query_idx = bank_gene_pert_idx[bank_index : bank_index + 1]
++            target_delta = bank_deltas[bank_index]
++            optimizer.zero_grad(set_to_none=True)
++            losses = model.od_rsr_teacher_forced_loss(
++                x=global_ctrl_mean.unsqueeze(0),
++                gene_embs=gene_embs,
++                query_idx=query_idx,
++                bank_gene_pert_idx=bank_gene_pert_idx,
++                bank_deltas=bank_deltas,
++                record=record,
++                target_delta=target_delta,
++                temperature=temperature,
++            )
++            losses["total"].backward()
++            optimizer.step()
++            for name, value in losses.items():
++                totals[name] += float(value.detach().item())
++        count = max(len(order), 1)
++        for name in ("total", "rank", "weight", "response"):
++            history[f"od_rsr_pretrain_{name}"].append(totals[name] / count)
++        print(
++            "[ OTGenePert ODRSRPretrain ] "
++            f"epoch={epoch + 1}/{epochs} loss={history['od_rsr_pretrain_total'][-1]:.4f} "
++            f"rank={history['od_rsr_pretrain_rank'][-1]:.4f} "
++            f"response={history['od_rsr_pretrain_response'][-1]:.4f}",
++            flush=True,
++        )
++    return {name: values[-1] for name, values in history.items()} | {
++        "od_rsr_pretrain_total_initial": history["od_rsr_pretrain_total"][0],
++        "od_rsr_pretrain_total_final": history["od_rsr_pretrain_total"][-1],
++    }
++
++
+ def train_ot_gene_pert_model(
+     artifacts: OTGenePertArtifacts,
+     model: torch.nn.Module,
+@@ -1244,6 +1419,21 @@
+     metric_pretrain_ranking_margin: float = 0.05,
+     metric_pretrain_ranking_topk: int = 5,
+     freeze_metric_after_pretrain: bool = False,
++    od_rsr_pretrain_epochs: int = 0,
++    od_rsr_pretrain_lr: float = 1e-3,
++    od_rsr_pretrain_temperature: float = 1.0,
++    od_rsr_final_loss_coeff: float = 0.0,
++    od_rsr_oracle_cache_path: Optional[str] = None,
++    od_rsr_candidate_topk_per_source: int = 16,
++    od_rsr_candidate_pool_size: int = 64,
++    od_rsr_max_selected: int = 8,
++    od_rsr_key_dim: int = 128,
++    od_rsr_response_dim: int = 64,
++    od_rsr_oracle_lambda_k: float = 0.01,
++    od_rsr_oracle_huber_weight: float = 1.0,
++    od_rsr_oracle_correlation_weight: float = 1.0,
++    od_rsr_oracle_magnitude_weight: float = 0.1,
++    od_rsr_oracle_fit_iterations: int = 20,
+ ) -> tuple[torch.nn.Module, dict[str, list[float]]]:
+     loss_utils = artifacts.modules["utils"]
+     mse = loss_utils.mse
+@@ -1260,6 +1450,44 @@
+     bank_de_masks = getattr(artifacts, "bank_de_masks", None)
+     bank_condition_names = artifacts.bank_condition_names
+     bank_primary_pert_names = artifacts.bank_primary_pert_names
++    od_rsr_cache: dict[str, Any] = {"records": {}}
++    if hasattr(model, "od_rsr_teacher_forced_loss") and global_ctrl_mean is not None:
++        od_rsr_cache = _load_or_build_od_rsr_oracle(
++            model=model,
++            artifacts=artifacts,
++            gene_embs=gene_embs,
++            global_ctrl_mean=global_ctrl_mean,
++            device=device,
++            cache_path=od_rsr_oracle_cache_path,
++            candidate_topk_per_source=od_rsr_candidate_topk_per_source,
++            candidate_pool_size=od_rsr_candidate_pool_size,
++            max_selected=od_rsr_max_selected,
++            lambda_k=od_rsr_oracle_lambda_k,
++            huber_weight=od_rsr_oracle_huber_weight,
++            correlation_weight=od_rsr_oracle_correlation_weight,
++            magnitude_weight=od_rsr_oracle_magnitude_weight,
++            fit_iterations=od_rsr_oracle_fit_iterations,
++        )
++    od_rsr_stats = {}
++    if (
++        hasattr(model, "od_rsr_teacher_forced_loss")
++        and bank_gene_pert_idx is not None
++        and bank_deltas is not None
++        and bank_condition_names
++    ):
++        od_rsr_stats = _pretrain_od_rsr_selector(
++            model=model,
++            cache=od_rsr_cache,
++            gene_embs=gene_embs,
++            bank_gene_pert_idx=bank_gene_pert_idx,
++            bank_deltas=bank_deltas,
++            bank_condition_names=bank_condition_names,
++            global_ctrl_mean=global_ctrl_mean,
++            device=device,
++            epochs=od_rsr_pretrain_epochs,
++            lr=od_rsr_pretrain_lr,
++            temperature=od_rsr_pretrain_temperature,
++        )
+ 
+     if hasattr(model, "reconstruction_parameters"):
+         pretrain_params = list(model.reconstruction_parameters())
+@@ -1391,6 +1619,9 @@
+             metric_pretrain_stats["metric_pretrain_ranking_loss_initial"],
+             metric_pretrain_stats["metric_pretrain_ranking_loss_final"],
+         ]
++    if od_rsr_stats:
++        for key, value in od_rsr_stats.items():
++            history[key] = [float(value)]
+ 
+     pbar = tqdm(range(max_epochs), desc="[ OTGenePert Train ]")
+     for _ in pbar:
+@@ -1400,6 +1631,7 @@
+         total_train_all_reconstruction = 0.0
+         total_train_de_reconstruction = 0.0
+         total_train_de_delta_pearson = 0.0
++        total_train_od_rsr_loss = 0.0
+ 
+         indices = list(range(len(train_loader)))
+         random.shuffle(indices)
+@@ -1429,6 +1661,27 @@
+                 return_aux=True,
+             )
+             pred = model_out["pred"]
++            od_rsr_loss_value = pred.sum() * 0.0
++            if (
++                od_rsr_final_loss_coeff > 0
++                and hasattr(model, "od_rsr_teacher_forced_loss")
++                and bank_gene_pert_idx is not None
++                and bank_deltas is not None
++                and current_condition_name in od_rsr_cache.get("records", {})
++            ):
++                record = od_rsr_cache["records"][current_condition_name]
++                od_rsr_query_bank_index = int(record["query_bank_index"])
++                od_rsr_terms = model.od_rsr_teacher_forced_loss(
++                    x=x,
++                    gene_embs=gene_embs,
++                    query_idx=gene_pert_idx,
++                    bank_gene_pert_idx=bank_gene_pert_idx,
++                    bank_deltas=bank_deltas,
++                    record=record,
++                    target_delta=bank_deltas[od_rsr_query_bank_index],
++                    temperature=od_rsr_pretrain_temperature,
++                )
++                od_rsr_loss_value = od_rsr_terms["total"]
+             if not logged_retrieval_debug and "retrieval_debug" in model_out:
+                 debug = model_out["retrieval_debug"]
+                 debug_top_indices = debug.get("top_indices", [])
+@@ -1517,6 +1770,8 @@
+                 loss = loss + (final_de_reconstruction_coeff * de_reconstruction_term)
+             if final_de_delta_pearson_coeff > 0:
+                 loss = loss + (final_de_delta_pearson_coeff * de_delta_pearson_term)
++            if od_rsr_final_loss_coeff > 0:
++                loss = loss + (od_rsr_final_loss_coeff * od_rsr_loss_value)
+ 
+             loss.backward()
+             optimizer.step()
+@@ -1524,6 +1779,7 @@
+             total_train_all_reconstruction += float(all_reconstruction_term.item())
+             total_train_de_reconstruction += float(de_reconstruction_term.item())
+             total_train_de_delta_pearson += float(de_delta_pearson_term.item())
++            total_train_od_rsr_loss += float(od_rsr_loss_value.item())
+             num_train_batches += 1
+ 
+         avg_train_loss = total_train_loss / max(num_train_batches, 1)

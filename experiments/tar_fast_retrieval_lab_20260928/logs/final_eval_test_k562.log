@@ -1,0 +1,194 @@
+/home2/saigum/envs/gts/lib/python3.10/site-packages/numba/np/ufunc/parallel.py:373: NumbaWarning: The TBB threading layer requires TBB version 2021 update 6 or later i.e., TBB_INTERFACE_VERSION >= 12060. Found TBB_INTERFACE_VERSION = 12050. The TBB threading layer is disabled.
+  warnings.warn(problem)
+Original shape: (162751, 5000)
+Shape after filtering: (162751, 5000)
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10647, Perturbed: 10319
+Avg Wasserstein-2 Distance: 39.1178
+Avg Exact EMD (euclidean): 38.8216
+Avg Sinkhorn OT: 9615.2004
+Avg Sliced Wasserstein: 0.1188
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0068
+Average PseudoBulked MSE on DE genes: 0.0787
+Average Sign Flip % (All Genes): 37.80%
+Average Sign Flip % (DE Genes):  16.80%
+Avg PCC (Mean-based / GEARS): 0.9875
+Avg PCC (Sum-based / Trad):   0.9699
+Avg PCC (Mean-based / DE):    0.9494
+Avg PCC (Sum-based / DE):     0.9402
+Avg Delta PCC (Mean-based / GEARS): 0.5087
+Avg Delta PCC (Sum-based / Trad):   0.3891
+Avg Delta PCC (Mean-based / DE):    0.8018
+Avg Delta PCC (Sum-based / DE):     0.8337
+RESULT tar_base add test replogle_k562_essential 0 {"test/mse": 0.00679, "test/de_mse": 0.07868, "test/pseudo_bulked_pcc": 0.98749, "test/pseudo_bulked_pcc_de": 0.94938, "test/pseudo_bulked_delta_pcc": 0.50872, "test/pseudo_bulked_delta_pcc_de": 0.80179, "test/signflip_percentage": 0.37797, "test/singflip_percentage_de": 0.168, "test/wass2_dist": 39.11776, "test/emd_dist": 38.82158, "test/sinkhorn_dist": 9615.20041, "test/sliced_wasserstein_dist": 0.11877, "test/mmd": 0.0, "test/n_scored_conditions": 75, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 30.3205
+Avg Exact EMD (euclidean): 30.0342
+Avg Sinkhorn OT: 9928.1048
+Avg Sliced Wasserstein: 0.3110
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0054
+Average PseudoBulked MSE on DE genes: 0.0777
+Average Sign Flip % (All Genes): 34.68%
+Average Sign Flip % (DE Genes):  16.40%
+Avg PCC (Mean-based / GEARS): 0.9901
+Avg PCC (Sum-based / Trad):   0.9781
+Avg PCC (Mean-based / DE):    0.9504
+Avg PCC (Sum-based / DE):     0.9421
+Avg Delta PCC (Mean-based / GEARS): 0.5845
+Avg Delta PCC (Sum-based / Trad):   0.4872
+Avg Delta PCC (Mean-based / DE):    0.8176
+Avg Delta PCC (Sum-based / DE):     0.8536
+RESULT tar_base shrink0.3 test replogle_k562_essential 0 {"test/mse": 0.0054, "test/de_mse": 0.07772, "test/pseudo_bulked_pcc": 0.99006, "test/pseudo_bulked_pcc_de": 0.95045, "test/pseudo_bulked_delta_pcc": 0.5845, "test/pseudo_bulked_delta_pcc_de": 0.81759, "test/signflip_percentage": 0.34675, "test/singflip_percentage_de": 0.164, "test/wass2_dist": 30.32052, "test/emd_dist": 30.0342, "test/sinkhorn_dist": 9928.10485, "test/sliced_wasserstein_dist": 0.31101, "test/mmd": 0.0, "test/n_scored_conditions": 75, "test/n_missing_predictions": 0}
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10650, Perturbed: 12417
+Avg Wasserstein-2 Distance: 39.2917
+Avg Exact EMD (euclidean): 38.9749
+Avg Sinkhorn OT: 9611.5696
+Avg Sliced Wasserstein: 0.1187
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0064
+Average PseudoBulked MSE on DE genes: 0.0926
+Average Sign Flip % (All Genes): 37.29%
+Average Sign Flip % (DE Genes):  19.43%
+Avg PCC (Mean-based / GEARS): 0.9883
+Avg PCC (Sum-based / Trad):   0.9710
+Avg PCC (Mean-based / DE):    0.9467
+Avg PCC (Sum-based / DE):     0.9379
+Avg Delta PCC (Mean-based / GEARS): 0.5012
+Avg Delta PCC (Sum-based / Trad):   0.3936
+Avg Delta PCC (Mean-based / DE):    0.7728
+Avg Delta PCC (Sum-based / DE):     0.8056
+RESULT tar_base add test replogle_k562_essential 1 {"test/mse": 0.00637, "test/de_mse": 0.09262, "test/pseudo_bulked_pcc": 0.98825, "test/pseudo_bulked_pcc_de": 0.94675, "test/pseudo_bulked_delta_pcc": 0.50118, "test/pseudo_bulked_delta_pcc_de": 0.77277, "test/signflip_percentage": 0.37287, "test/singflip_percentage_de": 0.19425, "test/wass2_dist": 39.29165, "test/emd_dist": 38.9749, "test/sinkhorn_dist": 9611.5696, "test/sliced_wasserstein_dist": 0.11866, "test/mmd": 0.0, "test/n_scored_conditions": 87, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 30.5427
+Avg Exact EMD (euclidean): 30.2314
+Avg Sinkhorn OT: 9907.7455
+Avg Sliced Wasserstein: 0.3148
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0050
+Average PseudoBulked MSE on DE genes: 0.0908
+Average Sign Flip % (All Genes): 34.23%
+Average Sign Flip % (DE Genes):  19.43%
+Avg PCC (Mean-based / GEARS): 0.9909
+Avg PCC (Sum-based / Trad):   0.9794
+Avg PCC (Mean-based / DE):    0.9468
+Avg PCC (Sum-based / DE):     0.9396
+Avg Delta PCC (Mean-based / GEARS): 0.5747
+Avg Delta PCC (Sum-based / Trad):   0.4856
+Avg Delta PCC (Mean-based / DE):    0.7927
+Avg Delta PCC (Sum-based / DE):     0.8289
+RESULT tar_base shrink0.3 test replogle_k562_essential 1 {"test/mse": 0.00497, "test/de_mse": 0.09077, "test/pseudo_bulked_pcc": 0.99087, "test/pseudo_bulked_pcc_de": 0.9468, "test/pseudo_bulked_delta_pcc": 0.57468, "test/pseudo_bulked_delta_pcc_de": 0.79268, "test/signflip_percentage": 0.34233, "test/singflip_percentage_de": 0.19425, "test/wass2_dist": 30.5427, "test/emd_dist": 30.23142, "test/sinkhorn_dist": 9907.74548, "test/sliced_wasserstein_dist": 0.31481, "test/mmd": 0.0, "test/n_scored_conditions": 87, "test/n_missing_predictions": 0}
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10649, Perturbed: 10809
+Avg Wasserstein-2 Distance: 39.0220
+Avg Exact EMD (euclidean): 38.7182
+Avg Sinkhorn OT: 9620.7955
+Avg Sliced Wasserstein: 0.1215
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0069
+Average PseudoBulked MSE on DE genes: 0.0914
+Average Sign Flip % (All Genes): 38.65%
+Average Sign Flip % (DE Genes):  17.56%
+Avg PCC (Mean-based / GEARS): 0.9873
+Avg PCC (Sum-based / Trad):   0.9684
+Avg PCC (Mean-based / DE):    0.9372
+Avg PCC (Sum-based / DE):     0.9234
+Avg Delta PCC (Mean-based / GEARS): 0.4961
+Avg Delta PCC (Sum-based / Trad):   0.3636
+Avg Delta PCC (Mean-based / DE):    0.8061
+Avg Delta PCC (Sum-based / DE):     0.8064
+RESULT tar_base add test replogle_k562_essential 2 {"test/mse": 0.00692, "test/de_mse": 0.09139, "test/pseudo_bulked_pcc": 0.98732, "test/pseudo_bulked_pcc_de": 0.93721, "test/pseudo_bulked_delta_pcc": 0.49609, "test/pseudo_bulked_delta_pcc_de": 0.80612, "test/signflip_percentage": 0.38649, "test/singflip_percentage_de": 0.17563, "test/wass2_dist": 39.02205, "test/emd_dist": 38.71821, "test/sinkhorn_dist": 9620.79547, "test/sliced_wasserstein_dist": 0.12145, "test/mmd": 0.0, "test/n_scored_conditions": 80, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 30.1492
+Avg Exact EMD (euclidean): 29.8569
+Avg Sinkhorn OT: 9926.0593
+Avg Sliced Wasserstein: 0.3100
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0054
+Average PseudoBulked MSE on DE genes: 0.0894
+Average Sign Flip % (All Genes): 35.26%
+Average Sign Flip % (DE Genes):  15.31%
+Avg PCC (Mean-based / GEARS): 0.9902
+Avg PCC (Sum-based / Trad):   0.9776
+Avg PCC (Mean-based / DE):    0.9402
+Avg PCC (Sum-based / DE):     0.9293
+Avg Delta PCC (Mean-based / GEARS): 0.5851
+Avg Delta PCC (Sum-based / Trad):   0.4747
+Avg Delta PCC (Mean-based / DE):    0.8370
+Avg Delta PCC (Sum-based / DE):     0.8515
+RESULT tar_base shrink0.3 test replogle_k562_essential 2 {"test/mse": 0.00538, "test/de_mse": 0.08939, "test/pseudo_bulked_pcc": 0.99015, "test/pseudo_bulked_pcc_de": 0.94022, "test/pseudo_bulked_delta_pcc": 0.5851, "test/pseudo_bulked_delta_pcc_de": 0.83702, "test/signflip_percentage": 0.35262, "test/singflip_percentage_de": 0.15313, "test/wass2_dist": 30.14919, "test/emd_dist": 29.85687, "test/sinkhorn_dist": 9926.05927, "test/sliced_wasserstein_dist": 0.31004, "test/mmd": 0.0, "test/n_scored_conditions": 80, "test/n_missing_predictions": 0}
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10647, Perturbed: 9714
+Avg Wasserstein-2 Distance: 38.9675
+Avg Exact EMD (euclidean): 38.6708
+Avg Sinkhorn OT: 9615.8747
+Avg Sliced Wasserstein: 0.1165
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0063
+Average PseudoBulked MSE on DE genes: 0.0756
+Average Sign Flip % (All Genes): 38.36%
+Average Sign Flip % (DE Genes):  14.43%
+Avg PCC (Mean-based / GEARS): 0.9884
+Avg PCC (Sum-based / Trad):   0.9712
+Avg PCC (Mean-based / DE):    0.9376
+Avg PCC (Sum-based / DE):     0.9317
+Avg Delta PCC (Mean-based / GEARS): 0.4856
+Avg Delta PCC (Sum-based / Trad):   0.3669
+Avg Delta PCC (Mean-based / DE):    0.8154
+Avg Delta PCC (Sum-based / DE):     0.8263
+RESULT tar_base add test replogle_k562_essential 3 {"test/mse": 0.0063, "test/de_mse": 0.07563, "test/pseudo_bulked_pcc": 0.98844, "test/pseudo_bulked_pcc_de": 0.93762, "test/pseudo_bulked_delta_pcc": 0.48565, "test/pseudo_bulked_delta_pcc_de": 0.81541, "test/signflip_percentage": 0.38357, "test/singflip_percentage_de": 0.14429, "test/wass2_dist": 38.96749, "test/emd_dist": 38.67076, "test/sinkhorn_dist": 9615.87473, "test/sliced_wasserstein_dist": 0.11647, "test/mmd": 0.0, "test/n_scored_conditions": 70, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 30.0847
+Avg Exact EMD (euclidean): 29.7997
+Avg Sinkhorn OT: 9909.3680
+Avg Sliced Wasserstein: 0.3072
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0049
+Average PseudoBulked MSE on DE genes: 0.0743
+Average Sign Flip % (All Genes): 35.33%
+Average Sign Flip % (DE Genes):  14.00%
+Avg PCC (Mean-based / GEARS): 0.9911
+Avg PCC (Sum-based / Trad):   0.9797
+Avg PCC (Mean-based / DE):    0.9406
+Avg PCC (Sum-based / DE):     0.9362
+Avg Delta PCC (Mean-based / GEARS): 0.5639
+Avg Delta PCC (Sum-based / Trad):   0.4647
+Avg Delta PCC (Mean-based / DE):    0.8362
+Avg Delta PCC (Sum-based / DE):     0.8510
+RESULT tar_base shrink0.3 test replogle_k562_essential 3 {"test/mse": 0.00487, "test/de_mse": 0.07431, "test/pseudo_bulked_pcc": 0.9911, "test/pseudo_bulked_pcc_de": 0.94063, "test/pseudo_bulked_delta_pcc": 0.56388, "test/pseudo_bulked_delta_pcc_de": 0.83618, "test/signflip_percentage": 0.35335, "test/singflip_percentage_de": 0.14, "test/wass2_dist": 30.08472, "test/emd_dist": 29.79972, "test/sinkhorn_dist": 9909.368, "test/sliced_wasserstein_dist": 0.3072, "test/mmd": 0.0, "test/n_scored_conditions": 70, "test/n_missing_predictions": 0}
+Precomputing Pert --> DEGs[Pert]
+Dataset Ready. Controls: 10650, Perturbed: 13907
+Avg Wasserstein-2 Distance: 38.8224
+Avg Exact EMD (euclidean): 38.5341
+Avg Sinkhorn OT: 9605.3559
+Avg Sliced Wasserstein: 0.1137
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0060
+Average PseudoBulked MSE on DE genes: 0.0777
+Average Sign Flip % (All Genes): 38.64%
+Average Sign Flip % (DE Genes):  20.46%
+Avg PCC (Mean-based / GEARS): 0.9891
+Avg PCC (Sum-based / Trad):   0.9721
+Avg PCC (Mean-based / DE):    0.9452
+Avg PCC (Sum-based / DE):     0.9392
+Avg Delta PCC (Mean-based / GEARS): 0.4741
+Avg Delta PCC (Sum-based / Trad):   0.3557
+Avg Delta PCC (Mean-based / DE):    0.7384
+Avg Delta PCC (Sum-based / DE):     0.7706
+RESULT tar_base add test replogle_k562_essential 4 {"test/mse": 0.00596, "test/de_mse": 0.07771, "test/pseudo_bulked_pcc": 0.98911, "test/pseudo_bulked_pcc_de": 0.94522, "test/pseudo_bulked_delta_pcc": 0.47407, "test/pseudo_bulked_delta_pcc_de": 0.73838, "test/signflip_percentage": 0.38635, "test/singflip_percentage_de": 0.2046, "test/wass2_dist": 38.82239, "test/emd_dist": 38.53412, "test/sinkhorn_dist": 9605.35589, "test/sliced_wasserstein_dist": 0.11367, "test/mmd": 0.0, "test/n_scored_conditions": 87, "test/n_missing_predictions": 0}
+Avg Wasserstein-2 Distance: 29.9662
+Avg Exact EMD (euclidean): 29.6892
+Avg Sinkhorn OT: 9914.1210
+Avg Sliced Wasserstein: 0.3058
+Avg MMD: 0.0000
+Average PseudoBulked MSE: 0.0046
+Average PseudoBulked MSE on DE genes: 0.0770
+Average Sign Flip % (All Genes): 35.97%
+Average Sign Flip % (DE Genes):  21.03%
+Avg PCC (Mean-based / GEARS): 0.9917
+Avg PCC (Sum-based / Trad):   0.9804
+Avg PCC (Mean-based / DE):    0.9454
+Avg PCC (Sum-based / DE):     0.9410
+Avg Delta PCC (Mean-based / GEARS): 0.5422
+Avg Delta PCC (Sum-based / Trad):   0.4384
+Avg Delta PCC (Mean-based / DE):    0.7571
+Avg Delta PCC (Sum-based / DE):     0.7890
+RESULT tar_base shrink0.3 test replogle_k562_essential 4 {"test/mse": 0.00459, "test/de_mse": 0.07702, "test/pseudo_bulked_pcc": 0.99168, "test/pseudo_bulked_pcc_de": 0.94541, "test/pseudo_bulked_delta_pcc": 0.54217, "test/pseudo_bulked_delta_pcc_de": 0.7571, "test/signflip_percentage": 0.35969, "test/singflip_percentage_de": 0.21034, "test/wass2_dist": 29.96616, "test/emd_dist": 29.68918, "test/sinkhorn_dist": 9914.12102, "test/sliced_wasserstein_dist": 0.3058, "test/mmd": 0.0, "test/n_scored_conditions": 87, "test/n_missing_predictions": 0}

@@ -1,0 +1,17 @@
+{
+  "test": [
+    "C7orf26+ctrl",
+    "FAM102B+ctrl",
+    "RPS10-NUDT3+ctrl"
+  ],
+  "train": [
+    "AC118549.1+ctrl",
+    "C14orf178+ctrl",
+    "FAU+ctrl",
+    "GNB1L+ctrl"
+  ],
+  "val": [
+    "ALG1L+ctrl",
+    "SEM1+ctrl"
+  ]
+}

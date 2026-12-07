@@ -1,0 +1,127 @@
+{
+  "pending": [],
+  "active": [],
+  "completed": [
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gat",
+      "fold": 0,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_k562_essential/gat/fold_0.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_k562_essential/gat/fold_0/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_k562_essential/gat/fold_0",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_k562_essential_gat_fold_0.log"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gat",
+      "fold": 1,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_k562_essential/gat/fold_1.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_k562_essential/gat/fold_1/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_k562_essential/gat/fold_1",
+      "gpu_id": 1,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_k562_essential_gat_fold_1.log"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gat",
+      "fold": 2,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_k562_essential/gat/fold_2.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_k562_essential/gat/fold_2/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_k562_essential/gat/fold_2",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_k562_essential_gat_fold_2.log"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gat",
+      "fold": 3,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_k562_essential/gat/fold_3.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_k562_essential/gat/fold_3/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_k562_essential/gat/fold_3",
+      "gpu_id": 1,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_k562_essential_gat_fold_3.log"
+    },
+    {
+      "dataset": "replogle_k562_essential",
+      "model": "gat",
+      "fold": 4,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_k562_essential/gat/fold_4.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_k562_essential/gat/fold_4/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_k562_essential/gat/fold_4",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_k562_essential_gat_fold_4.log"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gat",
+      "fold": 0,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_0.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_0/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_rpe1_essential/gat/fold_0",
+      "gpu_id": 1,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_rpe1_essential_gat_fold_0.log"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gat",
+      "fold": 1,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_1.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_1/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_rpe1_essential/gat/fold_1",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_rpe1_essential_gat_fold_1.log"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gat",
+      "fold": 2,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_2.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_2/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_rpe1_essential/gat/fold_2",
+      "gpu_id": 1,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_rpe1_essential_gat_fold_2.log"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gat",
+      "fold": 3,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_3.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_3/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_rpe1_essential/gat/fold_3",
+      "gpu_id": 0,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_rpe1_essential_gat_fold_3.log"
+    },
+    {
+      "dataset": "replogle_rpe1_essential",
+      "model": "gat",
+      "fold": 4,
+      "status": "completed",
+      "config_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/generated_configs/replogle_rpe1_essential/gat/fold_4.yaml",
+      "checkpoint_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/runs/replogle_rpe1_essential/gat/fold_4/checkpoints/last.ckpt",
+      "output_dir": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/replogle_rpe1_essential/gat/fold_4",
+      "gpu_id": 1,
+      "returncode": 0,
+      "log_path": "/scratch/saigum/TxPert/runs/fivefold_fixed_splits/replogle_txpert_fixed_splits_20260726/inference_predictions/orchestrator_gat/task_logs/replogle_rpe1_essential_gat_fold_4.log"
+    }
+  ],
+  "failed": []
+}
